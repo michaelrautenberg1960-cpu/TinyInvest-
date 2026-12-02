@@ -127,6 +127,7 @@ const LLMS_PAGES: { title: string; path: string; desc: string }[] = [
   { title: "§7g Tiny House Investment – Leitfaden", path: "/wissen/7g-tiny-house-investment", desc: "IAB, Sonder-AfA und degressive AfA im Zusammenspiel." },
   { title: "AfA & Abschreibung beim Tiny House", path: "/wissen/afa-abschreibung", desc: "Lineare, degressive und Sonder-AfA für bewegliche Wirtschaftsgüter." },
   { title: "IAB-Rechner", path: "/rechner/iab", desc: "Unverbindliche Beispielrechnung des IAB-Effekts nach Kaufpreis und Steuersatz." },
+  { title: "IAB läuft aus", path: "/wissen/iab-laeuft-aus", desc: "Investitionsfristen für IABs aus 2023 bis 2026, Folgen der Rückgängigmachung und Optionen." },
   { title: "Steuerliche Risiken", path: "/wissen/tiny-house-steuer-risiken", desc: "Wann IAB und Sonder-AfA rückgängig gemacht werden und worauf zu achten ist." },
   { title: "Tiny House als Kapitalanlage", path: "/tiny-house-als-kapitalanlage", desc: "Betreibermodell, Einnahmenaufteilung, Standorte." },
   { title: "So funktioniert es", path: "/so-funktioniert-es", desc: "Ablauf vom Kauf bis zur Vermietung." },

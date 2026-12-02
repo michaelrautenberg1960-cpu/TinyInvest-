@@ -222,6 +222,12 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       priority: 0.85,
     },
     {
+      url: `${BASE_URL}/wissen/iab-laeuft-aus`,
+      lastModified: "2026-12-02",
+      changeFrequency: "monthly",
+      priority: 0.9,
+    },
+    {
       url: `${BASE_URL}/wissen/iab-2026-jahresende`,
       lastModified: "2026-11-03",
       changeFrequency: "monthly",

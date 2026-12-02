@@ -80,6 +80,15 @@ const articles = [
     img: "/images/outside/tiny-house-skandinavien-naturlage.webp",
   },
   {
+    href: "/wissen/iab-laeuft-aus",
+    badge: "Neu · Frist",
+    badgeColor: "bg-red-100 text-red-700",
+    title: "IAB läuft aus: Fristen, Folgen und Optionen",
+    desc: "IAB aus 2023 muss bis 31.12.2026 eingelöst sein. Was eine Rückgängigmachung kostet und wie du IABs aus 2024 und 2025 planst.",
+    tags: ["IAB-Frist", "§7g", "Rückgängigmachung"],
+    img: "/images/outside/tiny-house-steuermodell-finanzamt.webp",
+  },
+  {
     href: "/wissen/iab-2026-jahresende",
     badge: "Neu · Jahresende",
     badgeColor: "bg-red-100 text-red-700",

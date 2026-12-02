@@ -177,7 +177,9 @@ export default function Iab2026JahresendePage() {
             </ol>
             <p className="mt-4">
               Wird bis Ende {FRIST} nicht investiert, wird der IAB im Jahr {JAHR} rückgängig gemacht. Die Steuer ist dann
-              nachzuzahlen, zuzüglich Zinsen.
+              nachzuzahlen, zuzüglich Zinsen. Was das kostet und welche Optionen bei einem auslaufenden IAB bleiben, steht
+              unter{" "}
+              <Link href="/wissen/iab-laeuft-aus" className="text-green-700 font-semibold underline underline-offset-2">IAB läuft aus</Link>.
             </p>
           </div>
 
