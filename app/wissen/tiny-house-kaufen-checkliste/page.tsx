@@ -45,7 +45,7 @@ const faqItems = [
   {
     question: "Was passiert, wenn ich das Tiny House wieder verkaufen möchte?",
     answer:
-      "Das Tiny House gehört dir – du kannst es jederzeit verkaufen. Der Wiederverkauf ist einfacher als bei Immobilien: kein Notar, kein Grundbuch, keine Spekulationsfrist wie bei Grundstücken. Nach der 10-jährigen Haltefrist ist der Verkaufserlös aus beweglichen Wirtschaftsgütern steuerfrei.",
+      "Das Tiny House gehört dir, du kannst es verkaufen, weiter vermieten oder an einem neuen Standort aufstellen. Der Verkauf ist einfacher als bei Immobilien: kein Notar, kein Grundbuch. Steuerlich gilt: Im Anschaffungsjahr und im Folgejahr muss das Haus zu mindestens 90 % betrieblich genutzt oder vermietet werden, sonst werden IAB und Sonder-AfA rückgängig gemacht. Gehört das Haus zu deinem Betrieb, ist ein Verkauf auch später steuerpflichtig, eine steuerfreie Haltefrist wie bei privaten Immobilien gibt es nicht. Versteuert wird die Differenz zwischen Verkaufserlös und Restbuchwert. Plane den Verkauf deshalb mit deinem Steuerberater.",
   },
 ];
 

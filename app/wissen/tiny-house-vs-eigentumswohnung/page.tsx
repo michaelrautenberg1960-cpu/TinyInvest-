@@ -111,7 +111,7 @@ export default function TinyHouseVsEtwPage() {
     ["Laufender Ertrag p.a.", `ca. ${eur(ETW_MIETE)} Kaltmiete (~4 % brutto)`, `ca. ${eur(TH_AUSZAHLUNG)} Auszahlung (~${(TH_RENDITE * 100).toFixed(1).replace(".", ",")} %)`],
     ["Abschreibung", `2 % auf den Gebäudeanteil (~${eur(ETW_AFA)} p.a.)`, "IAB, Sonder-AfA und degressive AfA (bei Betrieb)"],
     ["Steuereffekt (42 %)", `ca. ${eur(ETW_AFA * 0.42)} pro Jahr`, `ca. ${rund(B.steuereffektGesamt)} in Vorjahr + Kaufjahr`],
-    ["Wertentwicklung", "Grundstücksanteil kann an Wert gewinnen", "Wertverlust über die Nutzungsdauer"],
+    ["Wertentwicklung", "Grundstücksanteil kann an Wert gewinnen", "Restwert unter Kaufpreis, Haus bleibt nutzbar und verkaufbar"],
     ["Verkauf", "nach 10 Jahren privat steuerfrei", "betrieblich zu versteuern"],
     ["Aufwand", "Mieter, Eigentümerversammlung, Instandhaltung", "Betrieb über lokale Partner"],
     ["Hauptrisiko", "Leerstand, Sanierung, Zinsen", "Belegung, Standort, Betreiber"],
@@ -153,7 +153,7 @@ export default function TinyHouseVsEtwPage() {
           <div className="bg-green-50 border border-green-200 rounded-2xl p-5 mb-6">
             <p className="text-green-700 font-bold text-xs uppercase tracking-widest mb-2">Kurz gesagt</p>
             <ul className="space-y-2 text-[15px] text-gray-800 leading-relaxed">
-              <li>• <strong>Tiny House:</strong> wenig Kapital, keine Kaufnebenkosten, hohe laufende Auszahlung und ein früher Steuereffekt – aber Wertverlust und schwankende Belegung.</li>
+              <li>• <strong>Tiny House:</strong> wenig Kapital, keine Kaufnebenkosten, hohe laufende Auszahlung und ein früher Steuereffekt – aber schwankende Belegung und ein Restwert unter dem Kaufpreis.</li>
               <li>• <strong>Eigentumswohnung:</strong> viel Kapital und hohe Nebenkosten, niedrigere laufende Rendite – dafür Grundstückswert und steuerfreier Verkauf nach zehn Jahren.</li>
               <li>• Für viele Anleger ist das Tiny House keine Entweder-oder-Frage, sondern eine Ergänzung.</li>
             </ul>
@@ -283,7 +283,7 @@ export default function TinyHouseVsEtwPage() {
                 <ul className="space-y-1.5 text-sm">
                   <li>• Schwankende Belegung</li>
                   <li>• Abhängigkeit von Standort und Betreiber</li>
-                  <li>• Wertverlust über die Nutzungsdauer</li>
+                  <li>• Restwert unter Kaufpreis, Haus bleibt nutzbar und verkaufbar</li>
                   <li>• Änderungen im Steuerrecht</li>
                 </ul>
               </div>

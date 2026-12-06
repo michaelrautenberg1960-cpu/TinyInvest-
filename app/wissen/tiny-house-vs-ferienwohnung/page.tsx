@@ -115,7 +115,7 @@ export default function TinyHouseVsFerienwohnungPage() {
     ["Betrieb", "selbst oder Agentur (20–30 %)", "lokaler Partner, Aufteilung nach Pacht"],
     ["Genehmigung", "Zweckentfremdung, Bebauungsplan, Teilungserklärung prüfen", "genehmigter Stellplatz über den Partner"],
     ["Abschreibung", `2 % auf den Gebäudeanteil (~${eur(FW_AFA)} p.a.)`, "IAB, Sonder-AfA und degressive AfA (bei Betrieb)"],
-    ["Wertentwicklung", "Grundstücksanteil kann an Wert gewinnen", "Wertverlust über die Nutzungsdauer"],
+    ["Wertentwicklung", "Grundstücksanteil kann an Wert gewinnen", "Restwert unter Kaufpreis, Haus bleibt nutzbar und verkaufbar"],
     ["Verkauf", "nach 10 Jahren privat steuerfrei", "betrieblich zu versteuern (bei Betrieb)"],
     ["Flexibilität", "ortsgebunden", "Haus kann versetzt werden"],
   ];
@@ -156,7 +156,7 @@ export default function TinyHouseVsFerienwohnungPage() {
             <p className="text-green-700 font-bold text-xs uppercase tracking-widest mb-2">Kurz gesagt</p>
             <ul className="space-y-2 text-[15px] text-gray-800 leading-relaxed">
               <li>• <strong>Ferienwohnung:</strong> viel Kapital und hohe Nebenkosten, Genehmigungsfragen und oft eigener Aufwand – dafür Grundstückswert und steuerfreier Verkauf nach zehn Jahren.</li>
-              <li>• <strong>Tiny House:</strong> wenig Kapital, keine Kaufnebenkosten, Betrieb über lokale Partner und bei Betrieb ein früher Steuereffekt – aber Wertverlust und schwankende Belegung.</li>
+              <li>• <strong>Tiny House:</strong> wenig Kapital, keine Kaufnebenkosten, Betrieb über lokale Partner und bei Betrieb ein früher Steuereffekt – aber schwankende Belegung und ein Restwert unter dem Kaufpreis.</li>
               <li>• Beide leben von der Ferienvermietung. Der Unterschied liegt vor allem im Kapitaleinsatz und im Wertverlauf.</li>
             </ul>
           </div>
@@ -226,7 +226,7 @@ export default function TinyHouseVsFerienwohnungPage() {
               Monat, etwa {prozent(TH_RENDITE)} auf den Kaufpreis vor Steuern und Versicherung.
             </p>
             <p>
-              Zur fairen Einordnung: Die höhere laufende Rendite des Tiny House steht einem Wertverlust des Hauses gegenüber, während
+              Zur fairen Einordnung: Die höhere laufende Rendite des Tiny House steht einem Restwert unter dem Kaufpreis gegenüber – das Haus bleibt aber nutzbar, versetzbar und verkaufbar –, während
               die Ferienwohnung über den Grundstücksanteil an Wert gewinnen kann. Beide Rechnungen hängen stark an der Belegung.
               Eigene Annahmen kannst du im{" "}
               <Link href="/rechner/rendite" className="text-green-700 font-semibold underline underline-offset-2">Rendite-Rechner</Link> prüfen.
@@ -285,7 +285,7 @@ export default function TinyHouseVsFerienwohnungPage() {
                 <ul className="space-y-1.5 text-sm">
                   <li>• Schwankende Belegung</li>
                   <li>• Abhängigkeit von Standort und Betreiber</li>
-                  <li>• Wertverlust über die Nutzungsdauer</li>
+                  <li>• Restwert unter Kaufpreis, Haus bleibt nutzbar und verkaufbar</li>
                   <li>• Änderungen im Steuerrecht</li>
                 </ul>
               </div>

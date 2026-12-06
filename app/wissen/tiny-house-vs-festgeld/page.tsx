@@ -50,7 +50,7 @@ const faqItems = [
   },
   {
     question: "Wie viel bringt ein Tiny House im Vergleich zu Festgeld?",
-    answer: `Im Beispiel bringen ${eur(B.kaufpreis)} als Festgeld bei angenommenen ${prozent(FG_ZINS)} rund ${eur(FG_ERTRAG)} Zinsen im Jahr. Ein Tiny House zum gleichen Preis bringt bei 60 % Belegung und 120 € pro Nacht rund ${eur(TH_AUSZAHLUNG)} Auszahlung (ca. ${prozent(TH_RENDITE)} vor Steuern). Beim Tiny House muss man davon aber noch Versicherung und den Wertverlust des Hauses abziehen.`,
+    answer: `Im Beispiel bringen ${eur(B.kaufpreis)} als Festgeld bei angenommenen ${prozent(FG_ZINS)} rund ${eur(FG_ERTRAG)} Zinsen im Jahr. Ein Tiny House zum gleichen Preis bringt bei 60 % Belegung und 120 € pro Nacht rund ${eur(TH_AUSZAHLUNG)} Auszahlung (ca. ${prozent(TH_RENDITE)} vor Steuern). Beim Tiny House muss man davon aber noch die Versicherung abziehen und berücksichtigen, dass der Restwert des Hauses unter dem Kaufpreis liegt.`,
   },
   {
     question: "Wie werden die Erträge besteuert?",
@@ -152,7 +152,7 @@ export default function TinyHouseVsFestgeldPage() {
             <p className="text-green-700 font-bold text-xs uppercase tracking-widest mb-2">Kurz gesagt</p>
             <ul className="space-y-2 text-[15px] text-gray-800 leading-relaxed">
               <li>• <strong>Festgeld:</strong> fester Zins, Einlagensicherung, kein Aufwand – aber nach Steuern und Inflation bleibt oft wenig übrig.</li>
-              <li>• <strong>Tiny House:</strong> deutlich höherer möglicher Ertrag aus Ferienvermietung – aber schwankende Einnahmen, Wertverlust und kein schneller Ausstieg.</li>
+              <li>• <strong>Tiny House:</strong> deutlich höherer möglicher Ertrag aus Ferienvermietung – aber schwankende Einnahmen, ein Restwert unter dem Kaufpreis und kein schneller Ausstieg.</li>
               <li>• Das Tiny House ersetzt nicht die Notreserve. Es kann einen Teil des Vermögens ergänzen, der langfristig angelegt werden soll.</li>
             </ul>
           </div>
@@ -221,8 +221,9 @@ export default function TinyHouseVsFestgeldPage() {
               etwa {eur(TH_NACH_VERS)} vor Steuern.
             </p>
             <p>
-              Fair verglichen werden muss das mit dem Wertverlust: Das Festgeld ist am Ende noch {eur(B.kaufpreis)} wert, das Haus
-              nicht. Ein Teil der höheren Auszahlung ist also ein Rückfluss des eingesetzten Kapitals. Außerdem schwankt die Belegung –
+              Fair verglichen werden muss das mit dem Restwert: Das Festgeld ist am Ende noch {eur(B.kaufpreis)} wert, das Haus
+              weniger. Der Restwert wird aber oft unterschätzt, denn das Haus kann weiter vermietet, an einem neuen Standort
+              aufgestellt oder verkauft werden. Ein Teil der höheren Auszahlung ist also ein Rückfluss des eingesetzten Kapitals. Außerdem schwankt die Belegung –
               bei weniger Buchungen sinkt die Auszahlung spürbar. Eigene Annahmen kannst du im{" "}
               <Link href="/rechner/rendite" className="text-green-700 font-semibold underline underline-offset-2">Rendite-Rechner</Link> prüfen.
             </p>
@@ -278,7 +279,7 @@ export default function TinyHouseVsFestgeldPage() {
                 <ul className="space-y-1.5 text-sm">
                   <li>• Schwankende Belegung</li>
                   <li>• Abhängigkeit von Standort und Betreiber</li>
-                  <li>• Wertverlust über die Nutzungsdauer</li>
+                  <li>• Restwert unter Kaufpreis, Haus bleibt nutzbar und verkaufbar</li>
                   <li>• Kein schneller Ausstieg, Verkauf nötig</li>
                 </ul>
               </div>
@@ -293,7 +294,7 @@ export default function TinyHouseVsFestgeldPage() {
             </p>
             <p className="mb-4">
               Ein <strong>Tiny House</strong> passt zu Anlegern, die einen Teil ihres Vermögens langfristig in einen Sachwert
-              stecken wollen, laufende Einnahmen anstreben und schwankende Erträge sowie den Wertverlust des Hauses akzeptieren.
+              stecken wollen, laufende Einnahmen anstreben und schwankende Erträge akzeptieren und einen Restwert unter dem Kaufpreis einplanen.
               Für Selbstständige mit Betrieb kommt der §7g-Effekt hinzu. Mehr für ältere Anleger:{" "}
               <Link href="/wissen/senioren" className="text-green-700 font-semibold underline underline-offset-2">Tiny House für Senioren</Link>.
             </p>

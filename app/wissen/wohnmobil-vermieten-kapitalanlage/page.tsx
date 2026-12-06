@@ -154,7 +154,7 @@ export default function WohnmobilVermietenPage() {
             <p className="text-green-700 font-bold text-xs uppercase tracking-widest mb-2">Kurz gesagt</p>
             <ul className="space-y-2 text-[15px] text-gray-800 leading-relaxed">
               <li>• <strong>Wohnmobil:</strong> ähnlicher Kaufpreis, gute Tagespreise in der Saison – aber kurze Saison, hoher Verschleiß und viel eigener Aufwand.</li>
-              <li>• <strong>Tiny House:</strong> ganzjährig vermietbar, kein Antrieb, Betrieb über lokale Partner – aber ebenfalls Wertverlust und schwankende Belegung.</li>
+              <li>• <strong>Tiny House:</strong> ganzjährig vermietbar, kein Antrieb, Betrieb über lokale Partner – aber schwankende Belegung und ein Restwert unter dem Kaufpreis, bei deutlich weniger Verschleiß als ein Fahrzeug mit Motor.</li>
               <li>• Steuerlich sind beide bewegliche Wirtschaftsgüter: §7g ist möglich, wenn sie zu einem Betrieb gehören.</li>
             </ul>
           </div>
@@ -268,7 +268,7 @@ export default function WohnmobilVermietenPage() {
                 <ul className="space-y-1.5 text-sm">
                   <li>• Schwankende Belegung</li>
                   <li>• Abhängigkeit von Standort und Betreiber</li>
-                  <li>• Wertverlust über die Nutzungsdauer</li>
+                  <li>• Restwert unter Kaufpreis, Haus bleibt nutzbar und verkaufbar</li>
                   <li>• Änderungen im Steuerrecht</li>
                 </ul>
               </div>

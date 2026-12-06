@@ -276,7 +276,7 @@ export default function ContainerDirektinvestmentAlternativePage() {
                 <ul className="space-y-1.5 text-sm">
                   <li>• Schwankende Belegung</li>
                   <li>• Abhängigkeit von Standort und Betreiber</li>
-                  <li>• Wertverlust über die Nutzungsdauer</li>
+                  <li>• Restwert unter Kaufpreis, Haus bleibt nutzbar und verkaufbar</li>
                   <li>• Kein Rückkaufangebot</li>
                 </ul>
               </div>
@@ -291,7 +291,7 @@ export default function ContainerDirektinvestmentAlternativePage() {
             </p>
             <p>
               Ein <strong>Tiny House</strong> passt zu Anlegern, die einen sichtbaren Sachwert besitzen wollen, schwankende Einnahmen
-              aus Ferienvermietung akzeptieren und den Wertverlust des Hauses einplanen. Den vollständigen Guide findest du unter{" "}
+              aus Ferienvermietung akzeptieren und einen Restwert unter dem Kaufpreis einplanen. Den vollständigen Guide findest du unter{" "}
               <Link href="/tiny-house-als-kapitalanlage" className="text-green-700 font-semibold underline underline-offset-2">Tiny House als Kapitalanlage</Link>.
             </p>
           </div>
