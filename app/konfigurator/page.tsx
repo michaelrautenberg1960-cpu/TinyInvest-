@@ -91,9 +91,9 @@ const pageSchemas = [
 ];
 
 export const metadata: Metadata = {
-  title: "Tiny House Konfigurator: Preis & Angebot als PDF | TinyInvest",
+  title: "Tiny House Konfigurator: Preis berechnen & PDF-Angebot",
   description:
-    "Escape 660 als Komplettpaket ab 74.700 € netto je Einheit – schlüsselfertig bis zum Aufstellungsort. On-Grid oder Off-Grid, Stückzahl frei wählbar, PDF-Angebot sofort.",
+    "Tiny House Konfigurator: Escape 660 ab 74.700 € netto als Komplettpaket, On- oder Off-Grid. Preis in wenigen Klicks berechnen, PDF-Angebot sofort.",
   keywords:
     "tiny house konfigurator, tiny house komplettpaket, tiny house preis berechnen, tiny house angebot, tiny house kaufen preis 2026",
   alternates: {
@@ -102,7 +102,7 @@ export const metadata: Metadata = {
   openGraph: {
     ...BASE_OG,
     type: "website",
-    title: "Tiny House Konfigurator: Preis & Angebot als PDF | TinyInvest",
+    title: "Tiny House Konfigurator: Preis berechnen & PDF-Angebot",
     description:
       "Komplettpaket ab 74.700 € netto je Einheit, schlüsselfertig bis zum Aufstellungsort. PDF-Angebot in 3 Minuten.",
     url: "https://tinyhouse.investments/konfigurator",
@@ -126,7 +126,7 @@ export default function KonfiguratorPage() {
             <span className="text-gray-600">Konfigurator</span>
           </div>
           <h1 className="text-3xl sm:text-4xl font-bold text-gray-900 mb-3">
-            Tiny House Konfigurator
+            Tiny House Konfigurator: Preis berechnen
           </h1>
           <p className="text-gray-500 text-base max-w-2xl">
             Wir verkaufen ausschließlich Komplettpakete – alles von der Produktion über die

@@ -5,11 +5,12 @@ import ModalButton from "../../components/ModalButton";
 import Link from "next/link";
 import Image from "next/image";
 import Script from "next/script";
+import { SEO_JAHR } from "@/app/lib/iab-facts";
 
 export const metadata = {
-  title: "Tiny House Altersvorsorge 2026: Senioren & Rentner | TinyInvest",
+  title: `Tiny House für Senioren ${SEO_JAHR}: Altersvorsorge mit Miete`,
   description:
-    "Tiny House als Altersvorsorge: Sachwert kaufen, monatlich Einkommen kassieren — oder selbst einziehen. Für Senioren & Rentner ab 55. mit geringem Aufwand über lokale Partner.",
+    "Tiny House für Senioren & Rentner: Sachwert kaufen und monatliche Mieteinnahmen erhalten – oder selbst einziehen. Wenig Aufwand dank lokaler Partner.",
   keywords:
     "tiny house altersvorsorge, tiny house senioren, tiny house rente, tiny house rentner, im alter tiny house wohnen, sachwert rentenlücke, passives einkommen senioren",
   authors: [{ name: "Noah Stein", url: "https://www.linkedin.com/in/noah-stein-a5b486182/" }],
@@ -17,7 +18,7 @@ export const metadata = {
   openGraph: {
     ...BASE_OG,
     type: "article",
-    title: "Tiny House Altersvorsorge 2026: Senioren & Rentner | TinyInvest",
+    title: `Tiny House für Senioren ${SEO_JAHR}: Altersvorsorge mit Miete`,
     description:
       "Sachwert statt Sparbuch: Tiny House kaufen, monatlich Einkommen erhalten oder selbst einziehen. Für Senioren & Rentner — mit geringem Aufwand über lokale Partner.",
     url: "https://tinyhouse.investments/wissen/senioren",
@@ -71,12 +72,12 @@ export default function SeniorenPage() {
   const articleSchema = {
     "@context": "https://schema.org",
     "@type": "Article",
-    headline: "Tiny House Altersvorsorge 2026: Für Senioren & Rentner",
+    headline: `Tiny House für Senioren ${SEO_JAHR}: Altersvorsorge mit Mieteinnahmen`,
     description:
       "Tiny House als Altersvorsorge: Sachwert kaufen, monatlich Einkommen kassieren oder selbst einziehen. Für Senioren & Rentner ab 55.",
     url: "https://tinyhouse.investments/wissen/senioren",
     datePublished: "2026-05-15",
-    dateModified: "2026-05-15",
+    dateModified: "2026-12-06",
     author: {
       "@type": "Person",
       name: "Noah Stein",
@@ -132,7 +133,7 @@ export default function SeniorenPage() {
           </div>
           <span className="text-green-700 font-semibold text-xs uppercase tracking-widest">Altersvorsorge · Senioren & Rentner</span>
           <h1 className="text-3xl sm:text-4xl font-black text-gray-900 mt-3 mb-4 tracking-tight leading-tight">
-            Tiny House als Altersvorsorge: Sachwert mit monatlicher Auszahlung — oder selbst einziehen
+            Tiny House für Senioren: Altersvorsorge mit monatlicher Auszahlung — oder selbst einziehen
           </h1>
           <div className="flex items-center gap-3 mt-3 mb-6">
             <div className="w-8 h-8 rounded-full bg-green-700 flex items-center justify-center text-white font-black text-xs shrink-0">NS</div>
@@ -141,7 +142,7 @@ export default function SeniorenPage() {
               <span>·</span>
               <span>TinyInvest Redaktion</span>
               <span>·</span>
-              <time dateTime="2026-05-15">15. Mai 2026</time>
+              <time dateTime="2026-12-06">Aktualisiert am 6. Dezember 2026</time>
             </div>
           </div>
           <p className="text-gray-500 text-base leading-relaxed max-w-2xl">
@@ -406,7 +407,7 @@ export default function SeniorenPage() {
       {/* FAQ */}
       <section className="py-16 bg-gray-50 border-t border-gray-100">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-          <h2 className="text-xl font-black text-gray-900 mb-8 tracking-tight">Häufige Fragen von Senioren & Rentnern</h2>
+          <h2 className="text-xl font-black text-gray-900 mb-8 tracking-tight">Häufige Fragen: Tiny House für Senioren & Rentner</h2>
           <div className="space-y-4 mb-10">
             {faqItems.map((item, i) => (
               <div key={i} className="bg-white border border-gray-100 rounded-2xl p-6">

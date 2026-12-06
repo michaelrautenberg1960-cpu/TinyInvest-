@@ -7,10 +7,36 @@ import ModalButton from "../components/ModalButton";
 import Link from "next/link";
 import Image from "next/image";
 import { winWinModel } from "../components/data";
+import { SEO_JAHR, STEUEREFFEKT_RUND } from "@/app/lib/iab-facts";
+
+const AKTUALISIERT = "2026-12-06";
+
+const faqItems = [
+  {
+    question: "Wie funktioniert das Tiny House Renditemodell?",
+    answer: "Sie kaufen das Tiny House und erzielen als Eigentümer Mieteinnahmen im eigenen gewerblichen Betrieb. Ein lokaler Host-Partner übernimmt auf Wunsch Reinigung, Check-in und Pflege, TinyInvest Buchungsplattform und Marketing. Nach Abzug der Stellplatzpacht werden die Einnahmen aufgeteilt: 40 % Investor, 45 % Host, 15 % Plattform.",
+  },
+  {
+    question: "Welche Rendite bringt ein Tiny House?",
+    answer: "Im Rechenbeispiel (Escape 660 On-Grid, 74.700 € netto, 120 € pro Nacht, 60 % Belegung) bleiben nach Pacht und Aufteilung rund 793 € pro Monat bzw. rund 9.500 € pro Jahr für den Investor. Das entspricht etwa 12,7 % pro Jahr vor Steuern. Das ist eine Beispielrechnung auf Basis von Erfahrungswerten, keine Garantie – Belegung und Preis hängen vom Standort ab.",
+  },
+  {
+    question: "Wie wirkt sich der §7g-Steuereffekt auf die Rendite aus?",
+    answer: `Bei Betrieben mit Gewinneinkünften können IAB, Sonder-AfA und degressive AfA die Steuerlast in Vorjahr und Kaufjahr senken – im Beispiel mit 42 % Grenzsteuersatz um rund ${STEUEREFFEKT_RUND}. Der größte Teil davon ist eine Steuerstundung: Die Liquidität fließt früher zurück, später fällt entsprechend weniger Abschreibung an.`,
+  },
+  {
+    question: "Welche Kosten werden von den Mieteinnahmen abgezogen?",
+    answer: "Vor der Aufteilung wird die Stellplatzpacht abgezogen (im Beispiel 2.500 € pro Jahr). Reinigung und Gästebetreuung trägt der Host aus seinem Anteil, Buchungsplattform und Marketing TinyInvest aus seinem. Versicherung und Steuern auf Ihre Einnahmen sind im Beispiel nicht enthalten.",
+  },
+  {
+    question: "Wie kann ich die Rendite für mein Tiny House selbst berechnen?",
+    answer: "Mit dem Rendite-Rechner auf dieser Seite: Kaufpreis, Auslastung, Nachtpreis und Steuersatz anpassen und den monatlichen Cashflow sowie den Steuereffekt sofort sehen. Die Ergebnisse sind unverbindliche Beispielrechnungen.",
+  },
+];
 
 export const metadata = {
-  title: "Tiny House Renditemodell 2026: §7g Steuereffekt erklärt | TinyInvest",
-  description: "Wie funktioniert die Tiny House Rendite? §7g Steuereffekt + Mieteinnahmen als Eigentümer. Rechner & 5-Jahres-Modell. Erfahrungswerte, keine Garantie.",
+  title: `Tiny House Rendite ${SEO_JAHR}: So rechnet sich das Modell`,
+  description: "Tiny House Rendite im Beispiel: ~793 €/Monat Auszahlung, ~12,7 % p.a. vor Steuern plus §7g-Steuereffekt. Aufteilung, Rechner & Risiken transparent erklärt.",
   keywords: "tiny house rendite, tiny house IRR, §7g rendite berechnen, tiny house mieteinnahmen, ferienhausrendite 2026",
   alternates: {
     canonical: "https://tinyhouse.investments/renditemodell",
@@ -18,8 +44,8 @@ export const metadata = {
   openGraph: {
     ...BASE_OG,
     type: "website",
-    title: "Tiny House Renditemodell – §7g Steuereffekt & Mieteinnahmen | TinyInvest",
-    description: "Renditemodell für §7g-optimierte Tiny House Investments. NPV, Cashflow, Steuereffekt.",
+    title: `Tiny House Rendite ${SEO_JAHR}: So rechnet sich das Modell`,
+    description: "Tiny House Rendite im Beispiel: ~793 €/Monat Auszahlung, ~12,7 % p.a. vor Steuern plus §7g-Steuereffekt. Aufteilung, Rechner & Risiken transparent erklärt.",
     url: "https://tinyhouse.investments/renditemodell",
   },
 };
@@ -28,11 +54,11 @@ const pageSchemas = [
   {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "Tiny House Renditemodell 2026: Mieteinnahmen & §7g-Steuereffekt",
+    "headline": `Tiny House Renditemodell ${SEO_JAHR}: Mieteinnahmen & §7g-Steuereffekt`,
     "description": "Wie Mieteinnahmen, Pacht und Aufteilung bei einem Tiny House Investment funktionieren – mit Rechner und Beispiel.",
     "url": "https://tinyhouse.investments/renditemodell",
     "inLanguage": "de-DE",
-    "dateModified": "2026-11-03",
+    "dateModified": AKTUALISIERT,
     "author": { "@type": "Organization", "name": "TinyInvest", "url": "https://tinyhouse.investments" },
     "publisher": {
       "@type": "Organization",
@@ -49,6 +75,15 @@ const pageSchemas = [
       { "@type": "ListItem", "position": 2, "name": "Renditemodell", "item": "https://tinyhouse.investments/renditemodell" },
     ],
   },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: faqItems.map((item) => ({
+      "@type": "Question",
+      name: item.question,
+      acceptedAnswer: { "@type": "Answer", text: item.answer },
+    })),
+  },
 ];
 
 export default function RenditeModellPage() {
@@ -61,7 +96,8 @@ export default function RenditeModellPage() {
 
       <SubPageHeader
         badge="Renditemodell · Win-Win-Win"
-        title="Wie Ihr Kapital arbeitet. Vollständig transparent."
+        title="Tiny House Renditemodell: Wie Ihr Kapital arbeitet"
+        updated={AKTUALISIERT}
         subtitle="Als Eigentümer erzielen Sie Mieteinnahmen im eigenen gewerblichen Betrieb. Lokale Partner übernehmen auf Wunsch den Betrieb. Jeder hat einen klaren Anreiz."
         img="/images/outside/tiny-house-escape-hero.webp"
       />
@@ -92,7 +128,7 @@ export default function RenditeModellPage() {
           <div className="text-center mb-12">
             <span className="text-green-700 font-semibold text-xs uppercase tracking-widest">Das Modell</span>
             <h2 className="text-2xl sm:text-3xl font-black text-gray-900 mt-2 tracking-tight">
-              Das Win-Win-Win Prinzip
+              Das Win-Win-Win Prinzip der Tiny House Rendite
             </h2>
             <p className="text-gray-500 text-sm mt-3 max-w-xl mx-auto">
               Drei Parteien profitieren — jede mit einem klaren Anreiz. Das macht das Modell nachhaltig und langfristig stabil.
@@ -196,6 +232,21 @@ export default function RenditeModellPage() {
           <p className="text-gray-700 text-base leading-relaxed">
             Wer ein Tiny House vermieten und Geld verdienen möchte, profitiert dabei von zwei Hebeln gleichzeitig: dem laufenden Cashflow aus der Vermietung und dem §7g-Steuereffekt, der in Vorjahr und Kaufjahr das gebundene Kapital um rund 26.700 € reduziert (On-Grid, 42 % Steuersatz). Die laufende Rendite liegt in der Beispielrechnung bei rund 12,7 % p.a. vor Steuern – deutlich über dem, was klassische Immobilien oder REITs realistisch erzielen.
           </p>
+        </div>
+      </section>
+
+      {/* FAQ */}
+      <section className="py-16 bg-white border-t border-gray-100">
+        <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+          <h2 className="text-2xl font-black text-gray-900 mb-8 tracking-tight">Häufige Fragen zur Tiny House Rendite</h2>
+          <div className="space-y-3">
+            {faqItems.map((item, i) => (
+              <div key={i} className="bg-gray-50 border border-gray-100 rounded-2xl p-6">
+                <h3 className="font-black text-gray-900 text-[14px] mb-2">{item.question}</h3>
+                <p className="text-gray-500 text-[13px] leading-relaxed">{item.answer}</p>
+              </div>
+            ))}
+          </div>
         </div>
       </section>
 

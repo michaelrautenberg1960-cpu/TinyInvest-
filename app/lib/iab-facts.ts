@@ -7,6 +7,10 @@ export const IAB_FACTS_STAND_DE = "13. Oktober 2026";
 
 export const SITE_URL = "https://tinyhouse.investments";
 
+// Jahreszahl für Titles, H1 und „aktuelle“ Aussagen auf den SEO-Seiten.
+// Jahreswechsel: nur hier umstellen (vorher prüfen, ob §7g-Aussagen weiter gelten).
+export const SEO_JAHR = 2026;
+
 export const IAB_DEFINITION =
   "Der Investitionsabzugsbetrag (IAB) nach § 7g EStG erlaubt Betrieben mit einem Gewinn von höchstens 200.000 €, bis zu 50 % der voraussichtlichen Anschaffungskosten eines beweglichen Wirtschaftsguts bis zu drei Jahre vor dem Kauf gewinnmindernd abzuziehen. Im Anschaffungsjahr wird der Betrag dem Gewinn wieder hinzugerechnet und gleichzeitig von den Anschaffungskosten abgezogen; die Steuerlast verschiebt sich also zeitlich nach hinten (Steuerstundung mit Liquiditätsvorteil).";
 
@@ -68,6 +72,9 @@ export const eur = (n: number) =>
   new Intl.NumberFormat("de-DE", { maximumFractionDigits: 0 }).format(Math.round(n)) + " €";
 
 export const pct = (n: number) => `${Math.round(n * 100)} %`;
+
+// Gesamter Steuereffekt des Standard-Rechenbeispiels, auf 100 € gerundet (z. B. „26.700 €“).
+export const STEUEREFFEKT_RUND = eur(Math.round(IAB_BEISPIEL.steuereffektGesamt / 100) * 100);
 
 const B = IAB_BEISPIEL;
 

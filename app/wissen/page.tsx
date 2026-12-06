@@ -3,11 +3,12 @@ import Navbar from "../components/Navbar";
 import Footer from "../components/Footer";
 import Link from "next/link";
 import Script from "next/script";
+import { SEO_JAHR } from "@/app/lib/iab-facts";
 
 export const metadata = {
-  title: "Wissen & Glossar: Tiny House Investment erklärt | TinyInvest",
+  title: `Tiny House Investment Ratgeber ${SEO_JAHR}: Steuern & Rendite`,
   description:
-    "Alles über Tiny House Investments: Kapitalanlage, §7g AfA, Abschreibung, IRR und mehr. Glossar mit 25+ Fachbegriffen für Investoren.",
+    "Tiny House Investment verständlich erklärt: Kapitalanlage, §7g IAB, Abschreibung, Rendite & Finanzierung – plus Glossar mit 25+ Fachbegriffen.",
   keywords:
     "tiny house wissen, tiny house glossar, §7g erklärt, afa abschreibung, irr rendite, tiny house investment begriffe",
   authors: [{ name: "Noah Stein", url: "https://www.linkedin.com/in/noah-stein-a5b486182/" }],
@@ -17,7 +18,7 @@ export const metadata = {
   openGraph: {
     ...BASE_OG,
     type: "website",
-    title: "Wissen & Glossar – Tiny House Investment erklärt",
+    title: `Tiny House Investment Ratgeber ${SEO_JAHR}: Steuern & Rendite`,
     description: "Investor-Guides, Steuer-Deep-Dives und ein vollständiges Glossar für Tiny House Investments.",
     url: "https://tinyhouse.investments/wissen",
   },
@@ -404,7 +405,7 @@ export default function WissenPage() {
           </div>
           <span className="text-green-700 font-semibold text-xs uppercase tracking-widest">Investor-Wissen · Glossar · Guides</span>
           <h1 className="text-3xl sm:text-4xl font-black text-gray-900 mt-3 mb-4 tracking-tight">
-            Wissen & Glossar: Tiny House Investment erklärt
+            Tiny House Investment Ratgeber: Wissen & Glossar
           </h1>
           <p className="text-gray-500 text-base leading-relaxed max-w-2xl">
             Von §7g AfA bis Vlemmix Trailer: Alles, was du als Investor über Tiny Houses wissen musst –

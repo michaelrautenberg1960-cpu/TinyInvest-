@@ -4,19 +4,20 @@ import Footer from "../../components/Footer";
 import ModalButton from "../../components/ModalButton";
 import Link from "next/link";
 import Image from "next/image";
-import { IAB_BEISPIEL as B, IAB_TINY_HOUSE_DEFINITION, eur, pct } from "@/app/lib/iab-facts";
+import { IAB_BEISPIEL as B, IAB_TINY_HOUSE_DEFINITION, SEO_JAHR, eur, pct } from "@/app/lib/iab-facts";
 
 const URL = "https://tinyhouse.investments/wissen/investitionsabzugsbetrag-immobilien";
 const STAND = "2026-11-12";
+const AKTUALISIERT = "2026-12-06";
 const IMG = "/images/outside/tiny-house-stellplatz-standort.webp";
 // Steuereffekt wie im übrigen Text auf 100 € runden (~26.700 €)
 const STEUEREFFEKT = eur(Math.round(B.steuereffektGesamt / 100) * 100);
 const ABZUG_PROZENT = Math.round((B.abzugBisKaufjahr / B.kaufpreis) * 100);
 
 export const metadata = {
-  title: "Investitionsabzugsbetrag für Immobilien? Was 2026 geht | TinyInvest",
+  title: `Investitionsabzugsbetrag Immobilien: Geht das? (Nein, aber…)`,
   description:
-    "Den IAB nach §7g gibt es nicht für Gebäude und Eigentumswohnungen. Welche Abschreibung bei Immobilien gilt und welche Sachwerte IAB-fähig sind – mit Rechenbeispiel.",
+    `Für Gebäude & Eigentumswohnungen gibt es keinen IAB nach §7g. Welche AfA stattdessen gilt und welcher Sachwert IAB-fähig ist – mit Rechenbeispiel ${SEO_JAHR}.`,
   keywords:
     "investitionsabzugsbetrag immobilien, iab immobilien, iab eigentumswohnung, investitionsabzugsbetrag gebäude, iab vermietung, investitionsabzugsbetrag ferienwohnung",
   authors: [{ name: "Noah Stein", url: "https://www.linkedin.com/in/noah-stein-a5b486182/" }],
@@ -24,7 +25,7 @@ export const metadata = {
   openGraph: {
     ...BASE_OG,
     type: "article",
-    title: "Investitionsabzugsbetrag für Immobilien: Geht das?",
+    title: `Investitionsabzugsbetrag Immobilien: Geht das? (Nein, aber…)`,
     description:
       "Warum Gebäude und Eigentumswohnungen nicht IAB-fähig sind, welche AfA stattdessen gilt und welche Sachwerte unter §7g fallen.",
     url: URL,
@@ -61,12 +62,12 @@ export default function IabImmobilienPage() {
   const articleSchema = {
     "@context": "https://schema.org",
     "@type": "Article",
-    headline: "Investitionsabzugsbetrag für Immobilien: Geht das?",
+    headline: `Investitionsabzugsbetrag für Immobilien ${SEO_JAHR}: Geht das?`,
     description:
       "Warum Gebäude und Eigentumswohnungen nicht unter den Investitionsabzugsbetrag nach § 7g EStG fallen, welche Abschreibung bei Immobilien gilt und welche Sachwerte IAB-fähig sind.",
     url: URL,
     datePublished: STAND,
-    dateModified: STAND,
+    dateModified: AKTUALISIERT,
     inLanguage: "de-DE",
     author: { "@type": "Person", name: "Noah Stein", url: "https://www.linkedin.com/in/noah-stein-a5b486182/" },
     publisher: { "@type": "Organization", name: "TinyInvest", logo: { "@type": "ImageObject", url: "https://tinyhouse.investments/logo1.png" } },
@@ -114,7 +115,7 @@ export default function IabImmobilienPage() {
           </div>
           <span className="text-green-700 font-semibold text-xs uppercase tracking-widest">§7g EStG · Immobilien</span>
           <h1 className="text-3xl sm:text-4xl font-black text-gray-900 mt-2 mb-4 tracking-tight leading-tight">
-            Investitionsabzugsbetrag für Immobilien: Geht das?
+            Investitionsabzugsbetrag für Immobilien {SEO_JAHR}: Geht das?
           </h1>
           <div className="flex items-center gap-3 mb-6">
             <div className="w-8 h-8 rounded-full bg-green-700 flex items-center justify-center text-white font-black text-xs shrink-0">NS</div>
@@ -123,7 +124,7 @@ export default function IabImmobilienPage() {
               <span>·</span>
               <span>TinyInvest Redaktion</span>
               <span>·</span>
-              <time dateTime={STAND}>12. November 2026</time>
+              <time dateTime={AKTUALISIERT}>Aktualisiert am 6. Dezember 2026</time>
             </div>
           </div>
 

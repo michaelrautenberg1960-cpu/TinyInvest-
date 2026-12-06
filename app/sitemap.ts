@@ -43,13 +43,13 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     },
     {
       url: `${BASE_URL}/renditemodell`,
-      lastModified: "2026-11-03",
+      lastModified: "2026-12-06",
       changeFrequency: "monthly",
       priority: 0.8,
     },
     {
       url: `${BASE_URL}/steuervorteil`,
-      lastModified: "2026-11-03",
+      lastModified: "2026-12-06",
       changeFrequency: "monthly",
       priority: 0.8,
     },
@@ -85,19 +85,19 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     },
     {
       url: `${BASE_URL}/wissen`,
-      lastModified: "2026-11-25",
+      lastModified: "2026-12-06",
       changeFrequency: "weekly",
       priority: 0.8,
     },
     {
       url: `${BASE_URL}/tiny-house-als-kapitalanlage`,
-      lastModified: "2026-11-11",
+      lastModified: "2026-12-06",
       changeFrequency: "monthly",
       priority: 1.0,
     },
     {
       url: `${BASE_URL}/wissen/afa-abschreibung`,
-      lastModified: "2026-11-03",
+      lastModified: "2026-12-06",
       changeFrequency: "monthly",
       priority: 0.9,
     },
@@ -109,7 +109,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     },
     {
       url: `${BASE_URL}/wissen/tiny-house-als-rendite`,
-      lastModified: "2026-11-03",
+      lastModified: "2026-12-06",
       changeFrequency: "monthly",
       priority: 0.9,
     },
@@ -133,7 +133,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     },
     {
       url: `${BASE_URL}/konfigurator`,
-      lastModified: "2026-11-03",
+      lastModified: "2026-12-06",
       changeFrequency: "monthly",
       priority: 0.7,
     },
@@ -151,7 +151,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     },
     {
       url: `${BASE_URL}/wissen/tiny-house-genehmigung`,
-      lastModified: "2026-10-06",
+      lastModified: "2026-12-06",
       changeFrequency: "monthly",
       priority: 0.9,
     },
@@ -163,13 +163,13 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     },
     {
       url: `${BASE_URL}/wissen/tiny-house-airbnb`,
-      lastModified: "2026-10-06",
+      lastModified: "2026-12-06",
       changeFrequency: "monthly",
       priority: 0.9,
     },
     {
       url: `${BASE_URL}/wissen/tiny-house-standorte`,
-      lastModified: "2026-10-06",
+      lastModified: "2026-12-06",
       changeFrequency: "monthly",
       priority: 0.9,
     },
@@ -247,7 +247,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     },
     {
       url: `${BASE_URL}/wissen/tiny-house-steuern-sparen`,
-      lastModified: "2026-11-03",
+      lastModified: "2026-12-06",
       changeFrequency: "monthly",
       priority: 0.9,
     },
@@ -259,7 +259,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     },
     {
       url: `${BASE_URL}/wissen/solaranlage-alternative`,
-      lastModified: "2026-11-03",
+      lastModified: "2026-12-06",
       changeFrequency: "monthly",
       priority: 0.9,
     },
@@ -283,7 +283,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     },
     {
       url: `${BASE_URL}/wissen/tiny-house-kaufen-mit-grundstueck`,
-      lastModified: "2026-11-03",
+      lastModified: "2026-12-06",
       changeFrequency: "monthly",
       priority: 0.9,
     },
@@ -295,7 +295,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     },
     {
       url: `${BASE_URL}/wissen/senioren`,
-      lastModified: "2026-11-03",
+      lastModified: "2026-12-06",
       changeFrequency: "monthly",
       priority: 0.9,
     },
@@ -331,7 +331,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     },
     {
       url: `${BASE_URL}/wissen/investitionsabzugsbetrag-immobilien`,
-      lastModified: "2026-11-12",
+      lastModified: "2026-12-06",
       changeFrequency: "monthly",
       priority: 0.85,
     },
@@ -355,7 +355,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     },
     {
       url: `${BASE_URL}/wissen/tiny-house-finanzierung`,
-      lastModified: "2026-11-03",
+      lastModified: "2026-12-06",
       changeFrequency: "monthly",
       priority: 0.85,
     },

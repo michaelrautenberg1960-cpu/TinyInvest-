@@ -5,11 +5,12 @@ import ModalButton from "../components/ModalButton";
 import ExitIntent from "../components/ExitIntent";
 import Link from "next/link";
 import Image from "next/image";
+import { SEO_JAHR, STEUEREFFEKT_RUND } from "@/app/lib/iab-facts";
 
 export const metadata = {
-  title: "Tiny House als Kapitalanlage 2026: Rendite, Kosten & IAB | TinyInvest",
+  title: `Tiny House als Kapitalanlage ${SEO_JAHR}: Lohnt es sich?`,
   description:
-    "Tiny House als Investment ab 74.700 €: ~793 €/Monat Beispiel-Auszahlung, ~12,7 % vor Steuern, §7g-Steuereffekt ~26.700 €. Kosten, Risiken & Rechenbeispiel.",
+    `Tiny House als Kapitalanlage ab 74.700 €: ~793 €/Monat Beispiel-Auszahlung, §7g-Steuereffekt ~${STEUEREFFEKT_RUND}. Kosten, Rendite & Risiken ehrlich gerechnet.`,
   keywords:
     "tiny house kapitalanlage, tiny house als kapitalanlage, tiny house investment, tiny house kaufen investment, tiny house investieren 2026, tiny house investor werden, §7g investment",
   authors: [{ name: "Noah Stein", url: "https://www.linkedin.com/in/noah-stein-a5b486182/" }],
@@ -19,7 +20,7 @@ export const metadata = {
   openGraph: {
     ...BASE_OG,
     type: "article",
-    title: "Tiny House als Kapitalanlage 2026 – Der Investment-Guide",
+    title: `Tiny House als Kapitalanlage ${SEO_JAHR}: Lohnt es sich?`,
     description:
       "Lohnt sich ein Tiny House als Kapitalanlage? Preise, Rendite, §7g-Steuereffekt, 4-Schritte-Prozess und Risiken. Über lokale Partner bewirtschaftet.",
     url: "https://tinyhouse.investments/tiny-house-als-kapitalanlage",
@@ -93,12 +94,12 @@ export default function TinyHouseKapitalanlagePage() {
   const articleSchema = {
     "@context": "https://schema.org",
     "@type": "Article",
-    headline: "Tiny House als Kapitalanlage 2026: Lohnt es sich wirklich?",
+    headline: `Tiny House als Kapitalanlage ${SEO_JAHR}: Lohnt es sich wirklich?`,
     mainEntityOfPage: "https://tinyhouse.investments/tiny-house-als-kapitalanlage",
     author: { "@type": "Person", name: "Noah Stein", url: "https://www.linkedin.com/in/noah-stein-a5b486182/" },
     publisher: { "@type": "Organization", name: "TinyInvest", logo: { "@type": "ImageObject", url: "https://tinyhouse.investments/logo1.png" } },
     datePublished: "2026-04-13",
-    dateModified: "2026-11-11",
+    dateModified: "2026-12-06",
     image: { "@type": "ImageObject", url: "https://tinyhouse.investments/images/outside/tiny-house-investor-aussen.webp" },
   };
 
@@ -128,9 +129,9 @@ export default function TinyHouseKapitalanlagePage() {
             <span className="text-green-700 font-semibold">Tiny House als Kapitalanlage</span>
           </div>
 
-          <span className="text-green-700 font-semibold text-xs uppercase tracking-widest">Investor-Guide · 2026</span>
+          <span className="text-green-700 font-semibold text-xs uppercase tracking-widest">Investor-Guide · {SEO_JAHR}</span>
           <h1 className="text-3xl sm:text-4xl font-black text-gray-900 mt-2 mb-4 tracking-tight leading-tight">
-            Tiny House als Kapitalanlage 2026:<br className="hidden sm:block" /> Lohnt es sich wirklich?
+            Tiny House als Kapitalanlage {SEO_JAHR}:<br className="hidden sm:block" /> Lohnt es sich wirklich?
           </h1>
 
           <div className="flex items-center gap-3 mb-5">
@@ -140,7 +141,7 @@ export default function TinyHouseKapitalanlagePage() {
               <span>·</span>
               <span>TinyInvest Redaktion</span>
               <span>·</span>
-              <time dateTime="2026-11-11">Aktualisiert am 11. November 2026</time>
+              <time dateTime="2026-12-06">Aktualisiert am 6. Dezember 2026</time>
             </div>
           </div>
 
@@ -224,7 +225,7 @@ export default function TinyHouseKapitalanlagePage() {
                 ["vs-eigentumswohnung", "Tiny House vs. Eigentumswohnung als Kapitalanlage"],
                 ["betreibermodell", "Wie funktioniert das Betreibermodell?"],
                 ["risiken", "Welche Risiken gibt es?"],
-                ["fazit", "Lohnt sich ein Tiny House als Kapitalanlage 2026?"],
+                ["fazit", `Lohnt sich ein Tiny House als Kapitalanlage ${SEO_JAHR}?`],
                 ["faq", "FAQ: Tiny House als Kapitalanlage"],
               ].map(([id, label]) => (
                 <li key={id}>
@@ -255,7 +256,7 @@ export default function TinyHouseKapitalanlagePage() {
       {/* ── ON-GRID VS. OFF-GRID ── */}
       <section className="py-16 bg-gray-50 border-b border-gray-100">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-          <span className="text-green-700 font-semibold text-xs uppercase tracking-widest">Preise 2026</span>
+          <span className="text-green-700 font-semibold text-xs uppercase tracking-widest">Preise {SEO_JAHR}</span>
           <h2 id="kosten" className="text-2xl font-black text-gray-900 mt-2 mb-3 tracking-tight scroll-mt-24">
             Was kostet ein Tiny House als Kapitalanlage?
           </h2>
@@ -1019,7 +1020,7 @@ export default function TinyHouseKapitalanlagePage() {
         <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
           <span className="text-green-700 font-semibold text-xs uppercase tracking-widest">Fazit</span>
           <h2 id="fazit" className="text-2xl font-black text-gray-900 mt-2 mb-6 tracking-tight scroll-mt-24">
-            Lohnt sich ein Tiny House als Investment 2026?
+            Lohnt sich ein Tiny House als Kapitalanlage {SEO_JAHR}?
           </h2>
           <div className="space-y-4 text-gray-700 text-[15px] leading-relaxed">
             <p>

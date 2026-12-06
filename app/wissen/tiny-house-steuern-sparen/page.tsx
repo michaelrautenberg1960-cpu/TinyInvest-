@@ -5,11 +5,12 @@ import ModalButton from "../../components/ModalButton";
 import Link from "next/link";
 import Image from "next/image";
 import Script from "next/script";
+import { SEO_JAHR, STEUEREFFEKT_RUND } from "@/app/lib/iab-facts";
 
 export const metadata = {
-  title: "Tiny House Steuern sparen: Die vollständige Anleitung | TinyInvest",
+  title: `Tiny House Steuern sparen ${SEO_JAHR}: 3 Hebel im Rechenbeispiel`,
   description:
-    "Tiny House Steuern sparen: IAB, Sonder-AfA und degressive AfA – im Beispiel rund 26.700 € Steuereffekt. Schritt für Schritt erklärt für Selbstständige und Unternehmer.",
+    `Tiny House Steuern sparen mit IAB, Sonder-AfA & degressiver AfA: rund ${STEUEREFFEKT_RUND} Steuereffekt im Beispiel. Anleitung in 4 Schritten für Selbstständige.`,
   keywords:
     "tiny house steuern sparen, tiny house steuervorteile anleitung, tiny house kapitalanlage steuern, steuern sparen selbstständige tiny house, tiny house steueroptimierung",
   authors: [{ name: "Noah Stein", url: "https://www.linkedin.com/in/noah-stein-a5b486182/" }],
@@ -17,7 +18,7 @@ export const metadata = {
   openGraph: {
     ...BASE_OG,
     type: "article",
-    title: "Tiny House Steuern sparen: Die vollständige Anleitung",
+    title: `Tiny House Steuern sparen ${SEO_JAHR}: 3 Hebel im Rechenbeispiel`,
     description: "IAB, Sonder-AfA, degressive AfA: im Beispiel rund 26.700 € Steuereffekt in Vorjahr und Kaufjahr. Schritt für Schritt für Selbstständige und Unternehmer.",
     url: "https://tinyhouse.investments/wissen/tiny-house-steuern-sparen",
   },
@@ -54,11 +55,11 @@ export default function TinyHouseSteuernSparenPage() {
   const articleSchema = {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "Tiny House Steuern sparen: Die vollständige Anleitung",
+    "headline": `Tiny House Steuern sparen ${SEO_JAHR}: Die Anleitung in 4 Schritten`,
     "description": "Tiny House Steuern sparen: IAB, Sonder-AfA, degressive AfA – im Beispiel rund 26.700 € Steuereffekt, Schritt für Schritt erklärt.",
     "url": "https://tinyhouse.investments/wissen/tiny-house-steuern-sparen",
     "datePublished": "2026-04-15",
-    "dateModified": "2026-05-06",
+    "dateModified": "2026-12-06",
     "author": { "@type": "Person", "name": "Noah Stein", "url": "https://www.linkedin.com/in/noah-stein-a5b486182/" },
     "publisher": { "@type": "Organization", "name": "TinyInvest", "logo": { "@type": "ImageObject", "url": "https://tinyhouse.investments/logo1.png" } },
     "image": { "@type": "ImageObject", "url": "https://tinyhouse.investments/images/outside/tiny-house-escape-sachwert.webp" },
@@ -138,7 +139,7 @@ export default function TinyHouseSteuernSparenPage() {
           </div>
           <span className="text-green-700 font-semibold text-xs uppercase tracking-widest">Steuer-Anleitung · Praxis-Guide</span>
           <h1 className="text-3xl sm:text-4xl font-black text-gray-900 mt-3 mb-4 tracking-tight leading-tight">
-            Tiny House Steuern sparen: Die vollständige Anleitung
+            Tiny House Steuern sparen {SEO_JAHR}: Die Anleitung in 4 Schritten
           </h1>
           <div className="flex items-center gap-3 mt-3 mb-6">
             <div className="w-8 h-8 rounded-full bg-green-700 flex items-center justify-center text-white font-black text-xs shrink-0">NS</div>
@@ -147,7 +148,7 @@ export default function TinyHouseSteuernSparenPage() {
               <span>·</span>
               <span>TinyInvest Redaktion</span>
               <span>·</span>
-              <time dateTime="2026-04-15">15. April 2026</time>
+              <time dateTime="2026-12-06">Aktualisiert am 6. Dezember 2026</time>
             </div>
           </div>
           <p className="text-gray-500 text-base leading-relaxed max-w-2xl mb-8">
@@ -328,7 +329,7 @@ export default function TinyHouseSteuernSparenPage() {
 
           {/* Die optimale Strategie */}
           <div className="mb-14">
-            <h2 className="text-2xl font-black text-gray-900 mb-8 tracking-tight">Die optimale Steuerstrategie in 4 Schritten</h2>
+            <h2 className="text-2xl font-black text-gray-900 mb-8 tracking-tight">Tiny House Steuern sparen: Die Strategie in 4 Schritten</h2>
             <div className="space-y-4">
               {[
                 {

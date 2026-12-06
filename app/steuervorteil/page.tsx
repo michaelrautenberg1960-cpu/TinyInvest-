@@ -7,10 +7,40 @@ import ModalButton from "../components/ModalButton";
 import Link from "next/link";
 import Image from "next/image";
 import { steuerCards, vergleichRows } from "../components/data";
+import { IAB_BEISPIEL as B, SEO_JAHR, STEUEREFFEKT_RUND, eur, pct } from "@/app/lib/iab-facts";
+
+const AKTUALISIERT = "2026-12-06";
+
+const faqItems = [
+  {
+    question: "Welche Steuervorteile hat ein Tiny House?",
+    answer: "Ein Tiny House auf zugelassenem Trailer kann als bewegliches Wirtschaftsgut gelten. Dann stehen drei Instrumente offen, die es für Gebäude nicht gibt: der Investitionsabzugsbetrag (IAB, bis zu 50 % der geplanten Anschaffungskosten bis zu drei Jahre vor dem Kauf), die Sonder-AfA nach § 7g Abs. 5 EStG (bis zu 40 %) und die degressive AfA nach § 7 Abs. 2 EStG (bis zu 30 % für Anschaffungen bis 31.12.2027). Voraussetzung ist ein Betrieb mit Gewinneinkünften.",
+  },
+  {
+    question: "Wie hoch ist der Steuervorteil bei einem Tiny House?",
+    answer: `Im Rechenbeispiel (Escape 660 On-Grid, ${eur(B.kaufpreis)} netto, ${pct(B.steuersatz)} Grenzsteuersatz, Kauf im Januar): IAB ${eur(B.iab)} im Vorjahr, im Kaufjahr Sonder-AfA ${eur(B.sonderAfa)} und degressive AfA ${eur(B.degressiveAfa)} auf die um den IAB geminderte Basis. Zusammen ${eur(B.abzugBisKaufjahr)} Abzug und rund ${STEUEREFFEKT_RUND} Steuereffekt. Der größte Teil davon ist eine Steuerstundung, keine endgültige Ersparnis.`,
+  },
+  {
+    question: "Wer kann den §7g-Steuervorteil nutzen?",
+    answer: "Betriebe mit Gewinneinkünften – also Gewerbetreibende, Freiberufler sowie Land- und Forstwirte – mit höchstens 200.000 € Gewinn im Jahr der IAB-Bildung. Reine Vermietung und Verpachtung nach § 21 EStG reicht nicht. Ob die Voraussetzungen im Einzelfall vorliegen, klärt Ihr Steuerberater.",
+  },
+  {
+    question: "Spare ich die Steuern endgültig oder verschiebe ich sie nur?",
+    answer: "Überwiegend werden sie verschoben. Insgesamt kann nie mehr als der Kaufpreis abgeschrieben werden. Der Vorteil liegt in der Liquidität (Geld fließt früher zurück), im Zinseffekt und in einem möglichen Progressionsvorteil, wenn die spätere Versteuerung in Jahre mit niedrigerem Steuersatz fällt.",
+  },
+  {
+    question: "Warum gibt es diesen Steuervorteil nicht bei einer Eigentumswohnung?",
+    answer: "Gebäude und Eigentumswohnungen sind unbewegliche Wirtschaftsgüter. Für sie gibt es weder IAB noch Sonder-AfA nach § 7g EStG, sondern meist nur die lineare Gebäude-AfA von 2 bis 3 % pro Jahr. Ein Tiny House auf Trailer ohne feste Bodenverbindung kann dagegen als bewegliches Wirtschaftsgut eingeordnet werden.",
+  },
+  {
+    question: "Was passiert, wenn ich das Tiny House nicht kaufe oder früh verkaufe?",
+    answer: "Folgt auf einen IAB keine Investition innerhalb von drei Jahren, wird er im Jahr der Bildung rückgängig gemacht – mit Steuernachzahlung und Zinsen. Wird das Tiny House im Kaufjahr oder Folgejahr nicht zu mindestens 90 % betrieblich genutzt, entfallen IAB-Vorteil und Sonder-AfA ebenfalls rückwirkend.",
+  },
+];
 
 export const metadata = {
-  title: "Tiny House §7g Steuervorteile: IAB & AfA erklärt | TinyInvest",
-  description: "§7g IAB, 40 % Sonder-AfA, 30 % degressive AfA — im Beispiel rund 26.700 € Steuereffekt (74.700 €, 42 %). Für Selbstständige & GmbHs. §7g Rechner inklusive.",
+  title: `Tiny House Steuervorteil ${SEO_JAHR}: IAB + AfA in Zahlen`,
+  description: `Tiny House Steuervorteil nach §7g: IAB, 40 % Sonder-AfA & 30 % degressive AfA – rund ${STEUEREFFEKT_RUND} Steuereffekt im Beispiel. Mit Rechner zum Selbsttesten.`,
   keywords: "§7g EStG tiny house, Investitionsabzugsbetrag IAB, Sonder-AfA Tiny House, tiny house IAB steuervorteil, §7g Rechner 2026",
   alternates: {
     canonical: "https://tinyhouse.investments/steuervorteil",
@@ -18,8 +48,8 @@ export const metadata = {
   openGraph: {
     ...BASE_OG,
     type: "website",
-    title: "§7g Steuervorteil für Tiny Houses: IAB & AfA erklärt | TinyInvest",
-    description: "IAB, Sonder-AfA und degressive AfA: im Beispiel rund 26.700 € Steuereffekt bei 74.700 € Kaufpreis und 42 % Grenzsteuersatz.",
+    title: `Tiny House Steuervorteil ${SEO_JAHR}: IAB + AfA in Zahlen`,
+    description: `IAB, Sonder-AfA und degressive AfA: im Beispiel rund ${STEUEREFFEKT_RUND} Steuereffekt bei 74.700 € Kaufpreis und 42 % Grenzsteuersatz.`,
     url: "https://tinyhouse.investments/steuervorteil",
   },
 };
@@ -28,11 +58,11 @@ const pageSchemas = [
   {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "Tiny House §7g Steuervorteile: IAB, Sonder-AfA & degressive AfA erklärt",
+    "headline": `Tiny House Steuervorteil ${SEO_JAHR}: IAB, Sonder-AfA & degressive AfA erklärt`,
     "description": "IAB, Sonder-AfA und degressive AfA für Tiny Houses als bewegliche Wirtschaftsgüter – allgemein erklärt mit Rechenbeispiel.",
     "url": "https://tinyhouse.investments/steuervorteil",
     "inLanguage": "de-DE",
-    "dateModified": "2026-11-03",
+    "dateModified": AKTUALISIERT,
     "author": { "@type": "Organization", "name": "TinyInvest", "url": "https://tinyhouse.investments" },
     "publisher": {
       "@type": "Organization",
@@ -49,6 +79,15 @@ const pageSchemas = [
       { "@type": "ListItem", "position": 2, "name": "§7g Steuervorteil", "item": "https://tinyhouse.investments/steuervorteil" },
     ],
   },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: faqItems.map((item) => ({
+      "@type": "Question",
+      name: item.question,
+      acceptedAnswer: { "@type": "Answer", text: item.answer },
+    })),
+  },
 ];
 
 export default function SteuerVorteilPage() {
@@ -60,8 +99,9 @@ export default function SteuerVorteilPage() {
       ))}
 
       <SubPageHeader
-        badge="§7g EStG · Steuer-Analyse 2026"
-        title="Der §7g Steuer-Hebel. Vollständig erklärt."
+        badge={`§7g EStG · Steuer-Analyse ${SEO_JAHR}`}
+        title={`Tiny House Steuervorteil ${SEO_JAHR}: Der §7g-Hebel vollständig erklärt`}
+        updated={AKTUALISIERT}
         subtitle="IAB, Sonder-AfA und degressive AfA kombiniert: Bis zu 70 % des Kaufpreises im Kaufjahr steuerlich ansetzen. Exklusiv für bewegliche Wirtschaftsgüter."
         img="/images/outside/tiny-house-escape-wald.webp"
       />
@@ -298,6 +338,22 @@ export default function SteuerVorteilPage() {
           <p className="text-gray-700 text-base leading-relaxed">
             Die Tiny House Sonderabschreibung nach §7g Abs. 5 EStG ist dabei das Herzstück: Sie greift ausschließlich bei beweglichen Wirtschaftsgütern und ist bei klassischen Gebäuden schlicht nicht verfügbar. Ein Tiny House auf Vlemmix Trailer erfüllt diese Voraussetzung kraft seiner VIN/FIN und Mobilität. Das Ergebnis: Wer heute investiert, kann den Großteil des Kaufpreises in den ersten 24 Monaten steuerlich geltend machen.
           </p>
+        </div>
+      </section>
+
+      {/* FAQ */}
+      <section className="py-16 bg-white border-t border-gray-100">
+        <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+          <h2 className="text-2xl font-black text-gray-900 mb-8 tracking-tight">Häufige Fragen zum Tiny House Steuervorteil</h2>
+          <div className="space-y-3">
+            {faqItems.map((item, i) => (
+              <div key={i} className="bg-gray-50 border border-gray-100 rounded-2xl p-6">
+                <h3 className="font-black text-gray-900 text-[14px] mb-2">{item.question}</h3>
+                <p className="text-gray-500 text-[13px] leading-relaxed">{item.answer}</p>
+              </div>
+            ))}
+          </div>
+          <p className="text-gray-400 text-[11px] mt-6">Allgemeine Informationen, keine Steuerberatung. Ob IAB und Sonder-AfA im Einzelfall greifen, prüft Ihr Steuerberater.</p>
         </div>
       </section>
 

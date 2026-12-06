@@ -5,9 +5,10 @@ import ModalButton from "../../components/ModalButton";
 import Link from "next/link";
 import Image from "next/image";
 import Script from "next/script";
+import { SEO_JAHR } from "@/app/lib/iab-facts";
 
 export const metadata = {
-  title: "Tiny House vermieten: Rendite 2026 mit Rechenbeispiel | TinyInvest",
+  title: `Tiny House vermieten: Rendite ${SEO_JAHR} realistisch gerechnet`,
   description:
     "Tiny House vermieten: Welche Rendite ist realistisch? Rechenbeispiel mit 60 % Belegung, Pacht-Abzug und ~793 €/Monat Auszahlung (~12,7 % vor Steuern).",
   keywords:
@@ -19,7 +20,7 @@ export const metadata = {
   openGraph: {
     ...BASE_OG,
     type: "article",
-    title: "Tiny House vermieten: Rendite 2026 mit Rechenbeispiel",
+    title: `Tiny House vermieten: Rendite ${SEO_JAHR} realistisch gerechnet`,
     description:
       "Umsatz minus Stellplatzpacht, dann 45 % Host, 15 % Plattform, 40 % Investor: So funktioniert das Tiny House Renditemodell – ~12,7 % vor Steuern.",
     url: "https://tinyhouse.investments/wissen/tiny-house-als-rendite",
@@ -61,11 +62,11 @@ export default function TinyHouseAlsRenditePage() {
   const articleSchema = {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "Tiny House vermieten: Rendite 2026 mit Rechenbeispiel",
+    "headline": `Tiny House vermieten: Rendite ${SEO_JAHR} realistisch gerechnet`,
     "description": "Wie funktioniert die Rendite eines Tiny Houses? Mieteinnahmen, Cashflow-Analyse, 40 % Investor-Anteil, Belegungsquote und vollständiges 5-Jahres-Modell erklärt.",
     "url": "https://tinyhouse.investments/wissen/tiny-house-als-rendite",
     "datePublished": "2026-04-14",
-    "dateModified": "2026-11-03",
+    "dateModified": "2026-12-06",
     "author": { "@type": "Person", "name": "Noah Stein", "url": "https://www.linkedin.com/in/noah-stein-a5b486182/" },
     "publisher": { "@type": "Organization", "name": "TinyInvest", "logo": { "@type": "ImageObject", "url": "https://tinyhouse.investments/logo1.png" } },
     "image": { "@type": "ImageObject", "url": "https://tinyhouse.investments/images/outside/tiny-house-renditeobjekt-aussen.webp" },
@@ -107,9 +108,9 @@ export default function TinyHouseAlsRenditePage() {
             <span className="text-gray-300">/</span>
             <span className="text-green-700 font-semibold">Renditemodell</span>
           </div>
-          <span className="text-green-700 font-semibold text-xs uppercase tracking-widest">Cashflow · Ertragsmodell · 2026</span>
+          <span className="text-green-700 font-semibold text-xs uppercase tracking-widest">Cashflow · Ertragsmodell · {SEO_JAHR}</span>
           <h1 className="text-3xl sm:text-4xl font-black text-gray-900 mt-3 mb-4 tracking-tight leading-tight">
-            Tiny House vermieten: Rendite 2026 mit Rechenbeispiel
+            Tiny House vermieten: Rendite {SEO_JAHR} realistisch gerechnet
           </h1>
           <div className="flex items-center gap-3 mt-3 mb-6">
             <div className="w-8 h-8 rounded-full bg-green-700 flex items-center justify-center text-white font-black text-xs shrink-0">NS</div>
@@ -118,7 +119,7 @@ export default function TinyHouseAlsRenditePage() {
               <span>·</span>
               <span>TinyInvest Redaktion</span>
               <span>·</span>
-              <time dateTime="2026-11-03">Aktualisiert am 3. November 2026</time>
+              <time dateTime="2026-12-06">Aktualisiert am 6. Dezember 2026</time>
             </div>
           </div>
           <p className="text-gray-500 text-base leading-relaxed max-w-2xl">
@@ -175,7 +176,7 @@ export default function TinyHouseAlsRenditePage() {
             </p>
           </div>
 
-          <h2 className="text-2xl font-black text-gray-900 mb-5 tracking-tight">über lokale Partner betrieben – echter Mieteinnahmen als Eigentümer</h2>
+          <h2 className="text-2xl font-black text-gray-900 mb-5 tracking-tight">Tiny House vermieten über lokale Partner: echte Mieteinnahmen als Eigentümer</h2>
           <div className="max-w-3xl mb-10">
             <p className="text-gray-700 text-base leading-relaxed">
               Ein weiterer entscheidender Faktor für den Erfolg ist die Integration in ein professionelles Bewirtschaftungskonzept, wie es TinyInvest ermöglicht. Für den einzelnen Anleger wäre es operativ kaum zu bewältigen, sich um Standortsuche, Baugenehmigung, Marketing, Gästebetreuung und Instandhaltung eines einzelnen Hauses zu kümmern. Das Modell des Managed Marketplace löst dieses Problem, indem es die Rollen zwischen Investor, Host und Plattform klar verteilt: Der Investor stellt das Kapital und wird rechtmäßiger Eigentümer des Hauses, während spezialisierte Betreiber vor Ort für die maximale Auslastung sorgen. Diese Arbeitsteilung garantiert, dass das Investment ein echtes passives Einkommen generiert, bei dem der Anleger von der Skalierbarkeit und der Professionalität eines Netzwerks profitiert, ohne selbst operativ tätig werden zu müssen. Die Standorte werden dabei nach strengen Kriterien ausgewählt, die sowohl die touristische Attraktivität als auch die rechtliche Sicherheit der Aufstellung berücksichtigen. Da die Nachfrage nach solchen nachhaltigen Urlaubsformen stetig wächst und das Angebot durch begrenzte Stellflächen limitiert bleibt, ist mit einer langfristigen Wertstabilität der Objekte zu rechnen.

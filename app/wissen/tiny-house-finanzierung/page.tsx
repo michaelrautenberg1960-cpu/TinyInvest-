@@ -5,11 +5,12 @@ import ModalButton from "../../components/ModalButton";
 import Link from "next/link";
 import Image from "next/image";
 import Script from "next/script";
+import { SEO_JAHR } from "@/app/lib/iab-facts";
 
 export const metadata = {
-  title: "Tiny House finanzieren 2026: Kredit, Leasing oder Cash? | TinyInvest",
+  title: `Tiny House finanzieren ${SEO_JAHR}: Kredit, Leasing oder Cash?`,
   description:
-    "Wie finanziert man ein Tiny House als Kapitalanlage? Kredit, Leasing oder Barzahlung – Vergleich mit Steuereffekt. §7g macht Cash zur klügsten Option.",
+    "Tiny House finanzieren: Kredit, Leasing oder Barzahlung? Direktvergleich mit Steuereffekt – und warum Leasing für den §7g IAB nicht funktioniert.",
   keywords:
     "tiny house finanzieren, tiny house kredit 2026, tiny house leasing, tiny house investment finanzierung, tiny house kaufen finanzierung",
   authors: [{ name: "Noah Stein", url: "https://www.linkedin.com/in/noah-stein-a5b486182/" }],
@@ -19,9 +20,9 @@ export const metadata = {
   openGraph: {
     ...BASE_OG,
     type: "article",
-    title: "Tiny House finanzieren 2026: Kredit, Leasing oder Cash?",
+    title: `Tiny House finanzieren ${SEO_JAHR}: Kredit, Leasing oder Cash?`,
     description:
-      "§7g macht Cash zur besten Finanzierungsoption für Tiny House Investments. Vollständiger Vergleich 2026.",
+      `Kredit, Leasing oder Barzahlung: Vergleich der Finanzierungsoptionen für Tiny House Investments ${SEO_JAHR}.`,
     url: "https://tinyhouse.investments/wissen/tiny-house-finanzierung",
   },
 };
@@ -53,11 +54,11 @@ export default function TinyHouseFinanzierungPage() {
   const articleSchema = {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "Tiny House finanzieren 2026: Kredit, Leasing oder Cash?",
+    "headline": `Tiny House finanzieren ${SEO_JAHR}: Kredit, Leasing oder Cash?`,
     "description": "Wie finanziert man ein Tiny House als Kapitalanlage? Kredit, Leasing oder Barzahlung – Vergleich mit Steuereffekt. §7g macht Cash zur klügsten Option.",
     "url": "https://tinyhouse.investments/wissen/tiny-house-finanzierung",
     "datePublished": "2026-04-14",
-    "dateModified": "2026-04-14",
+    "dateModified": "2026-12-06",
     "author": { "@type": "Person", "name": "Noah Stein", "url": "https://www.linkedin.com/in/noah-stein-a5b486182/" },
     "publisher": { "@type": "Organization", "name": "TinyInvest", "logo": { "@type": "ImageObject", "url": "https://tinyhouse.investments/logo1.png" } },
     "image": { "@type": "ImageObject", "url": "https://tinyhouse.investments/images/outside/tiny-house-escape-wald.webp" },
@@ -99,9 +100,9 @@ export default function TinyHouseFinanzierungPage() {
             <span className="text-gray-300">/</span>
             <span className="text-green-700 font-semibold">Finanzierung</span>
           </div>
-          <span className="text-green-700 font-semibold text-xs uppercase tracking-widest">Finanzierungs-Guide · 2026</span>
+          <span className="text-green-700 font-semibold text-xs uppercase tracking-widest">Finanzierungs-Guide · {SEO_JAHR}</span>
           <h1 className="text-3xl sm:text-4xl font-black text-gray-900 mt-3 mb-4 tracking-tight leading-tight">
-            Tiny House finanzieren 2026: Kredit, Leasing oder Cash?
+            Tiny House finanzieren {SEO_JAHR}: Kredit, Leasing oder Cash?
           </h1>
           <div className="flex items-center gap-3 mt-3 mb-6">
             <div className="w-8 h-8 rounded-full bg-green-700 flex items-center justify-center text-white font-black text-xs shrink-0">NS</div>
@@ -110,7 +111,7 @@ export default function TinyHouseFinanzierungPage() {
               <span>·</span>
               <span>TinyInvest Redaktion</span>
               <span>·</span>
-              <time dateTime="2026-04-15">15. April 2026</time>
+              <time dateTime="2026-12-06">Aktualisiert am 6. Dezember 2026</time>
             </div>
           </div>
           <p className="text-gray-500 text-base leading-relaxed max-w-2xl">
@@ -183,7 +184,7 @@ export default function TinyHouseFinanzierungPage() {
             <Image src="/images/outside/tiny-house-wald-naturstandort.webp" alt="Tiny House Standort Natur" fill className="object-cover" priority sizes="(max-width: 768px) 100vw, 896px" />
           </div>
 
-          <h2 className="text-2xl font-black text-gray-900 mb-6 tracking-tight">Cash vs. Kredit vs. Leasing – Direktvergleich</h2>
+          <h2 className="text-2xl font-black text-gray-900 mb-6 tracking-tight">Tiny House Finanzierung: Cash vs. Kredit vs. Leasing im Direktvergleich</h2>
           <div className="bg-white rounded-2xl border border-gray-100 overflow-hidden shadow-sm mb-10">
             <div className="overflow-x-auto">
               <table className="w-full">
