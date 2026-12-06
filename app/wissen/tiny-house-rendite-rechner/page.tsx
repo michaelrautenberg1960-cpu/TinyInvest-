@@ -266,7 +266,7 @@ export default function TinyHouseRenditeRechnerPage() {
           {/* CTA Rechner */}
           <div className="bg-green-700 rounded-2xl p-8 text-white text-center mb-14">
             <h3 className="text-xl font-black mb-3">Deine persönliche Rendite berechnen</h3>
-            <p className="text-green-100 text-sm mb-6 max-w-lg mx-auto">Unser interaktiver Rechner berechnet IRR, NPV und Break-even für deine individuelle Situation – Kaufpreis, Steuersatz und Belegungsquote anpassbar.</p>
+            <p className="text-green-100 text-sm mb-6 max-w-lg mx-auto">Unser interaktiver Rechner berechnet IRR, NPV und Break-even mit deinen eigenen Annahmen – Kaufpreis, Steuersatz und Belegungsquote anpassbar. Unverbindliche Beispielrechnung, keine Steuerberatung.</p>
             <div className="flex flex-wrap gap-3 justify-center">
               <Link href="/rechner/rendite" className="bg-white text-green-800 hover:bg-green-50 font-bold px-8 py-3.5 rounded-full text-sm transition-all">Rendite-Rechner starten →</Link>
               <Link href="/rechner/iab" className="border border-white/30 text-white hover:border-white font-semibold px-6 py-3.5 rounded-full text-sm transition-all">IAB-Rechner →</Link>

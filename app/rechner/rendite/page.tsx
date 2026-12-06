@@ -206,9 +206,9 @@ export default function RenditeRechnerPage() {
 
           <div className="bg-gray-900 rounded-2xl p-8 text-white text-center">
             <p className="text-[11px] text-gray-400 uppercase tracking-widest font-semibold mb-3">Bereit für den nächsten Schritt?</p>
-            <h3 className="text-xl font-black mb-3">Persönliche Rendite-Analyse anfordern</h3>
+            <h3 className="text-xl font-black mb-3">Investitionsunterlagen anfordern</h3>
             <p className="text-gray-400 text-sm mb-6 max-w-md mx-auto">
-              IRR-Prognose, §7g-Berechnung und Investitionsunterlagen – kostenlos und unverbindlich.
+              Produktunterlagen, Beispielrechnung und allgemeines §7g-Factsheet – kostenlos und unverbindlich.
             </p>
             <div className="flex flex-wrap gap-3 justify-center">
               <ModalButton className="bg-green-600 hover:bg-green-500 text-white font-bold px-8 py-3.5 rounded-full text-sm transition-all">

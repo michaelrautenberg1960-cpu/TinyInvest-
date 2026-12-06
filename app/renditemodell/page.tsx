@@ -270,7 +270,7 @@ export default function RenditeModellPage() {
           <p className="text-[11px] text-gray-400 uppercase tracking-widest font-semibold mb-3">Bereit zum nächsten Schritt?</p>
           <h3 className="text-2xl font-black text-gray-900 mb-4 tracking-tight">Vollständiges Investor-Paket anfordern</h3>
           <p className="text-gray-500 text-sm mb-6">
-            IRR-Analyse, §7g-Berechnung und individuelle Rendite-Prognose für Ihre Situation.
+            Produktunterlagen, Beispielrechnung und allgemeines §7g-Factsheet – für das Gespräch mit Ihrem Steuerberater.
           </p>
           <div className="flex flex-wrap gap-3 justify-center">
             <ModalButton className="bg-green-700 hover:bg-green-800 text-white font-bold px-8 py-3.5 rounded-full text-sm transition-all shadow-sm">
