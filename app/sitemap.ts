@@ -222,6 +222,12 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       priority: 0.85,
     },
     {
+      url: `${BASE_URL}/wissen/tiny-house-investment-einsteiger`,
+      lastModified: "2026-12-06",
+      changeFrequency: "monthly",
+      priority: 0.9,
+    },
+    {
       url: `${BASE_URL}/wissen/iab-laeuft-aus`,
       lastModified: "2026-12-02",
       changeFrequency: "monthly",

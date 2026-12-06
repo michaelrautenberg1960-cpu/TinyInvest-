@@ -995,7 +995,8 @@ export default function TinyHouseKapitalanlagePage() {
               Das Steuerrisiko solltest du ebenfalls realistisch einordnen. Die §7g-Regeln gelten seit Jahren und wurden zuletzt eher ausgeweitet als eingeschränkt, eine Garantie für die Zukunft gibt es aber nicht. Kaufe ein Tiny House deshalb nur, wenn es sich auch ohne den Steuereffekt als Investment für dich trägt. Der Steuervorteil sollte das Sahnehäubchen sein, nicht die einzige Begründung.
             </p>
             <p>
-              Beim Wiederverkaufswert gilt: Ein Tiny House ist ein Gebrauchsgut und verliert an Wert, ähnlich wie ein Fahrzeug. Eine Wertsteigerung wie bei Grundstücken ist nicht zu erwarten. Gute Pflege, ein dokumentierter Wartungszustand und eine hochwertige Bauweise helfen, einen ordentlichen Restwert zu erhalten.
+              Beim Wiederverkaufswert gilt: Eine Wertsteigerung wie bei Grundstücken ist nicht zu erwarten, der Restwert wird aber oft unterschätzt. Durch Steuereffekt und laufende Einnahmen ist das Haus wirtschaftlich schnell abbezahlt. Danach kannst du es weiter vermieten, an einem neuen Standort aufstellen oder verkaufen. Gute Pflege und ein dokumentierter Wartungszustand helfen dabei. Ein späterer Verkauf oder eine Entnahme ist steuerpflichtig; das planst du mit deinem Steuerberater. Mehr dazu im{" "}
+              <Link href="/wissen/tiny-house-investment-einsteiger" className="text-green-700 font-semibold hover:underline">Einsteiger-Ratgeber</Link>.
             </p>
           </div>
 

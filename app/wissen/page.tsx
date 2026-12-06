@@ -35,6 +35,15 @@ const featured = {
 
 const articles = [
   {
+    href: "/wissen/tiny-house-investment-einsteiger",
+    badge: "Neu · Einstieg",
+    badgeColor: "bg-green-100 text-green-700",
+    title: "Tiny House Investment für Einsteiger: Was du brauchst",
+    desc: "Kapital, Modell, Stellplatz, Genehmigung, Betrieb und Steuern – der einfache Einstieg mit 5 Schritten, Rechenbeispiel und ehrlichen Antworten.",
+    tags: ["Einstieg", "Checkliste", "Rendite", "FAQ"],
+    img: "/images/outside/tiny-house-escape-hero.webp",
+  },
+  {
     href: "/wissen/tiny-house-vs-eigentumswohnung",
     badge: "Vergleich",
     badgeColor: "bg-blue-100 text-blue-700",
