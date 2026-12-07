@@ -35,8 +35,8 @@ const faqItems = [
 ];
 
 export const metadata = {
-  title: `Tiny House Rendite ${SEO_JAHR}: So rechnet sich das Modell`,
-  description: "Tiny House Rendite im Beispiel: ~793 €/Monat Auszahlung, ~12,7 % p.a. vor Steuern plus §7g-Steuereffekt. Aufteilung, Rechner & Risiken transparent erklärt.",
+  title: `Tiny House Renditemodell ${SEO_JAHR}: So rechnet es sich`,
+  description: "Tiny House Renditemodell im Beispiel: ~793 €/Monat Auszahlung, ~12,7 % p.a. vor Steuern plus §7g-Steuereffekt. Aufteilung, Rechner & Risiken erklärt.",
   keywords: "tiny house rendite, tiny house IRR, §7g rendite berechnen, tiny house mieteinnahmen, ferienhausrendite 2026",
   alternates: {
     canonical: "https://tinyhouse.investments/renditemodell",
@@ -44,8 +44,8 @@ export const metadata = {
   openGraph: {
     ...BASE_OG,
     type: "website",
-    title: `Tiny House Rendite ${SEO_JAHR}: So rechnet sich das Modell`,
-    description: "Tiny House Rendite im Beispiel: ~793 €/Monat Auszahlung, ~12,7 % p.a. vor Steuern plus §7g-Steuereffekt. Aufteilung, Rechner & Risiken transparent erklärt.",
+    title: `Tiny House Renditemodell ${SEO_JAHR}: So rechnet es sich`,
+    description: "Tiny House Renditemodell im Beispiel: ~793 €/Monat Auszahlung, ~12,7 % p.a. vor Steuern plus §7g-Steuereffekt. Aufteilung, Rechner & Risiken erklärt.",
     url: "https://tinyhouse.investments/renditemodell",
   },
 };

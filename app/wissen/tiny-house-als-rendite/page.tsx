@@ -8,9 +8,9 @@ import Script from "next/script";
 import { SEO_JAHR } from "@/app/lib/iab-facts";
 
 export const metadata = {
-  title: `Tiny House vermieten: Rendite ${SEO_JAHR} realistisch gerechnet`,
+  title: `Tiny House kaufen und vermieten: Rendite ${SEO_JAHR} im Check`,
   description:
-    "Tiny House vermieten: Welche Rendite ist realistisch? Rechenbeispiel mit 60 % Belegung, Pacht-Abzug und ~793 €/Monat Auszahlung (~12,7 % vor Steuern).",
+    "Tiny House kaufen und vermieten: Welche Rendite ist realistisch? Beispiel mit 60 % Belegung, Pacht-Abzug und ~793 €/Monat Auszahlung (~12,7 % vor Steuern).",
   keywords:
     "tiny house rendite, tiny house cashflow, tiny house mieteinnahmen, rendite ferienimmobilien 2026, tiny house investment rendite berechnen",
   authors: [{ name: "Noah Stein", url: "https://www.linkedin.com/in/noah-stein-a5b486182/" }],
@@ -20,7 +20,7 @@ export const metadata = {
   openGraph: {
     ...BASE_OG,
     type: "article",
-    title: `Tiny House vermieten: Rendite ${SEO_JAHR} realistisch gerechnet`,
+    title: `Tiny House kaufen und vermieten: Rendite ${SEO_JAHR} im Check`,
     description:
       "Umsatz minus Stellplatzpacht, dann 45 % Host, 15 % Plattform, 40 % Investor: So funktioniert das Tiny House Renditemodell – ~12,7 % vor Steuern.",
     url: "https://tinyhouse.investments/wissen/tiny-house-als-rendite",

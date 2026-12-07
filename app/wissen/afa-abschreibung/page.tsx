@@ -8,7 +8,7 @@ import Script from "next/script";
 import { SEO_JAHR, STEUEREFFEKT_RUND } from "@/app/lib/iab-facts";
 
 export const metadata = {
-  title: `Tiny House Abschreibung ${SEO_JAHR}: 70 % AfA im ersten Jahr?`,
+  title: `Abschreibung Tiny House ${SEO_JAHR}: 70 % AfA im ersten Jahr?`,
   description: `Tiny House abschreiben in 8 statt 50 Jahren: bis zu 70 % im Kaufjahr. Rechenbeispiel 74.700 € → rund ${STEUEREFFEKT_RUND} Steuereffekt. Jetzt durchrechnen.`,
   keywords: "abschreibung tiny house, tiny house abschreibung, tiny house abschreiben, tiny house steuern sparen, tiny house steuervorteile 2026, investitionsabzugsbetrag tiny house, tiny house kapitalanlage steuer",
   authors: [{ name: "Noah Stein", url: "https://www.linkedin.com/in/noah-stein-a5b486182/" }],
@@ -16,7 +16,7 @@ export const metadata = {
   openGraph: {
     ...BASE_OG,
     type: "article",
-    title: `Tiny House Abschreibung ${SEO_JAHR}: 70 % AfA im ersten Jahr?`,
+    title: `Abschreibung Tiny House ${SEO_JAHR}: 70 % AfA im ersten Jahr?`,
     description: `Tiny House abschreiben in 8 statt 50 Jahren: bis zu 70 % im Kaufjahr. Rechenbeispiel 74.700 € → rund ${STEUEREFFEKT_RUND} Steuereffekt. Jetzt durchrechnen.`,
     url: "https://tinyhouse.investments/wissen/afa-abschreibung",
   },
@@ -162,7 +162,7 @@ export default function AfaAbschreibungPage() {
 
           {/* Vergleich Gebäude vs. Tiny House */}
           <div className="mb-12">
-            <h2 className="text-2xl font-black text-gray-900 mb-6 tracking-tight">Warum ist das Tiny House kein Gebäude?</h2>
+            <h2 className="text-2xl font-black text-gray-900 mb-6 tracking-tight">Tiny House als bewegliches Wirtschaftsgut: Warum kein Gebäude?</h2>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
               <div className="bg-red-50 border border-red-100 rounded-2xl p-6">
                 <h3 className="font-black text-gray-900 mb-3 text-base">Klassisches Gebäude (ETW)</h3>

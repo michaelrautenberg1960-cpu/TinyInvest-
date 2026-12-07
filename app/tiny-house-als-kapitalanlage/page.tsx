@@ -10,7 +10,7 @@ import { SEO_JAHR, STEUEREFFEKT_RUND } from "@/app/lib/iab-facts";
 export const metadata = {
   title: `Tiny House als Kapitalanlage ${SEO_JAHR}: Lohnt es sich?`,
   description:
-    `Tiny House als Kapitalanlage ab 74.700 €: ~793 €/Monat Beispiel-Auszahlung, §7g-Steuereffekt ~${STEUEREFFEKT_RUND}. Kosten, Rendite & Risiken ehrlich gerechnet.`,
+    `Tiny House als Kapitalanlage & Investment ab 74.700 €: ~793 €/Monat Beispiel-Auszahlung, §7g-Steuereffekt ~${STEUEREFFEKT_RUND}. Kosten, Rendite & Risiken im Check.`,
   keywords:
     "tiny house kapitalanlage, tiny house als kapitalanlage, tiny house investment, tiny house kaufen investment, tiny house investieren 2026, tiny house investor werden, §7g investment",
   authors: [{ name: "Noah Stein", url: "https://www.linkedin.com/in/noah-stein-a5b486182/" }],
@@ -1080,9 +1080,17 @@ export default function TinyHouseKapitalanlagePage() {
           <div className="flex flex-wrap gap-2 justify-center text-[12px]">
             <Link href="/wissen" className="text-green-700 hover:underline font-semibold">Wissens-Hub →</Link>
             <span className="text-gray-300">·</span>
-            <Link href="/steuervorteil" className="text-gray-500 hover:text-green-700 transition-colors">§7g Steueranalyse</Link>
+            <Link href="/steuervorteil" className="text-gray-500 hover:text-green-700 transition-colors">Tiny House Steuervorteil</Link>
             <span className="text-gray-300">·</span>
-            <Link href="/renditemodell" className="text-gray-500 hover:text-green-700 transition-colors">Renditemodell</Link>
+            <Link href="/renditemodell" className="text-gray-500 hover:text-green-700 transition-colors">Tiny House Renditemodell</Link>
+            <span className="text-gray-300">·</span>
+            <Link href="/wissen/afa-abschreibung" className="text-gray-500 hover:text-green-700 transition-colors">Abschreibung Tiny House</Link>
+            <span className="text-gray-300">·</span>
+            <Link href="/wissen/tiny-house-als-rendite" className="text-gray-500 hover:text-green-700 transition-colors">Tiny House kaufen und vermieten</Link>
+            <span className="text-gray-300">·</span>
+            <Link href="/konfigurator" className="text-gray-500 hover:text-green-700 transition-colors">Tiny House Konfigurator</Link>
+            <span className="text-gray-300">·</span>
+            <Link href="/wissen/tiny-house-finanzierung" className="text-gray-500 hover:text-green-700 transition-colors">Tiny House Leasing & Finanzierung</Link>
             <span className="text-gray-300">·</span>
             <Link href="/wissen/senioren" className="text-gray-500 hover:text-green-700 transition-colors">Für Senioren</Link>
           </div>

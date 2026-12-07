@@ -93,7 +93,7 @@ const pageSchemas = [
 export const metadata: Metadata = {
   title: "Tiny House Konfigurator: Preis berechnen & PDF-Angebot",
   description:
-    "Tiny House Konfigurator: Escape 660 ab 74.700 € netto als Komplettpaket, On- oder Off-Grid. Preis in wenigen Klicks berechnen, PDF-Angebot sofort.",
+    "Tiny House & Mikrohaus Konfigurator: Escape 660 ab 74.700 € netto, schlüsselfertig konfigurieren, On- oder Off-Grid. Preis berechnen, PDF-Angebot sofort.",
   keywords:
     "tiny house konfigurator, tiny house komplettpaket, tiny house preis berechnen, tiny house angebot, tiny house kaufen preis 2026",
   alternates: {
