@@ -57,9 +57,9 @@ const faqItems = [
       "Ein bewegliches Wirtschaftsgut ist nicht dauerhaft fest mit dem Boden verbunden. Tiny Houses auf Vlemmix Trailern haben eine eigene Fahrgestellnummer, sind straßenzugelassen und transportierbar. Das Finanzamt klassifiziert sie wie Fahrzeuge oder Maschinen — mit einer Nutzungsdauer von 8 Jahren statt 50 Jahren bei Gebäuden. Das ist der Schlüssel zu den kurzen, effektiven Abschreibungszeiträumen.",
   },
   {
-    question: "Was ist der Investitionsabzugsbetrag Tiny House?",
+    question: "Welche Rolle spielt der IAB im §7g-Modell?",
     answer:
-      "Der Investitionsabzugsbetrag (IAB) für ein Tiny House ist eine steuerliche Begünstigung nach §7g Abs. 1 EStG: Du setzt bis zu 50 % des geplanten Kaufpreises gewinnmindernd ab – noch bevor du das Haus kaufst. Beim Escape 660 On-Grid für 74.700 € netto sind das bis zu 37.350 € IAB, was bei 42 % Grenzsteuersatz die Steuer rechnerisch um etwa 15.700 € senkt. Der Investitionsabzugsbetrag Tiny House ist deshalb so wirkungsvoll, weil er mit Sonder-AfA und degressiver AfA im Kaufjahr kombiniert werden kann.",
+      "Der Investitionsabzugsbetrag (IAB) ist der erste Baustein des §7g-Modells (§7g Abs. 1 EStG): Du setzt bis zu 50 % des geplanten Kaufpreises gewinnmindernd ab – noch bevor du das Haus kaufst. Beim Escape 660 On-Grid für 74.700 € netto sind das bis zu 37.350 € IAB, was bei 42 % Grenzsteuersatz die Steuer rechnerisch um etwa 15.700 € senkt. Seine volle Wirkung entfaltet der IAB erst in Kombination mit Sonder-AfA und degressiver AfA im Kaufjahr. Voraussetzungen und Fristen im Detail erklärt unser IAB-Guide.",
   },
   {
     question: "Wie hoch ist die Tiny House Sonderabschreibung?",
@@ -78,7 +78,7 @@ const subGuides = [
   },
   {
     href: "/wissen/afa-abschreibung",
-    title: "§7g AfA & Sonder-Abschreibung erklärt",
+    title: "Abschreibung Tiny House: AfA & Sonder-AfA erklärt",
     desc: "IAB, Sonder-AfA (40 %), degressive AfA (30 %) mit konkreten Rechenbeispielen.",
     badge: "Steuer-Deep-Dive",
     color: "bg-amber-100 text-amber-700",
