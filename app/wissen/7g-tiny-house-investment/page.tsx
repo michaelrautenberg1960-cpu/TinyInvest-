@@ -64,7 +64,7 @@ const faqItems = [
   {
     question: "Wie hoch ist die Tiny House Sonderabschreibung?",
     answer:
-      "Die Tiny House Sonderabschreibung beträgt 40 % des Kaufpreises (nach IAB-Auflösung) und greift im Kaufjahr zusätzlich zur regulären AfA. Sie ist in §7g Abs. 5 EStG geregelt und gilt in dieser Höhe für Anschaffungen ab 2024. Kombiniert mit der degressiven AfA (30 %, für Anschaffungen vom 01.07.2025 bis 31.12.2027) ergibt sich im Kaufjahr eine Sofortabschreibung von 70 % auf den Restwert nach IAB. Das ist bei keiner anderen vergleichbaren Assetklasse möglich.",
+      "Die Tiny House Sonderabschreibung beträgt bis zu 40 % der Anschaffungskosten – nach einem IAB der um ihn geminderten Anschaffungskosten. Sie ist in §7g Abs. 5 EStG geregelt, gilt in dieser Höhe für Anschaffungen nach dem 31.12.2023 und kann im Kaufjahr oder verteilt auf fünf Jahre genutzt werden. Zusätzlich ist die degressive AfA von bis zu 30 % möglich (Anschaffungen vom 01.07.2025 bis 31.12.2027, im Kaufjahr zeitanteilig). Bei Anschaffung im Januar lassen sich so im Kaufjahr bis zu 70 % dieser Bemessungsgrundlage abschreiben; der IAB selbst wirkt bereits in einem Jahr vor dem Kauf. Ob die Voraussetzungen im Einzelfall erfüllt sind, prüft dein Steuerberater.",
   },
 ];
 
