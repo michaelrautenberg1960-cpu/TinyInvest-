@@ -8,8 +8,6 @@ interface SubPageHeaderProps {
   subtitle: string;
   breadcrumb?: string;
   img?: string;
-  /** ISO-Datum der letzten inhaltlichen Aktualisierung, wird sichtbar angezeigt */
-  updated?: string;
 }
 
 export default function SubPageHeader({
@@ -18,7 +16,6 @@ export default function SubPageHeader({
   subtitle,
   breadcrumb = "Plattform",
   img = "/images/outside/tiny-house-escape-sachwert.webp",
-  updated,
 }: SubPageHeaderProps) {
   return (
     <section className="relative pt-32 pb-20 overflow-hidden isolate transform-gpu">
@@ -53,12 +50,6 @@ export default function SubPageHeader({
         <p className="text-white/70 text-base max-w-xl leading-relaxed mb-8">
           {subtitle}
         </p>
-
-        {updated && (
-          <p className="text-white/50 text-[12px] -mt-4 mb-8">
-            TinyInvest Redaktion · <time dateTime={updated}>Aktualisiert am {new Date(updated).toLocaleDateString("de-DE", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" })}</time>
-          </p>
-        )}
 
         <div className="flex flex-wrap gap-3">
           <ModalButton className="bg-green-600 hover:bg-green-500 text-white font-bold px-6 py-3 rounded-full text-sm transition-all shadow-lg">

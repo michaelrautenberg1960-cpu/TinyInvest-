@@ -130,19 +130,13 @@ export const IAB_FAQ: FaqItem[] = [
 // ── llms.txt ────────────────────────────────────────────────────────────────
 
 const LLMS_PAGES: { title: string; path: string; desc: string }[] = [
-  { title: "IAB Tiny House (Investitionsabzugsbetrag §7g EStG)", path: "/wissen/iab-tiny-house", desc: "Definition, Kennzahlen mit Rechtsgrundlage, Fristen, Rechenbeispiel und FAQ zum IAB bei Tiny Houses." },
+  { title: "IAB Tiny House (Investitionsabzugsbetrag §7g EStG)", path: "/wissen/iab-tiny-house", desc: "Voraussetzungen, Fristen, Rechenbeispiel und FAQ zum IAB bei Tiny Houses." },
   { title: "§7g Tiny House Investment – Leitfaden", path: "/wissen/7g-tiny-house-investment", desc: "IAB, Sonder-AfA und degressive AfA im Zusammenspiel." },
   { title: "AfA & Abschreibung beim Tiny House", path: "/wissen/afa-abschreibung", desc: "Lineare, degressive und Sonder-AfA für bewegliche Wirtschaftsgüter." },
   { title: "IAB-Rechner", path: "/rechner/iab", desc: "Unverbindliche Beispielrechnung des IAB-Effekts nach Kaufpreis und Steuersatz." },
-  { title: "IAB läuft aus", path: "/wissen/iab-laeuft-aus", desc: "Investitionsfristen für IABs aus 2023 bis 2026, Folgen der Rückgängigmachung und Optionen." },
   { title: "Steuerliche Risiken", path: "/wissen/tiny-house-steuer-risiken", desc: "Wann IAB und Sonder-AfA rückgängig gemacht werden und worauf zu achten ist." },
   { title: "Tiny House als Kapitalanlage", path: "/tiny-house-als-kapitalanlage", desc: "Betreibermodell, Einnahmenaufteilung, Standorte." },
-  { title: "Tiny House Investment für Einsteiger", path: "/wissen/tiny-house-investment-einsteiger", desc: "Was man braucht, 5 Schritte zum Start, Rechenbeispiel, Restwert und FAQ." },
   { title: "So funktioniert es", path: "/so-funktioniert-es", desc: "Ablauf vom Kauf bis zur Vermietung." },
-  { title: "Tiny House vs. Festgeld", path: "/wissen/tiny-house-vs-festgeld", desc: "Sicherheit, Ertrag, Inflation und Steuern von Festgeld und Tiny House im Vergleich." },
-  { title: "Tiny House vs. Ferienwohnung", path: "/wissen/tiny-house-vs-ferienwohnung", desc: "Kapitalbedarf, Rendite, Genehmigung und Abschreibung beider Ferienimmobilien." },
-  { title: "Container-Direktinvestment vs. Tiny House", path: "/wissen/container-direktinvestment-alternative", desc: "Zwei bewegliche Sachwerte: Rückmiete vs. Ferienvermietung, Risiken und §7g." },
-  { title: "Wohnmobil vermieten vs. Tiny House", path: "/wissen/wohnmobil-vermieten-kapitalanlage", desc: "Saison, Verschleiß, Aufwand und §7g bei Wohnmobil und Tiny House." },
   { title: "Wissens-Hub", path: "/wissen", desc: "Alle Ratgeber zu Steuern, Finanzierung und Zielgruppen." },
 ];
 

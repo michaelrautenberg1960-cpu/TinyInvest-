@@ -5,12 +5,11 @@ import ModalButton from "../../components/ModalButton";
 import Link from "next/link";
 import Image from "next/image";
 import Script from "next/script";
-import { SEO_JAHR } from "@/app/lib/iab-facts";
 
 export const metadata = {
-  title: `Tiny House Genehmigung ${SEO_JAHR}: Was brauche ich wirklich?`,
+  title: "Tiny House Genehmigung 2026: Was du wirklich brauchst | TinyInvest",
   description:
-    `Braucht ein Tiny House eine Baugenehmigung? Stellplatz, Baurecht, Bebauungsplan & Dauerwohnen – klare Antworten für Deutschland ${SEO_JAHR}, Schritt für Schritt.`,
+    "Braucht ein Tiny House eine Baugenehmigung? Alles über Stellplatz, Baurecht, Bebauungsplan und Dauerwohnen. Klare Antworten für Deutschland 2026.",
   keywords:
     "tiny house genehmigung, tiny house stellplatz genehmigung, tiny house baurecht deutschland, tiny house bebauungsplan, tiny house wohnrecht 2026",
   authors: [{ name: "Noah Stein", url: "https://www.linkedin.com/in/noah-stein-a5b486182/" }],
@@ -20,7 +19,7 @@ export const metadata = {
   openGraph: {
     ...BASE_OG,
     type: "article",
-    title: `Tiny House Genehmigung ${SEO_JAHR}: Was brauche ich wirklich?`,
+    title: "Tiny House Genehmigung 2026: Was du wirklich brauchst",
     description: "Stellplatz, Baurecht, Bebauungsplan – klare Antworten für Tiny House Investoren in Deutschland.",
     url: "https://tinyhouse.investments/wissen/tiny-house-genehmigung",
   },
@@ -53,11 +52,11 @@ export default function GenehmigungPage() {
   const articleSchema = {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": `Tiny House Genehmigung ${SEO_JAHR}: Was brauche ich wirklich?`,
+    "headline": "Tiny House Genehmigung 2026: Was du wirklich brauchst",
     "description": "Braucht ein Tiny House eine Baugenehmigung? Alles über Stellplatz, Baurecht, Bebauungsplan und Dauerwohnen. Klare Antworten für Deutschland 2026.",
     "url": "https://tinyhouse.investments/wissen/tiny-house-genehmigung",
     "datePublished": "2026-04-14",
-    "dateModified": "2026-12-06",
+    "dateModified": "2026-12-14",
     "author": { "@type": "Person", "name": "Noah Stein", "url": "https://www.linkedin.com/in/noah-stein-a5b486182/" },
     "publisher": { "@type": "Organization", "name": "TinyInvest", "logo": { "@type": "ImageObject", "url": "https://tinyhouse.investments/logo1.png" } },
     "image": { "@type": "ImageObject", "url": "https://tinyhouse.investments/images/outside/tiny-house-stellplatz-standort.webp" },
@@ -99,9 +98,9 @@ export default function GenehmigungPage() {
             <span className="text-gray-300">/</span>
             <span className="text-green-700 font-semibold">Genehmigung</span>
           </div>
-          <span className="text-green-700 font-semibold text-xs uppercase tracking-widest">Rechtlicher Guide · {SEO_JAHR}</span>
+          <span className="text-green-700 font-semibold text-xs uppercase tracking-widest">Rechtlicher Guide · 2026</span>
           <h1 className="text-3xl sm:text-4xl font-black text-gray-900 mt-3 mb-4 tracking-tight leading-tight">
-            Tiny House Genehmigung {SEO_JAHR}: Was brauche ich wirklich?
+            Tiny House Genehmigung 2026: Was du wirklich brauchst
           </h1>
           <div className="flex items-center gap-3 mt-3 mb-6">
             <div className="w-8 h-8 rounded-full bg-green-700 flex items-center justify-center text-white font-black text-xs shrink-0">NS</div>
@@ -110,7 +109,7 @@ export default function GenehmigungPage() {
               <span>·</span>
               <span>TinyInvest Redaktion</span>
               <span>·</span>
-              <time dateTime="2026-12-06">Aktualisiert am 6. Dezember 2026</time>
+              <time dateTime="2026-04-15">15. April 2026</time>
             </div>
           </div>
           <p className="text-gray-500 text-base leading-relaxed max-w-2xl">
@@ -177,7 +176,7 @@ export default function GenehmigungPage() {
             <Image src="/images/outside/tiny-house-aussenbereich-natur.webp" alt="Tiny House Außenbereich Standort" fill className="object-cover" priority sizes="(max-width: 768px) 100vw, 896px" />
           </div>
 
-          <h2 className="text-2xl font-black text-gray-900 mb-6 tracking-tight">Tiny House Stellplatz: Was die Genehmigung verlangt</h2>
+          <h2 className="text-2xl font-black text-gray-900 mb-6 tracking-tight">Was der Stellplatz braucht</h2>
           <div className="space-y-4 mb-12">
             {[
               {

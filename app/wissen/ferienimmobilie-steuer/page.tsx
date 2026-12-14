@@ -7,7 +7,7 @@ import Image from "next/image";
 import Script from "next/script";
 
 export const metadata = {
-  title: "Ferienimmobilie: Steuern & Rendite 2026 im Vergleich | TinyInvest",
+  title: "Ferienimmobilie als Kapitalanlage 2026 | TinyInvest",
   description:
     "Ferienimmobilie kaufen als Kapitalanlage: Steuern, AfA, Rendite und der Vergleich mit Tiny House Investments. Was sich 2026 wirklich lohnt.",
   keywords:
@@ -17,7 +17,7 @@ export const metadata = {
   openGraph: {
     ...BASE_OG,
     type: "article",
-    title: "Ferienimmobilie: Steuern & Rendite 2026 im Vergleich | TinyInvest",
+    title: "Ferienimmobilie als Kapitalanlage 2026 | TinyInvest",
     description: "Alles über Steuern, AfA und Rendite bei Ferienimmobilien – und warum Tiny Houses das bessere Modell sind.",
     url: "https://tinyhouse.investments/wissen/ferienimmobilie-steuer",
   },
@@ -209,7 +209,6 @@ export default function FerienimmobilieSteuerPage() {
             <Link href="/rechner/iab" className="border border-green-200 text-green-700 hover:bg-green-50 font-semibold px-5 py-2.5 rounded-full text-[13px] transition-all">IAB-Rechner →</Link>
             <Link href="/wissen/afa-abschreibung" className="border border-gray-200 text-gray-600 hover:border-green-300 hover:text-green-700 font-semibold px-5 py-2.5 rounded-full text-[13px] transition-all">§7g AfA-Guide →</Link>
             <Link href="/wissen/tiny-house-airbnb" className="border border-gray-200 text-gray-600 hover:border-green-300 hover:text-green-700 font-semibold px-5 py-2.5 rounded-full text-[13px] transition-all">Airbnb Vermietung →</Link>
-            <Link href="/wissen/tiny-house-vs-ferienwohnung" className="border border-gray-200 text-gray-600 hover:border-green-300 hover:text-green-700 font-semibold px-5 py-2.5 rounded-full text-[13px] transition-all">vs. Ferienwohnung →</Link>
             <Link href="/wissen/7g-tiny-house-investment" className="border border-green-200 text-green-700 hover:bg-green-50 font-semibold px-5 py-2.5 rounded-full text-[13px] transition-all">§7g Leitfaden →</Link>
             <Link href="/tiny-house-als-kapitalanlage" className="border border-gray-200 text-gray-600 hover:border-green-300 hover:text-green-700 font-semibold px-5 py-2.5 rounded-full text-[13px] transition-all">Tiny House Kapitalanlage 2026 →</Link>
             <Link href="/wissen" className="border border-gray-200 text-gray-600 hover:border-green-300 hover:text-green-700 font-semibold px-5 py-2.5 rounded-full text-[13px] transition-all">← Wissens-Hub</Link>

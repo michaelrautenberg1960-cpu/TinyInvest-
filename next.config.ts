@@ -53,6 +53,52 @@ const nextConfig: NextConfig = {
         destination: "/wissen/iab-tiny-house",
         permanent: true,
       },
+      // Im Herbst 2026 ergänzte Seiten, am 14.12.2026 mit den Hauptseiten zusammengelegt
+      {
+        source: "/wissen/iab-2026-jahresende",
+        destination: "/wissen/iab-tiny-house",
+        permanent: true,
+      },
+      {
+        source: "/wissen/iab-laeuft-aus",
+        destination: "/wissen/iab-tiny-house",
+        permanent: true,
+      },
+      {
+        source: "/wissen/investitionsabzugsbetrag-immobilien",
+        destination: "/wissen/iab-tiny-house",
+        permanent: true,
+      },
+      {
+        source: "/wissen/tiny-house-investment-einsteiger",
+        destination: "/tiny-house-als-kapitalanlage",
+        permanent: true,
+      },
+      {
+        source: "/wissen/tiny-house-vs-eigentumswohnung",
+        destination: "/tiny-house-als-kapitalanlage",
+        permanent: true,
+      },
+      {
+        source: "/wissen/tiny-house-vs-ferienwohnung",
+        destination: "/tiny-house-als-kapitalanlage",
+        permanent: true,
+      },
+      {
+        source: "/wissen/tiny-house-vs-festgeld",
+        destination: "/tiny-house-als-kapitalanlage",
+        permanent: true,
+      },
+      {
+        source: "/wissen/container-direktinvestment-alternative",
+        destination: "/tiny-house-als-kapitalanlage",
+        permanent: true,
+      },
+      {
+        source: "/wissen/wohnmobil-vermieten-kapitalanlage",
+        destination: "/tiny-house-als-kapitalanlage",
+        permanent: true,
+      },
     ];
   },
   images: {

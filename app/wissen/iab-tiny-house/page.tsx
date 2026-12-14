@@ -4,25 +4,13 @@ import Footer from "../../components/Footer";
 import ModalButton from "../../components/ModalButton";
 import Link from "next/link";
 import Image from "next/image";
-import {
-  IAB_DEFINITION,
-  IAB_TINY_HOUSE_DEFINITION,
-  IAB_FACTS,
-  IAB_GLOSSAR,
-  IAB_FAQ,
-  IAB_BEISPIEL as B,
-  IAB_FACTS_STAND,
-  IAB_FACTS_STAND_DE,
-  STEUEREFFEKT_RUND,
-  eur,
-  pct,
-} from "@/app/lib/iab-facts";
+import { IAB_BEISPIEL as B, STEUEREFFEKT_RUND, eur, pct } from "@/app/lib/iab-facts";
 
-// Gerundeter Steuereffekt des IAB im Rechenbeispiel – für die Meta-Description und die Kurz-Box
+// Gerundeter Steuereffekt des IAB im Rechenbeispiel
 const IAB_EFFEKT_RUND = eur(Math.round(B.steuereffektIab / 100) * 100);
 
 export const metadata = {
-  // Title vom 13.06.–13.10.2026 (Position 1–2 für „iab tiny house“) – nicht ohne GSC-Daten ändern
+  // Title und Aufbau vom 08.10.2026 (Position 1–2 für „iab tiny house“) – nicht ohne GSC-Daten ändern
   title: "IAB Tiny House: Investitionsabzugsbetrag §7g EStG – Voraussetzungen & Beispiel | TinyInvest",
   description: `IAB Tiny House: Mit §7g EStG rund ${IAB_EFFEKT_RUND} Steuererstattung erhalten – bevor du auch nur einen Euro ausgibst. Voraussetzungen, Fristen & Rechenbeispiel 2026.`,
   keywords:
@@ -32,30 +20,62 @@ export const metadata = {
   openGraph: {
     ...BASE_OG,
     type: "article",
-    title: `IAB Tiny House: rund ${IAB_EFFEKT_RUND} Steuererstattung – bevor du einen Euro ausgibst`,
-    description: `${eur(B.iab)} IAB vorab, danach Sonder-AfA (40 %) und degressive AfA (30 %, bis 2027): Voraussetzungen, Fristen & Rechenbeispiel für Tiny Houses nach §7g EStG.`,
+    title: `IAB Tiny House: Investitionsabzugsbetrag §7g EStG – rund ${STEUEREFFEKT_RUND} Steuern sparen`,
+    description:
+      `Rund ${STEUEREFFEKT_RUND} Steuern sparen im Beispiel: IAB (50 % im Vorjahr) + Sonder-AfA (40 %) + degressive AfA (30 %). Voraussetzungen, Fristen & Rechenbeispiel für Tiny Houses.`,
     url: "https://tinyhouse.investments/wissen/iab-tiny-house",
   },
   twitter: {
     card: "summary_large_image",
-    title: `IAB Tiny House: rund ${IAB_EFFEKT_RUND} Steuererstattung – bevor du einen Euro ausgibst`,
-    description: `IAB Tiny House: Mit §7g EStG rund ${IAB_EFFEKT_RUND} Steuererstattung erhalten – bevor du auch nur einen Euro ausgibst. Voraussetzungen, Fristen & Rechenbeispiel 2026.`,
+    title: `IAB Tiny House: §7g EStG – rund ${STEUEREFFEKT_RUND} Steuern sparen`,
+    description: `IAB (50 % im Vorjahr) + Sonder-AfA (40 %) + degressive AfA (30 %): rund ${STEUEREFFEKT_RUND} Steuereffekt im Beispiel. Voraussetzungen & Rechenbeispiel.`,
   },
 };
 
-const faqItems = IAB_FAQ;
+const faqItems = [
+  {
+    question: "Was ist der Investitionsabzugsbetrag beim Tiny House genau?",
+    answer: `Der Investitionsabzugsbetrag Tiny House ist ein Steuerinstrument nach §7g EStG, das es Betrieben erlaubt, bis zu 50 % des geplanten Kaufpreises bereits vor dem Kauf vom Gewinn abzuziehen. Bei einem Tiny House für ${eur(B.kaufpreis)} netto bedeutet das maximal ${eur(B.iab)} Investitionsabzugsbetrag – und bei ${pct(B.steuersatz)} Grenzsteuersatz rechnerisch rund ${IAB_EFFEKT_RUND} weniger Steuer. Der Investitionsabzugsbetrag wird im Kaufjahr aufgelöst und mit der Sonder-AfA (40 %) kombiniert.`,
+  },
+  {
+    question: "Wer darf den IAB für ein Tiny House bilden?",
+    answer: `Jeder Betrieb mit Gewinneinkünften: Selbstständige, Unternehmer und Freiberufler, z. B. auch über eine gewerbliche Ferienvermietung. Reine Arbeitnehmer und private Vermieter (§ 21 EStG) können den IAB nicht bilden. Voraussetzung: Der Gewinn darf im Jahr der IAB-Bildung 200.000 € nicht übersteigen.`,
+  },
+  {
+    question: "Wie viele Jahre vor dem Kauf kann ich den IAB bilden?",
+    answer: "Du kannst den IAB bis zu drei Jahre vor der tatsächlichen Anschaffung bilden. Das bedeutet: Planst du den Kauf für 2026, kannst du bereits in der Steuererklärung 2023, 2024 oder 2025 einen IAB bilden – und so Steuern in Jahren mit hohem Gewinn sparen.",
+  },
+  {
+    question: "Was passiert, wenn ich das Tiny House nach dem IAB nicht kaufe?",
+    answer: `Wird die Investition nicht innerhalb von drei Jahren durchgeführt, wird der IAB im Jahr seiner Bildung rückgängig gemacht. Das Finanzamt verzinst den nachzuzahlenden Betrag dann mit 1,8 % p.a. (§ 233a AO). Deshalb sollte der IAB nur gebildet werden, wenn der Kaufentschluss konkret ist.`,
+  },
+  {
+    question: "Kann ich IAB und Sonder-AfA kombinieren?",
+    answer: `Ja. Der IAB reduziert die Steuer vor dem Kauf, die Sonder-AfA (40 %) im Kaufjahr schreibt den Restwert ab. Für Anschaffungen vom 01.07.2025 bis 31.12.2027 kommt die degressive AfA (30 %) hinzu. Im Beispiel sind so bis Ende des Kaufjahres rund ${Math.round((B.abzugBisKaufjahr / B.kaufpreis) * 100)} % des ursprünglichen Kaufpreises abgezogen. Überwiegend ist das eine Steuerstundung, denn in den Folgejahren bleibt weniger Abschreibung übrig.`,
+  },
+  {
+    question: "Muss das Tiny House nach dem IAB-Kauf sofort vermietet werden?",
+    answer: `Das Wirtschaftsgut muss im Jahr der Anschaffung und im Folgejahr zu mindestens 90 % in einer inländischen Betriebsstätte betrieblich genutzt oder vermietet werden (§7g Abs. 4 EStG). Die Vermietung über lokale Partner an einem Standort in Deutschland ist darauf ausgelegt. Ob die Voraussetzung in deinem Fall erfüllt ist, prüft dein Steuerberater.`,
+  },
+  {
+    question: "Wie hoch ist die maximale IAB-Summe?",
+    answer: `Bis zu 50 % des voraussichtlichen Nettokaufpreises, maximal 200.000 € je Betrieb (§7g Abs. 1 EStG). Bei einem Tiny House für ${eur(B.kaufpreis)} netto sind das maximal ${eur(B.iab)} IAB – was bei ${pct(B.steuersatz)} Grenzsteuersatz rechnerisch rund ${IAB_EFFEKT_RUND} weniger Steuer bedeutet.`,
+  },
+  {
+    question: "Kann ich den IAB für ein Tiny House auch 2026 noch nutzen?",
+    answer: `Ja, §7g EStG ist 2026 unverändert in Kraft. Für Anschaffungen vom 01.07.2025 bis 31.12.2027 kann außerdem die degressive AfA (30 %) mit IAB und Sonder-AfA (40 %) kombiniert werden. Wer 2026 investiert, kann prüfen lassen, ob der IAB rückwirkend noch für 2025 möglich ist, sofern der Steuerbescheid 2025 noch geändert werden kann.`,
+  },
+];
 
 export default function IabTinyHousePage() {
   const articleSchema = {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "IAB Tiny House: Investitionsabzugsbetrag §7g EStG – Voraussetzungen, Zahlen & Beispiel",
-    "description": "Wie der IAB nach §7g EStG bei einem Tiny House funktioniert: Definition, Kennzahlen mit Rechtsgrundlage, Fristen, Kombination mit Sonder-AfA und degressiver AfA, Rechenbeispiel.",
+    "headline": `IAB Tiny House: Investitionsabzugsbetrag §7g EStG beantragen & rund ${STEUEREFFEKT_RUND} sparen`,
+    "description": "Wie du den IAB für ein Tiny House nutzt: Voraussetzungen, Fristen, Beantragung beim Finanzamt und typische Erfahrungen.",
     "url": "https://tinyhouse.investments/wissen/iab-tiny-house",
     "datePublished": "2026-04-15",
-    "dateModified": IAB_FACTS_STAND,
-    "inLanguage": "de-DE",
-    "about": { "@type": "DefinedTerm", "name": "Investitionsabzugsbetrag", "alternateName": "IAB" },
+    "dateModified": "2026-12-14",
     "author": { "@type": "Person", "name": "Noah Stein", "url": "https://www.linkedin.com/in/noah-stein-a5b486182/" },
     "publisher": { "@type": "Organization", "name": "TinyInvest", "logo": { "@type": "ImageObject", "url": "https://tinyhouse.investments/logo1.png" } },
     "image": { "@type": "ImageObject", "url": "https://tinyhouse.investments/images/outside/tiny-house-steuermodell-finanzamt.webp" },
@@ -81,60 +101,47 @@ export default function IabTinyHousePage() {
     })),
   };
 
-  const glossarSchema = {
-    "@context": "https://schema.org",
-    "@type": "DefinedTermSet",
-    "name": "Glossar: Investitionsabzugsbetrag & Abschreibung (§7g EStG)",
-    "url": "https://tinyhouse.investments/wissen/iab-tiny-house#glossar",
-    "hasDefinedTerm": IAB_GLOSSAR.map((g) => ({
-      "@type": "DefinedTerm",
-      name: g.term,
-      description: g.definition,
-    })),
-  };
-
   const howToSchema = {
     "@context": "https://schema.org",
     "@type": "HowTo",
-    "name": "IAB für ein Tiny House bilden: Schritt für Schritt",
-    "description": "So wird der Investitionsabzugsbetrag (§7g EStG) für ein Tiny House gebildet, im Kaufjahr aufgelöst und mit Sonder-AfA und degressiver AfA kombiniert.",
+    "name": "IAB für Tiny House beantragen: Schritt für Schritt",
+    "description": "So bildest du den Investitionsabzugsbetrag (§7g) für ein Tiny House, erhältst die Steuererstattung und setzt Sonder-AfA im Kaufjahr ab.",
+    "totalTime": "P1Y",
     "step": [
       {
         "@type": "HowToStep",
         "position": 1,
-        "name": "IAB in der Steuererklärung bilden",
-        "text": "Der IAB wird in der Steuererklärung angegeben (Anlage EÜR, Abschnitt Investitionsabzugsbeträge, bzw. elektronische Übermittlung bei Bilanzierern). Ein gesonderter Antrag beim Finanzamt ist nicht nötig. Voraussetzung: Betrieb mit max. 200.000 € Gewinn im Bildungsjahr.",
+        "name": "Steuererklärung einreichen & IAB bilden",
+        "text": "Du oder dein Steuerberater trägt den IAB in der Anlage EÜR ein (Abschnitt Investitionsabzugsbeträge), bei Bilanzierern per elektronischer Übermittlung. Kein gesonderter Antrag beim Finanzamt nötig – der IAB wird automatisch bei der Steuerveranlagung berücksichtigt.",
       },
       {
         "@type": "HowToStep",
         "position": 2,
-        "name": "Steuerentlastung im Bildungsjahr",
-        "text": `Der IAB mindert den Gewinn des Bildungsjahres. Beispiel: ${eur(B.iab)} IAB bei ${pct(B.steuersatz)} Grenzsteuersatz entsprechen rund ${eur(B.steuereffektIab)} weniger Einkommensteuer (zzgl. Soli/Kirchensteuer, falls anfallend).`,
+        "name": "Steuererstattung erhalten",
+        "text": `Der IAB mindert den Gewinn des Bildungsjahres. Bei ${eur(B.iab)} IAB und ${pct(B.steuersatz)} Grenzsteuersatz sind das rechnerisch rund ${IAB_EFFEKT_RUND} weniger Steuer.`,
       },
       {
         "@type": "HowToStep",
         "position": 3,
-        "name": "Tiny House innerhalb von 3 Jahren kaufen",
-        "text": "Die Anschaffung muss bis zum Ende des dritten Wirtschaftsjahres nach der IAB-Bildung erfolgen. Im Kaufjahr wird der IAB dem Gewinn hinzugerechnet und die Anschaffungskosten werden um denselben Betrag gemindert (§7g Abs. 2 EStG).",
+        "name": "Tiny House kaufen (innerhalb 3 Jahre)",
+        "text": "Du kaufst das Tiny House innerhalb von 3 Jahren nach IAB-Bildung. Im Kaufjahr wird der IAB aufgelöst und mit dem Kaufpreis verrechnet. Belege: Kaufvertrag im Direktkauf bei TinyInvest (Tiny House auf Vlemmix-Trailer).",
       },
       {
         "@type": "HowToStep",
         "position": 4,
-        "name": "Sonder-AfA und degressive AfA im Kaufjahr",
-        "text": "Auf die geminderte Basis sind bis zu 40 % Sonder-AfA (§7g Abs. 5) und – für Anschaffungen vom 01.07.2025 bis 31.12.2027 – bis zu 30 % degressive AfA (§7 Abs. 2) möglich. Danach mindestens zwei Jahre (Kauf- und Folgejahr) zu mind. 90 % betrieblich nutzen oder vermieten.",
+        "name": "Sonder-AfA & degressive AfA im Kaufjahr absetzen",
+        "text": "Im selben Steuerjahr greift die Sonder-AfA (40 %) auf den Restkaufpreis. Für Anschaffungen vom 01.07.2025 bis 31.12.2027 kann zusätzlich die degressive AfA (30 %) angewendet werden. In der Summe: bis zu 70 % des Restkaufpreises im Kaufjahr.",
       },
     ],
   };
 
-  const jsonLd = [articleSchema, breadcrumbSchema, faqSchema, glossarSchema, howToSchema];
-
   return (
     <main className="bg-white min-h-screen">
       <Navbar variant="sub" />
-      {/* Plain <script> statt next/script: JSON-LD muss im Server-HTML stehen, KI-Crawler führen kein JS aus. */}
-      {jsonLd.map((schema, i) => (
-        <script key={i} type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
-      ))}
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(howToSchema) }} />
 
       {/* Hero */}
       <section className="pt-32 pb-10 bg-white">
@@ -158,108 +165,64 @@ export default function IabTinyHousePage() {
               <span>TinyInvest Redaktion</span>
               <span>·</span>
               <time dateTime="2026-04-15">15. April 2026</time>
-              <span>·</span>
-              <span>Stand: <time dateTime={IAB_FACTS_STAND}>{IAB_FACTS_STAND_DE}</time></span>
             </div>
           </div>
-
-          <div className="bg-green-50 border border-green-200 rounded-2xl p-5 mb-6">
+          <p className="text-gray-500 text-base leading-relaxed max-w-2xl mb-6">
+            Das IAB Tiny House Modell ist eines der wirksamsten Steuerinstrumente im deutschen Steuerrecht für Investoren –
+            du sparst Steuern, bevor du auch nur einen Euro ausgegeben hast. 2026 ist die Kombination aus IAB, Sonder-AfA und degressiver AfA besonders effektiv.
+          </p>
+          <div className="bg-green-50 border border-green-200 rounded-2xl p-5 mb-5">
             <p className="text-green-700 font-bold text-xs uppercase tracking-widest mb-2">IAB Tiny House – kurz erklärt</p>
             <p className="text-gray-700 text-[14px] leading-relaxed">
-              Mit dem <strong>IAB Tiny House</strong>-Modell (§7g EStG) kann ein Betrieb bis zu 50 % des geplanten Kaufpreises schon vor dem Kauf vom Gewinn abziehen.
-              Bei {eur(B.kaufpreis)} Kaufpreis sind das {eur(B.iab)} und bei {pct(B.steuersatz)} Steuersatz rund <strong>{IAB_EFFEKT_RUND} weniger Einkommensteuer</strong>.
-              Im Kaufjahr folgen Sonder-AfA (40 %) und degressive AfA (30 %) auf den restlichen Kaufpreis – zusammen rund {STEUEREFFEKT_RUND} Steuereffekt bis Ende des Kaufjahres.
+              Mit dem <strong>IAB Tiny House</strong>-Modell (§7g EStG) setzt du als Betrieb bis zu 50 % des geplanten Kaufpreises schon im Vorjahr steuerlich ab –
+              ohne das Haus bereits zu besitzen. Bei {eur(B.kaufpreis)} Kaufpreis und {pct(B.steuersatz)} Steuersatz bedeutet das rund <strong>{IAB_EFFEKT_RUND} weniger Steuer</strong>.
+              Im Kaufjahr folgt die Sonder-AfA (40 %), für Käufe bis Ende 2027 kombinierbar mit degressiver AfA (30 %) – zusammen bis zu 70 % auf den Restkaufpreis.
             </p>
           </div>
-
-          {/* Definition – bewusst eigenständig formuliert, damit sie ohne Kontext zitierbar ist */}
-          <div className="bg-green-50 border border-green-200 rounded-2xl p-5 mb-6">
-            <p className="text-green-700 font-bold text-xs uppercase tracking-widest mb-2">Definition: Investitionsabzugsbetrag (IAB)</p>
-            <p className="text-gray-800 text-[15px] leading-relaxed mb-3">{IAB_DEFINITION}</p>
-            <p className="text-gray-700 text-[14px] leading-relaxed">{IAB_TINY_HOUSE_DEFINITION}</p>
-          </div>
-
-          <p className="text-gray-500 text-base leading-relaxed max-w-2xl mb-6">
-            Kombiniert mit Sonder-AfA (40 %) und – für Anschaffungen bis 31.12.2027 – degressiver AfA (30 %) lassen sich beim
-            Escape 660 On-Grid ({eur(B.kaufpreis)} netto) bis Ende des Kaufjahres rund {Math.round((B.abzugBisKaufjahr / B.kaufpreis) * 100)} % des Kaufpreises
-            steuerlich geltend machen. Das ist vor allem ein Liquiditätsvorteil: Die Steuer wird überwiegend in spätere Jahre verschoben.
-          </p>
-
-          {/* Kennzahlen */}
-          <h2 className="text-xl font-black text-gray-900 mb-3 tracking-tight">IAB auf einen Blick</h2>
-          <div className="border border-gray-100 rounded-2xl overflow-x-auto mb-8">
-            <table className="w-full text-[13px] text-left">
-              <thead className="bg-gray-50 text-[11px] uppercase tracking-widest text-gray-500">
-                <tr>
-                  <th scope="col" className="px-4 py-2 font-bold">Kennzahl</th>
-                  <th scope="col" className="px-4 py-2 font-bold">Wert</th>
-                  <th scope="col" className="px-4 py-2 font-bold whitespace-nowrap">Rechtsgrundlage</th>
-                </tr>
-              </thead>
-              <tbody className="divide-y divide-gray-100">
-                {IAB_FACTS.map((f) => (
-                  <tr key={f.label}>
-                    <th scope="row" className="px-4 py-3 font-semibold text-gray-800 align-top whitespace-nowrap">{f.label}</th>
-                    <td className="px-4 py-3 text-gray-600 align-top">{f.value}</td>
-                    <td className="px-4 py-3 text-gray-400 align-top whitespace-nowrap">{f.basis}</td>
-                  </tr>
-                ))}
-              </tbody>
-            </table>
-          </div>
-
-          {/* Rechenbeispiel */}
-          <h2 className="text-xl font-black text-gray-900 mb-3 tracking-tight">Rechenbeispiel: Escape 660 On-Grid</h2>
-          <div className="border border-gray-100 rounded-2xl overflow-x-auto mb-8">
-            <table className="w-full text-[13px] text-left">
-              <caption className="sr-only">IAB-Rechenbeispiel für {eur(B.kaufpreis)} Netto-Kaufpreis bei {pct(B.steuersatz)} Grenzsteuersatz</caption>
-              <thead className="bg-gray-50 text-[11px] uppercase tracking-widest text-gray-500">
-                <tr>
-                  <th scope="col" className="px-4 py-2 font-bold">Schritt</th>
-                  <th scope="col" className="px-4 py-2 font-bold text-right">Abzug</th>
-                  <th scope="col" className="px-4 py-2 font-bold text-right whitespace-nowrap">Steuereffekt ({pct(B.steuersatz)})</th>
-                </tr>
-              </thead>
-              <tbody className="divide-y divide-gray-100">
-                <tr>
-                  <th scope="row" className="px-4 py-3 font-semibold text-gray-800">IAB (50 %) im Jahr vor dem Kauf</th>
-                  <td className="px-4 py-3 text-right text-gray-600">{eur(B.iab)}</td>
-                  <td className="px-4 py-3 text-right font-bold text-green-700">≈ {eur(B.steuereffektIab)}</td>
-                </tr>
-                <tr>
-                  <th scope="row" className="px-4 py-3 font-semibold text-gray-800">Sonder-AfA (40 % von {eur(B.afaBasis)}) im Kaufjahr</th>
-                  <td className="px-4 py-3 text-right text-gray-600">{eur(B.sonderAfa)}</td>
-                  <td className="px-4 py-3 text-right font-bold text-green-700">≈ {eur(B.steuereffektSonderAfa)}</td>
-                </tr>
-                <tr>
-                  <th scope="row" className="px-4 py-3 font-semibold text-gray-800">Degressive AfA (30 % von {eur(B.afaBasis)}) im Kaufjahr</th>
-                  <td className="px-4 py-3 text-right text-gray-600">{eur(B.degressiveAfa)}</td>
-                  <td className="px-4 py-3 text-right font-bold text-green-700">≈ {eur(B.steuereffektDegressiv)}</td>
-                </tr>
-                <tr className="bg-green-50">
-                  <th scope="row" className="px-4 py-3 font-black text-gray-900">Summe bis Ende Kaufjahr</th>
-                  <td className="px-4 py-3 text-right font-black text-gray-900">{eur(B.abzugBisKaufjahr)}</td>
-                  <td className="px-4 py-3 text-right font-black text-green-700">≈ {eur(B.steuereffektGesamt)}</td>
-                </tr>
-              </tbody>
-            </table>
+          <div className="border border-gray-100 rounded-2xl overflow-hidden mb-8 text-[13px]">
+            <div className="bg-gray-50 px-4 py-2 border-b border-gray-100">
+              <p className="font-bold text-gray-500 text-[11px] uppercase tracking-widest">Rechenbeispiel: {eur(B.kaufpreis)} Kaufpreis netto · {pct(B.steuersatz)} Grenzsteuersatz</p>
+            </div>
+            <div className="divide-y divide-gray-100">
+              <div className="flex justify-between px-4 py-3">
+                <div>
+                  <span className="font-semibold text-gray-800">IAB §7g Abs.1</span>
+                  <span className="text-gray-400 ml-2">{eur(B.iab)} Abzug im Vorjahr</span>
+                </div>
+                <span className="font-bold text-green-700">≈ {eur(B.steuereffektIab)}</span>
+              </div>
+              <div className="flex justify-between px-4 py-3">
+                <div>
+                  <span className="font-semibold text-gray-800">Sonder-AfA (40 %)</span>
+                  <span className="text-gray-400 ml-2">{eur(B.sonderAfa)} auf AfA-Basis {eur(B.afaBasis)} im Kaufjahr</span>
+                </div>
+                <span className="font-bold text-green-700">≈ {eur(B.steuereffektSonderAfa)}</span>
+              </div>
+              <div className="flex justify-between px-4 py-3">
+                <div>
+                  <span className="font-semibold text-gray-800">Degressive AfA (30 %)</span>
+                  <span className="text-gray-400 ml-2">{eur(B.degressiveAfa)} auf AfA-Basis {eur(B.afaBasis)} im Kaufjahr</span>
+                </div>
+                <span className="font-bold text-green-700">≈ {eur(B.steuereffektDegressiv)}</span>
+              </div>
+              <div className="flex justify-between px-4 py-3 bg-green-50">
+                <span className="font-black text-gray-900">Gesamter Steuereffekt</span>
+                <span className="font-black text-green-700">≈ {eur(B.steuereffektGesamt)}</span>
+              </div>
+            </div>
             <div className="px-4 py-2 bg-gray-50 border-t border-gray-100">
-              <p className="text-gray-400 text-[11px]">
-                Unverbindliche Beispielrechnung, keine Steuerberatung. Annahmen: Kauf im Januar (degressive AfA ist im Kaufjahr zeitanteilig), Anschaffung zwischen 01.07.2025 und 31.12.2027,
-                ohne Soli/Kirchensteuer. Im Kaufjahr gleichen sich Hinzurechnung des IAB und Herabsetzung der Anschaffungskosten aus (§7g Abs. 2 EStG).
-                Der Steuereffekt ist überwiegend eine Stundung: In den Folgejahren bleibt entsprechend weniger Abschreibung.
-              </p>
+              <p className="text-gray-400 text-[11px]">§7g Abs.2 EStG: IAB mindert die AfA-Bemessungsgrundlage im Kaufjahr ({eur(B.kaufpreis)} − {eur(B.iab)} = {eur(B.afaBasis)}). Annahme: Kauf im Januar. Überwiegend Steuerstundung, abhängig vom persönlichen Grenzsteuersatz. Keine Steuerberatung.</p>
             </div>
           </div>
         </div>
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="rounded-2xl overflow-hidden relative" style={{ aspectRatio: "16/9" }}>
-            <Image src="/images/outside/tiny-house-steuermodell-finanzamt.webp" alt="IAB Tiny House 2026 – Investitionsabzugsbetrag vor dem Kauf nutzen" fill className="object-cover" priority sizes="(max-width: 768px) 100vw, 896px" />
+            <Image src="/images/outside/tiny-house-steuermodell-finanzamt.webp" alt="IAB Tiny House 2026 – So sparst du Steuern vor dem Kauf" fill className="object-cover" priority sizes="(max-width: 768px) 100vw, 896px" />
           </div>
         </div>
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 mt-6">
           <div className="flex flex-wrap gap-2 text-[11px]">
-            {["IAB 50 %", "Bis zu 50 % vorziehen", "3 Jahre vor Kauf", "§7g Abs. 1 EStG", "Bewegliches Wirtschaftsgut"].map((tag) => (
+            {["IAB 50 %", "Bis zu 37.350 € vorziehen", "3 Jahre vor Kauf", "§7g Abs. 1 EStG", "Bewegliches Wirtschaftsgut"].map((tag) => (
               <span key={tag} className="bg-green-50 border border-green-100 text-green-700 font-semibold px-3 py-1 rounded-full">{tag}</span>
             ))}
           </div>
@@ -300,41 +263,14 @@ export default function IabTinyHousePage() {
             <div>
               <h2 className="text-2xl font-black text-gray-900 mb-4 tracking-tight">Was ist der IAB beim Tiny House?</h2>
               <p className="text-gray-700 text-base leading-relaxed">
-                Der Investitionsabzugsbetrag ist ein Steuerinstrument nach § 7g des Einkommensteuergesetzes (EStG), das Betrieben erlaubt, bis zu 50 % des geplanten Kaufpreises bis zu drei Jahre vor dem Kauf gewinnmindernd abzuziehen. Er wurde zur Förderung kleiner und mittlerer Betriebe geschaffen, daher die Gewinngrenze von 200.000 €. Ein Tiny House auf einem zugelassenen Trailer ohne feste Bodenverbindung kann als bewegliches Wirtschaftsgut gelten und ist dann IAB-fähig – vorausgesetzt, es gehört zu einem Betrieb mit Gewinneinkünften, etwa einer gewerblichen Ferienvermietung. Reine Arbeitnehmer oder private Vermieter nach § 21 EStG können den IAB nicht nutzen.
+                Das IAB Tiny House ist ein Steuerinstrument nach § 7g des Einkommensteuergesetzes (EStG), das Betrieben erlaubt, bis zu 50 % des geplanten Kaufpreises im Vorjahr des Kaufs steuerlich abzuziehen – bevor das Haus auch nur existiert. Ursprünglich zur Förderung kleiner und mittlerer Unternehmen gedacht, entfaltet dieses Werkzeug in Kombination mit mobilen Tiny Houses eine große Hebelwirkung für Selbstständige und Unternehmer. Ein Tiny House auf einem zugelassenen Trailer ohne feste Bodenverbindung kann rechtlich als bewegliches Wirtschaftsgut gelten. Dann ist der IAB möglich, vorausgesetzt, das Haus gehört zu einem Betrieb mit Gewinneinkünften, etwa einer gewerblichen Ferienvermietung. Reine Arbeitnehmer oder private Vermieter nach § 21 EStG können ihn nicht nutzen.
               </p>
             </div>
 
             <div>
-              <h2 id="iab-faehig" className="text-2xl font-black text-gray-900 mb-4 tracking-tight scroll-mt-24">Ist ein Tiny House IAB-fähig? Die Voraussetzungen</h2>
+              <h2 className="text-2xl font-black text-gray-900 mb-4 tracking-tight">Funktionsweise: Steuern sparen, bevor das Haus gebaut ist</h2>
               <p className="text-gray-700 text-base leading-relaxed mb-4">
-                Ein Tiny House ist nicht automatisch IAB-fähig. Entscheidend ist, ob es steuerlich als bewegliches Wirtschaftsgut
-                zu einem Betrieb gehört. Nach § 7g EStG müssen diese Punkte zusammenkommen:
-              </p>
-              <ul className="space-y-2.5 mb-4">
-                {[
-                  ["Bewegliches Wirtschaftsgut", "Das Haus steht auf einem zugelassenen Trailer und ist nicht fest mit dem Boden verbunden (kein Fundament, kein Gebäude)."],
-                  ["Betrieb mit Gewinneinkünften", "Der Käufer erzielt Einkünfte aus Gewerbebetrieb, selbstständiger Arbeit oder Land- und Forstwirtschaft, z. B. über eine gewerbliche Ferienvermietung. Private Vermietung nach § 21 EStG reicht nicht."],
-                  ["Gewinngrenze", "Der Gewinn im Jahr der IAB-Bildung liegt bei höchstens 200.000 € (ohne IAB gerechnet)."],
-                  ["90 % betriebliche Nutzung", "Im Anschaffungs- und im Folgejahr wird das Haus zu mindestens 90 % betrieblich genutzt bzw. vermietet, in einer inländischen Betriebsstätte."],
-                  ["Investitionsfrist", "Die Anschaffung erfolgt bis zum Ende des dritten Wirtschaftsjahres nach der IAB-Bildung, sonst wird der Abzug rückwirkend aufgehoben."],
-                ].map(([k, v]) => (
-                  <li key={k} className="flex items-start gap-2 text-[15px] text-gray-700 leading-relaxed">
-                    <span className="text-green-600 font-bold shrink-0 mt-0.5">✓</span>
-                    <span><strong className="text-gray-900">{k}:</strong> {v}</span>
-                  </li>
-                ))}
-              </ul>
-              <p className="text-gray-500 text-sm leading-relaxed">
-                Diese Übersicht ist eine allgemeine Information und keine Steuerberatung. Ob die Voraussetzungen in deinem Fall
-                erfüllt sind, prüft dein Steuerberater. Was zum Jahresende zu beachten ist, steht in{" "}
-                <Link href="/wissen/iab-2026-jahresende" className="text-green-700 font-semibold underline underline-offset-2">IAB 2026 noch nutzen</Link>.
-              </p>
-            </div>
-
-            <div>
-              <h2 className="text-2xl font-black text-gray-900 mb-4 tracking-tight">Funktionsweise: Steuerentlastung, bevor das Haus geliefert ist</h2>
-              <p className="text-gray-700 text-base leading-relaxed mb-4">
-                Das Besondere am Investitionsabzugsbetrag ist der zeitliche Vorwegeffekt. Investoren müssen nicht warten, bis das Tiny House fertiggestellt oder geliefert ist, um von den steuerlichen Vorteilen zu profitieren. Der IAB erlaubt es, bis zu 50 Prozent der voraussichtlichen Anschaffungs- und Herstellungskosten bereits in der Steuererklärung eines der drei Jahre vor dem Kauf gewinnmindernd geltend zu machen.
+                Das Besondere am Investitionsabzugsbetrag ist der zeitliche Vorwegeffekt. Investoren müssen nicht warten, bis das Tiny House fertiggestellt oder geliefert ist, um von den steuerlichen Vorteilen zu profitieren. Der IAB erlaubt es, bis zu 50 Prozent der voraussichtlichen Anschaffungs- und Herstellungskosten bereits in der Steuererklärung des aktuellen oder sogar des vorangegangenen Jahres gewinnmindernd geltend zu machen.
               </p>
               <p className="text-gray-700 text-base leading-relaxed">
                 Planen Sie beispielsweise den Kauf eines Escape 660 On-Grid für 74.700 Euro netto, können Sie über den IAB bis zu 37.350 Euro vom Gewinn abziehen. Bei einem hohen persönlichen Steuersatz führt dies sofort zu einer Steuererstattung oder einer massiven Senkung der Steuerschuld. Nach der Festsetzung des IAB verbleibt ein großzügiger gesetzlicher Zeitraum von bis zu drei Jahren, um die tatsächliche Investition zu tätigen und das Tiny House zu erwerben.
@@ -387,38 +323,14 @@ export default function IabTinyHousePage() {
             <Link href="/wissen/steuerberater-finden" className="border border-gray-200 text-gray-600 hover:border-green-300 hover:text-green-700 font-semibold px-5 py-2.5 rounded-full text-[13px] transition-all">Steuerberater finden →</Link>
             <Link href="/wissen/7g-tiny-house-investment" className="border border-green-200 text-green-700 hover:bg-green-50 font-semibold px-5 py-2.5 rounded-full text-[13px] transition-all">§7g Leitfaden →</Link>
             <Link href="/tiny-house-als-kapitalanlage" className="border border-gray-200 text-gray-600 hover:border-green-300 hover:text-green-700 font-semibold px-5 py-2.5 rounded-full text-[13px] transition-all">Tiny House als Kapitalanlage →</Link>
-            <Link href="/wissen/iab-laeuft-aus" className="border border-green-200 text-green-700 hover:bg-green-50 font-semibold px-5 py-2.5 rounded-full text-[13px] transition-all">IAB läuft aus →</Link>
-            <Link href="/wissen/investitionsabzugsbetrag-immobilien" className="border border-gray-200 text-gray-600 hover:border-green-300 hover:text-green-700 font-semibold px-5 py-2.5 rounded-full text-[13px] transition-all">IAB für Immobilien? →</Link>
             <Link href="/wissen" className="border border-gray-200 text-gray-600 hover:border-green-300 hover:text-green-700 font-semibold px-5 py-2.5 rounded-full text-[13px] transition-all">← Wissens-Hub</Link>
           </div>
-          <p className="mt-5 text-[13px] text-gray-500">
-            <span className="font-semibold text-gray-700">Tiny House im Vergleich:</span>{" "}
-            <Link href="/wissen/tiny-house-vs-eigentumswohnung" className="text-green-700 hover:underline">vs. Eigentumswohnung</Link>
-            <span className="text-gray-300 mx-2">·</span>
-            <Link href="/wissen/tiny-house-vs-ferienwohnung" className="text-green-700 hover:underline">vs. Ferienwohnung</Link>
-            <span className="text-gray-300 mx-2">·</span>
-            <Link href="/wissen/tiny-house-vs-festgeld" className="text-green-700 hover:underline">vs. Festgeld</Link>
-            <span className="text-gray-300 mx-2">·</span>
-            <Link href="/wissen/container-direktinvestment-alternative" className="text-green-700 hover:underline">vs. Container-Direktinvestment</Link>
-            <span className="text-gray-300 mx-2">·</span>
-            <Link href="/wissen/wohnmobil-vermieten-kapitalanlage" className="text-green-700 hover:underline">vs. Wohnmobil-Vermietung</Link>
-          </p>
         </div>
       </article>
 
       {/* FAQ */}
       <section className="py-16 bg-gray-50 border-t border-gray-100">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-          <h2 id="glossar" className="text-xl font-black text-gray-900 mb-6 tracking-tight">Glossar: IAB & Abschreibung</h2>
-          <dl className="bg-white border border-gray-100 rounded-2xl divide-y divide-gray-100 mb-14">
-            {IAB_GLOSSAR.map((g) => (
-              <div key={g.term} className="p-5">
-                <dt className="font-black text-gray-900 text-[14px] mb-1">{g.term}</dt>
-                <dd className="text-gray-600 text-[13px] leading-relaxed">{g.definition}</dd>
-              </div>
-            ))}
-          </dl>
-
           <h2 className="text-xl font-black text-gray-900 mb-8 tracking-tight">FAQ: IAB für Tiny Houses</h2>
           <div className="space-y-4 mb-10">
             {faqItems.map((item, i) => (

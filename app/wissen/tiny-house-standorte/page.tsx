@@ -5,12 +5,11 @@ import ModalButton from "../../components/ModalButton";
 import Link from "next/link";
 import Image from "next/image";
 import Script from "next/script";
-import { SEO_JAHR } from "@/app/lib/iab-facts";
 
 export const metadata = {
-  title: `Tiny House Standorte ${SEO_JAHR}: Wo sich Vermietung lohnt`,
+  title: "Beste Tiny House Standorte Deutschland 2026 | TinyInvest",
   description:
-    "Tiny House Standorte in Deutschland im Vergleich: Bayern, Schwarzwald, Ostsee & Allgäu – Belegung, Nachtpreise & was einen Standort profitabel macht.",
+    "Welche Regionen eignen sich für ein Tiny House Investment? Bayern, Schwarzwald, Ostsee, Allgäu – Belegungsquoten und Rendite im Vergleich.",
   keywords:
     "tiny house standorte deutschland, tiny house stellplatz deutschland, beste tiny house standorte, tiny house urlaub deutschland, tiny house investition standort",
   authors: [{ name: "Noah Stein", url: "https://www.linkedin.com/in/noah-stein-a5b486182/" }],
@@ -18,7 +17,7 @@ export const metadata = {
   openGraph: {
     ...BASE_OG,
     type: "article",
-    title: `Tiny House Standorte ${SEO_JAHR}: Wo sich Vermietung lohnt`,
+    title: "Beste Tiny House Standorte Deutschland 2026 | TinyInvest",
     description: "Bayern, Schwarzwald, Ostsee, Allgäu – die besten Regionen für ein Tiny House Investment mit höchster Belegungsquote.",
     url: "https://tinyhouse.investments/wissen/tiny-house-standorte",
   },
@@ -48,11 +47,11 @@ export default function TinyHouseStandortePage() {
   const articleSchema = {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": `Tiny House Standorte Deutschland ${SEO_JAHR}: Wo sich Vermietung lohnt`,
+    "headline": "Beste Tiny House Standorte Deutschland 2026",
     "description": "Welche Regionen in Deutschland eignen sich am besten für ein Tiny House Investment? Bayern, Schwarzwald, Ostsee, Allgäu – Belegungsquoten und Rendite im Vergleich.",
     "url": "https://tinyhouse.investments/wissen/tiny-house-standorte",
     "datePublished": "2026-04-14",
-    "dateModified": "2026-12-06",
+    "dateModified": "2026-12-14",
     "author": { "@type": "Person", "name": "Noah Stein", "url": "https://www.linkedin.com/in/noah-stein-a5b486182/" },
     "publisher": { "@type": "Organization", "name": "TinyInvest", "logo": { "@type": "ImageObject", "url": "https://tinyhouse.investments/logo1.png" } },
     "image": { "@type": "ImageObject", "url": "https://tinyhouse.investments/images/outside/tiny-house-skandinavien-naturlage.webp" },
@@ -94,9 +93,9 @@ export default function TinyHouseStandortePage() {
             <span className="text-gray-300">/</span>
             <span className="text-green-700 font-semibold">Standorte</span>
           </div>
-          <span className="text-green-700 font-semibold text-xs uppercase tracking-widest">Standort-Guide · {SEO_JAHR}</span>
+          <span className="text-green-700 font-semibold text-xs uppercase tracking-widest">Standort-Guide · 2026</span>
           <h1 className="text-3xl sm:text-4xl font-black text-gray-900 mt-3 mb-4 tracking-tight leading-tight">
-            Tiny House Standorte Deutschland {SEO_JAHR}: Wo sich Vermietung lohnt
+            Beste Tiny House Standorte Deutschland 2026
           </h1>
           <div className="flex items-center gap-3 mt-3 mb-6">
             <div className="w-8 h-8 rounded-full bg-green-700 flex items-center justify-center text-white font-black text-xs shrink-0">NS</div>
@@ -105,7 +104,7 @@ export default function TinyHouseStandortePage() {
               <span>·</span>
               <span>TinyInvest Redaktion</span>
               <span>·</span>
-              <time dateTime="2026-12-06">Aktualisiert am 6. Dezember 2026</time>
+              <time dateTime="2026-04-15">15. April 2026</time>
             </div>
           </div>
           <p className="text-gray-500 text-base leading-relaxed max-w-2xl">
@@ -137,7 +136,7 @@ export default function TinyHouseStandortePage() {
             </p>
           </div>
 
-          <h2 className="text-2xl font-black text-gray-900 mb-6 tracking-tight">Die besten Tiny House Standorte: Top 6 Regionen im Vergleich</h2>
+          <h2 className="text-2xl font-black text-gray-900 mb-6 tracking-tight">Top 6 Regionen im Vergleich</h2>
           <div className="bg-white rounded-2xl border border-gray-100 overflow-hidden shadow-sm mb-12">
             <div className="overflow-x-auto">
               <table className="w-full">

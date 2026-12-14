@@ -4,12 +4,11 @@ import Footer from "../../components/Footer";
 import ModalButton from "../../components/ModalButton";
 import Link from "next/link";
 import Script from "next/script";
-import { SEO_JAHR } from "@/app/lib/iab-facts";
 
 export const metadata = {
-  title: `Tiny House mit Grundstück kaufen ${SEO_JAHR}: Preise & Pakete`,
+  title: "Tiny House mit Grundstück kaufen 2026: Preise | TinyInvest",
   description:
-    "Tiny House mit Grundstück kaufen: Paketangebote ab 74.700 €, Standorte in Bayern & an der Ostsee, Genehmigung – oder als Investment ganz ohne eigenes Land.",
+    "Tiny House mit Grundstück kaufen: Paketangebote ab 74.700 €, Standorte Bayern & Ostsee. Mit Genehmigungsinfo und Investment-Alternative ohne eigenes Land.",
   keywords:
     "tiny house kaufen mit grundstück, tiny house mit grundstück kaufen, tiny house mit grundstück kaufen ostsee, tiny house bayern kaufen mit grundstück, tiny house mit grundstück kaufen preise, mobiles tiny house mit grundstück",
   authors: [{ name: "Noah Stein", url: "https://www.linkedin.com/in/noah-stein-a5b486182/" }],
@@ -19,7 +18,7 @@ export const metadata = {
   openGraph: {
     ...BASE_OG,
     type: "article",
-    title: `Tiny House mit Grundstück kaufen ${SEO_JAHR}: Preise & Pakete`,
+    title: "Tiny House mit Grundstück kaufen 2026: Paket, Preise & Standorte",
     description: "Paketangebote ab 74.700 €, Standorte & Genehmigungsinfo – oder als Investment ohne eigenes Land.",
     url: "https://tinyhouse.investments/wissen/tiny-house-kaufen-mit-grundstueck",
   },
@@ -57,11 +56,11 @@ export default function TinyHouseKaufenMitGrundstueckPage() {
   const articleSchema = {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": `Tiny House mit Grundstück kaufen ${SEO_JAHR}: Pakete, Preise & Standorte`,
+    "headline": "Tiny House mit Grundstück kaufen 2026: Paket, Preise & Standorte",
     "description": "Tiny House mit Grundstück kaufen: Paketangebote, Standorte Bayern & Ostsee, Genehmigung und Investment-Option erklärt.",
     "url": "https://tinyhouse.investments/wissen/tiny-house-kaufen-mit-grundstueck",
     "datePublished": "2026-04-29",
-    "dateModified": "2026-12-06",
+    "dateModified": "2026-12-14",
     "author": { "@type": "Person", "name": "Noah Stein", "url": "https://www.linkedin.com/in/noah-stein-a5b486182/" },
     "publisher": { "@type": "Organization", "name": "TinyInvest", "logo": { "@type": "ImageObject", "url": "https://tinyhouse.investments/logo1.png" } },
     "image": { "@type": "ImageObject", "url": "https://tinyhouse.investments/images/outside/tiny-house-host-grundstueck.webp" },
@@ -103,9 +102,9 @@ export default function TinyHouseKaufenMitGrundstueckPage() {
             <span className="text-gray-300">/</span>
             <span className="text-green-700 font-semibold">Tiny House mit Grundstück</span>
           </div>
-          <span className="text-green-700 font-semibold text-xs uppercase tracking-widest">Paketangebot · Standorte · {SEO_JAHR}</span>
+          <span className="text-green-700 font-semibold text-xs uppercase tracking-widest">Paketangebot · Standorte · 2026</span>
           <h1 className="text-3xl sm:text-4xl font-black text-gray-900 mt-3 mb-4 tracking-tight leading-tight">
-            Tiny House mit Grundstück kaufen {SEO_JAHR}: Pakete, Preise & Standorte
+            Tiny House mit Grundstück kaufen: Pakete, Preise & Standorte 2026
           </h1>
           <div className="flex items-center gap-3 mt-3 mb-6">
             <div className="w-8 h-8 rounded-full bg-green-700 flex items-center justify-center text-white font-black text-xs shrink-0">NS</div>
@@ -114,7 +113,7 @@ export default function TinyHouseKaufenMitGrundstueckPage() {
               <span>·</span>
               <span>TinyInvest Redaktion</span>
               <span>·</span>
-              <time dateTime="2026-12-06">Aktualisiert am 6. Dezember 2026</time>
+              <time dateTime="2026-04-29">29. April 2026</time>
             </div>
           </div>
           <p className="text-gray-500 text-base leading-relaxed max-w-2xl">
@@ -161,11 +160,11 @@ export default function TinyHouseKaufenMitGrundstueckPage() {
                 </thead>
                 <tbody className="divide-y divide-gray-50 text-[13px]">
                   {[
-                    ["Gesamtkapital nötig", "95.000–215.000 €", "65.000–95.000 €"],
-                    ["Standortflexibilität", "Fest", "âœ… Mobil"],
-                    ["§7g IAB auf Haus", "âœ… Ja", "âœ… Ja"],
-                    ["Eigennutzung möglich", "âœ… Ja", "Eingeschränkt"],
-                    ["Operative Aufwand", "Mittel", "âœ… Minimal"],
+                    ["Gesamtkapital nötig", "95.000–215.000 €", "74.700–83.400 € netto"],
+                    ["Standortflexibilität", "Fest", "✅ Mobil"],
+                    ["§7g IAB auf Haus", "✅ Ja", "✅ Ja"],
+                    ["Eigennutzung möglich", "✅ Ja", "Eingeschränkt"],
+                    ["Operative Aufwand", "Mittel", "✅ Minimal"],
                     ["Rendite p.a. (Beispiel)", "8–12 %", "~12,7 % vor Steuern"],
                   ].map(([k, a, b]) => (
                     <tr key={k} className="hover:bg-gray-50/50">

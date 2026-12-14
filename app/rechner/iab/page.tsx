@@ -34,7 +34,7 @@ const faqItems = [
   {
     question: "Gilt §7g für jeden Tiny House Käufer?",
     answer:
-      "§7g EStG gilt für alle, die das Tiny House im Rahmen einer Einkunftsart nutzen (z.B. Vermietung und Verpachtung). Da Tiny Houses auf Vlemmix Trailern als bewegliche Wirtschaftsgüter gelten (VIN/FIN, keine feste Bodenverbindung), ist §7g vollständig anwendbar – anders als bei Immobilien.",
+      "§7g EStG gilt für Betriebe mit Gewinneinkünften (Gewerbe, freiberufliche Tätigkeit, Land- und Forstwirtschaft). Reine private Vermietung nach § 21 EStG reicht nicht. Tiny Houses auf Vlemmix-Trailern (VIN/FIN, keine feste Bodenverbindung) können als bewegliche Wirtschaftsgüter gelten und sind dann §7g-fähig – anders als Immobilien. Den Einzelfall prüft dein Steuerberater.",
   },
   {
     question: "Wie genau ist die Berechnung?",

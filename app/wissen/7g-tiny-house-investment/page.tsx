@@ -57,9 +57,9 @@ const faqItems = [
       "Ein bewegliches Wirtschaftsgut ist nicht dauerhaft fest mit dem Boden verbunden. Tiny Houses auf Vlemmix Trailern haben eine eigene Fahrgestellnummer, sind straßenzugelassen und transportierbar. Das Finanzamt klassifiziert sie wie Fahrzeuge oder Maschinen — mit einer Nutzungsdauer von 8 Jahren statt 50 Jahren bei Gebäuden. Das ist der Schlüssel zu den kurzen, effektiven Abschreibungszeiträumen.",
   },
   {
-    question: "Welche Rolle spielt der IAB im §7g-Modell?",
+    question: "Was ist der Investitionsabzugsbetrag Tiny House?",
     answer:
-      "Der Investitionsabzugsbetrag (IAB) ist der erste Baustein des §7g-Modells (§7g Abs. 1 EStG): Du setzt bis zu 50 % des geplanten Kaufpreises gewinnmindernd ab – noch bevor du das Haus kaufst. Beim Escape 660 On-Grid für 74.700 € netto sind das bis zu 37.350 € IAB, was bei 42 % Grenzsteuersatz die Steuer rechnerisch um etwa 15.700 € senkt. Seine volle Wirkung entfaltet der IAB erst in Kombination mit Sonder-AfA und degressiver AfA im Kaufjahr. Voraussetzungen und Fristen im Detail erklärt unser IAB-Guide.",
+      "Der Investitionsabzugsbetrag (IAB) für ein Tiny House ist eine steuerliche Begünstigung nach §7g Abs. 1 EStG: Du setzt bis zu 50 % des geplanten Kaufpreises gewinnmindernd ab – noch bevor du das Haus kaufst. Beim Escape 660 On-Grid für 74.700 € netto sind das bis zu 37.350 € IAB, was bei 42 % Grenzsteuersatz die Steuer rechnerisch um etwa 15.700 € senkt. Der Investitionsabzugsbetrag Tiny House ist deshalb so wirkungsvoll, weil er mit Sonder-AfA und degressiver AfA im Kaufjahr kombiniert werden kann.",
   },
   {
     question: "Wie hoch ist die Tiny House Sonderabschreibung?",
@@ -78,7 +78,7 @@ const subGuides = [
   },
   {
     href: "/wissen/afa-abschreibung",
-    title: "Abschreibung Tiny House: AfA & Sonder-AfA erklärt",
+    title: "§7g AfA & Sonder-Abschreibung erklärt",
     desc: "IAB, Sonder-AfA (40 %), degressive AfA (30 %) mit konkreten Rechenbeispielen.",
     badge: "Steuer-Deep-Dive",
     color: "bg-amber-100 text-amber-700",
@@ -186,7 +186,7 @@ export default function PillarPage() {
         "@type": "HowToStep",
         "position": 1,
         "name": "Voraussetzungen prüfen",
-        "text": "Du benötigst betriebliche Einkünfte (Gewerbebetrieb, Freiberuf oder Vermietung mit Gewinnerzielungsabsicht) und einen Gewinn unter 200.000 € im Jahr der IAB-Bildung. Das Tiny House auf Vlemmix Trailer gilt als bewegliches Wirtschaftsgut.",
+        "text": "Du benötigst betriebliche Einkünfte (Gewerbebetrieb, Freiberuf oder Land- und Forstwirtschaft) und einen Gewinn von höchstens 200.000 € im Jahr der IAB-Bildung. Das Tiny House auf Vlemmix Trailer kann als bewegliches Wirtschaftsgut gelten.",
       },
       {
         "@type": "HowToStep",
@@ -332,7 +332,7 @@ export default function PillarPage() {
                 Die steuerliche Hebelwirkung transformiert sich direkt in liquides Kapital. Bei einer Investitionssumme von 74.700 Euro und einem Grenzsteuersatz von 42 Prozent ergibt sich in Vorjahr und Kaufjahr ein <strong className="text-gray-900">Steuereffekt von rund 26.700 Euro</strong>. Das gebundene Kapital sinkt damit rechnerisch auf rund 48.000 Euro — während die Rendite auf Basis der vollen Einnahmen berechnet wird.
               </p>
               <p className="text-gray-700 text-base leading-relaxed mb-4">
-                <strong className="text-gray-900">Gutverdienende Angestellte</strong> können ab einem Grenzsteuersatz von etwa 35 Prozent erhebliche Summen einsparen — ganz ohne eigenes Gewerbe, allein über die Einkünfte aus Vermietung und Verpachtung. <strong className="text-gray-900">Selbstständige und Freiberufler</strong> nutzen den IAB primär, um stark schwankende Einnahmen oder außergewöhnliche Spitzenjahre steuerlich auszugleichen. Für <strong className="text-gray-900">GmbH-Gesellschafter und Unternehmer</strong> bietet die Aktivierung im Betriebsvermögen zusätzlich die Option, Körperschaft- und Gewerbesteueraufwand effektiv zu senken.
+                <strong className="text-gray-900">Gutverdienende Angestellte</strong> können ab einem Grenzsteuersatz von etwa 35 Prozent erhebliche Summen einsparen — für IAB und Sonder-AfA ist allerdings ein Betrieb nötig, etwa ein angemeldetes Gewerbe für die Ferienvermietung. Reine Vermietungseinkünfte reichen nicht. <strong className="text-gray-900">Selbstständige und Freiberufler</strong> nutzen den IAB primär, um stark schwankende Einnahmen oder außergewöhnliche Spitzenjahre steuerlich auszugleichen. Für <strong className="text-gray-900">GmbH-Gesellschafter und Unternehmer</strong> bietet die Aktivierung im Betriebsvermögen zusätzlich die Option, Körperschaft- und Gewerbesteueraufwand effektiv zu senken.
               </p>
             </div>
 

@@ -4,12 +4,11 @@ import Footer from "../../components/Footer";
 import ModalButton from "../../components/ModalButton";
 import Link from "next/link";
 import Script from "next/script";
-import { SEO_JAHR } from "@/app/lib/iab-facts";
 
 export const metadata = {
-  title: `Solaranlage Alternative ${SEO_JAHR}: §7g IAB ohne eigenes Dach`,
+  title: "Solaranlage Alternative 2026: §7g IAB ohne Photovoltaik | TinyInvest",
   description:
-    "Solaranlage lohnt sich nicht mehr? Welche Alternativen für den §7g IAB qualifizieren – Tiny House vs. PV-Anlage im Vergleich: Rendite, AfA-Dauer & Aufwand.",
+    "Solaranlage lohnt sich nicht mehr? Welche Alternativen qualifizieren für den §7g IAB – und warum ein Tiny House mehr Rendite bringt als eine PV-Anlage.",
   keywords:
     "solaranlage alternative 2026, pv alternative investition, photovoltaik alternative §7g, iab investition statt solar, bewegliches wirtschaftsgut statt photovoltaik, solaranlage lohnt sich nicht mehr alternative, photovoltaik alternative rendite",
   authors: [{ name: "Noah Stein", url: "https://www.linkedin.com/in/noah-stein-a5b486182/" }],
@@ -19,7 +18,7 @@ export const metadata = {
   openGraph: {
     ...BASE_OG,
     type: "article",
-    title: `Solaranlage Alternative ${SEO_JAHR}: §7g IAB ohne eigenes Dach`,
+    title: "Solaranlage Alternative 2026: §7g IAB ohne Photovoltaik",
     description:
       "Solaranlage lohnt sich nicht mehr? Welche Alternativen für den §7g IAB qualifizieren – Tiny House vs. PV-Anlage im Vergleich.",
     url: "https://tinyhouse.investments/wissen/solaranlage-alternative",
@@ -58,11 +57,11 @@ export default function SolaranlageAlternativePage() {
   const articleSchema = {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": `Solaranlage Alternative ${SEO_JAHR}: §7g IAB ohne Photovoltaik`,
+    "headline": "Solaranlage Alternative 2026: §7g IAB ohne Photovoltaik",
     "description": "Solaranlage lohnt sich nicht mehr? Welche Alternativen qualifizieren für den §7g IAB – und warum ein Tiny House mehr Rendite bringt als eine PV-Anlage.",
     "url": "https://tinyhouse.investments/wissen/solaranlage-alternative",
     "datePublished": "2026-04-28",
-    "dateModified": "2026-12-06",
+    "dateModified": "2026-12-14",
     "author": { "@type": "Person", "name": "Noah Stein", "url": "https://www.linkedin.com/in/noah-stein-a5b486182/" },
     "publisher": { "@type": "Organization", "name": "TinyInvest", "logo": { "@type": "ImageObject", "url": "https://tinyhouse.investments/logo1.png" } },
     "image": { "@type": "ImageObject", "url": "https://tinyhouse.investments/images/outside/Solaranlage-alternative.webp" },
@@ -104,9 +103,9 @@ export default function SolaranlageAlternativePage() {
             <span className="text-gray-300">/</span>
             <span className="text-green-700 font-semibold">Solaranlage Alternative</span>
           </div>
-          <span className="text-green-700 font-semibold text-xs uppercase tracking-widest">PV-Vergleich · §7g IAB · {SEO_JAHR}</span>
+          <span className="text-green-700 font-semibold text-xs uppercase tracking-widest">PV-Vergleich · §7g IAB · 2026</span>
           <h1 className="text-3xl sm:text-4xl font-black text-gray-900 mt-3 mb-4 tracking-tight leading-tight">
-            Solaranlage Alternative {SEO_JAHR}: §7g IAB ohne Photovoltaik
+            Solaranlage Alternative 2026: §7g IAB ohne Photovoltaik
           </h1>
           <div className="flex items-center gap-3 mt-3 mb-6">
             <div className="w-8 h-8 rounded-full bg-green-700 flex items-center justify-center text-white font-black text-xs shrink-0">NS</div>
@@ -115,7 +114,7 @@ export default function SolaranlageAlternativePage() {
               <span>·</span>
               <span>TinyInvest Redaktion</span>
               <span>·</span>
-              <time dateTime="2026-12-06">Aktualisiert am 6. Dezember 2026</time>
+              <time dateTime="2026-04-28">28. April 2026</time>
             </div>
           </div>
           <p className="text-gray-500 text-base leading-relaxed max-w-2xl">
@@ -200,14 +199,14 @@ export default function SolaranlageAlternativePage() {
                 </thead>
                 <tbody className="divide-y divide-gray-50 text-[13px]">
                   {[
-                    ["IAB nutzbar", "âœ… Ja", "âœ… Ja"],
+                    ["IAB nutzbar", "✅ Ja", "✅ Ja"],
                     ["AfA-Laufzeit", "20 Jahre (5 % p.a.)", "8 Jahre (~12,5 % p.a.)"],
                     ["Rendite p.a.", "4–7 %", "~12,7 % vor Steuern"],
                     ["Einkommensquelle", "Einspeisevergütung", "Ferientourismus"],
-                    ["Technologierisiko", "âš  Degradation, Wechselrichter", "âœ… Niedrig"],
-                    ["Politisches Risiko", "âš  Einspeisevergütung gesetzlich", "âœ… Niedrig"],
-                    ["Eigenes Dach/Grundstück nötig", "âš  Ja", "âœ… Nein"],
-                    ["Passives Einkommen", "âœ… Ja", "âœ… Ja (über lokale Partner betrieben)"],
+                    ["Technologierisiko", "⚠️ Degradation, Wechselrichter", "✅ Niedrig"],
+                    ["Politisches Risiko", "⚠️ Einspeisevergütung gesetzlich", "✅ Niedrig"],
+                    ["Eigenes Dach/Grundstück nötig", "⚠️ Ja", "✅ Nein"],
+                    ["Passives Einkommen", "✅ Ja", "✅ Ja (über lokale Partner betrieben)"],
                     ["Break-even", "12–18 Jahre", "6–8 Jahre"],
                   ].map(([k, a, b]) => (
                     <tr key={k} className="hover:bg-gray-50/50">

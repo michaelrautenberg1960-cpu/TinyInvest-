@@ -5,12 +5,11 @@ import ModalButton from "../../components/ModalButton";
 import Link from "next/link";
 import Image from "next/image";
 import Script from "next/script";
-import { SEO_JAHR } from "@/app/lib/iab-facts";
 
 export const metadata = {
-  title: `Tiny House auf Airbnb vermieten ${SEO_JAHR}: Lohnt sich das?`,
+  title: "Tiny House auf Airbnb vermieten: Profitabel? | TinyInvest",
   description:
-    `Lohnt sich ein Tiny House auf Airbnb? Belegung, Nachtpreise & Steuereffekt – die echten Zahlen ${SEO_JAHR}. Plus: Selbstvermietung vs. Betreibermodell.`,
+    "Lohnt sich ein Tiny House auf Airbnb? Belegungsquoten, Preise, Steuereffekte – die echten Zahlen 2026. Warum das lokale Partner Betreibermodell effizienter ist.",
   keywords:
     "tiny house airbnb vermieten, tiny house airbnb verdienen, tiny house kurzzeitvermietung rendite, airbnb tiny house profitabel 2026",
   authors: [{ name: "Noah Stein", url: "https://www.linkedin.com/in/noah-stein-a5b486182/" }],
@@ -18,7 +17,7 @@ export const metadata = {
   openGraph: {
     ...BASE_OG,
     type: "article",
-    title: `Tiny House auf Airbnb vermieten ${SEO_JAHR}: Lohnt sich das?`,
+    title: "Tiny House auf Airbnb: Wirklich profitabel? Die echten Zahlen 2026",
     description: "Belegungsquoten, Nettorevenuen und Steuereffekte für Tiny House Airbnb-Vermietung. Mit und ohne Betreiber.",
     url: "https://tinyhouse.investments/wissen/tiny-house-airbnb",
   },
@@ -47,11 +46,11 @@ export default function TinyHouseAirbnbPage() {
   const articleSchema = {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": `Tiny House auf Airbnb vermieten ${SEO_JAHR}: Wirklich profitabel?`,
+    "headline": "Tiny House auf Airbnb vermieten: Wirklich profitabel? 2026",
     "description": "Lohnt sich ein Tiny House auf Airbnb? Belegungsquoten, Preise, Steuereffekte – die echten Zahlen 2026.",
     "url": "https://tinyhouse.investments/wissen/tiny-house-airbnb",
     "datePublished": "2026-04-14",
-    "dateModified": "2026-12-06",
+    "dateModified": "2026-12-14",
     "author": { "@type": "Person", "name": "Noah Stein", "url": "https://www.linkedin.com/in/noah-stein-a5b486182/" },
     "publisher": { "@type": "Organization", "name": "TinyInvest", "logo": { "@type": "ImageObject", "url": "https://tinyhouse.investments/logo1.png" } },
     "image": { "@type": "ImageObject", "url": "https://tinyhouse.investments/images/inside/tiny-house-innen-airbnb.webp" },
@@ -93,9 +92,9 @@ export default function TinyHouseAirbnbPage() {
             <span className="text-gray-300">/</span>
             <span className="text-green-700 font-semibold">Airbnb</span>
           </div>
-          <span className="text-green-700 font-semibold text-xs uppercase tracking-widest">Kurzzeitvermietung · {SEO_JAHR}</span>
+          <span className="text-green-700 font-semibold text-xs uppercase tracking-widest">Kurzzeitvermietung · 2026</span>
           <h1 className="text-3xl sm:text-4xl font-black text-gray-900 mt-3 mb-4 tracking-tight leading-tight">
-            Tiny House auf Airbnb vermieten {SEO_JAHR}: Wirklich profitabel?
+            Tiny House auf Airbnb vermieten: Wirklich profitabel?
           </h1>
           <div className="flex items-center gap-3 mt-3 mb-6">
             <div className="w-8 h-8 rounded-full bg-green-700 flex items-center justify-center text-white font-black text-xs shrink-0">NS</div>
@@ -104,7 +103,7 @@ export default function TinyHouseAirbnbPage() {
               <span>·</span>
               <span>TinyInvest Redaktion</span>
               <span>·</span>
-              <time dateTime="2026-12-06">Aktualisiert am 6. Dezember 2026</time>
+              <time dateTime="2026-04-15">15. April 2026</time>
             </div>
           </div>
           <p className="text-gray-500 text-base leading-relaxed max-w-2xl">
@@ -139,7 +138,7 @@ export default function TinyHouseAirbnbPage() {
             </p>
           </div>
 
-          <h2 className="text-2xl font-black text-gray-900 mb-4 tracking-tight">Warum Tiny Houses auf Airbnb so gefragt sind</h2>
+          <h2 className="text-2xl font-black text-gray-900 mb-4 tracking-tight">Die Magie des Besonderen</h2>
           <div className="max-w-3xl mb-12">
             <p className="text-gray-700 text-base leading-relaxed">
               Der Erfolg von Tiny Houses auf Plattformen wie Airbnb liegt vor allem in dem begründet, was Reisende heute suchen: das Erlebnis. In einer Welt, in der Standardhotels oft austauschbar wirken, bietet ein Tiny House eine einzigartige Atmosphäre. Es geht nicht nur um ein Bett zum Schlafen, sondern um das Gefühl von Geborgenheit auf kleinem Raum, Architektur zum Anfassen und meist eine unmittelbare Nähe zur Natur. Diese Einzigartigkeit sorgt dafür, dass Tiny Houses oft deutlich höhere Auslastungsraten erzielen als klassische Ferienwohnungen in derselben Region. Gäste berichten, dass sie nicht das Haus buchen – sondern die Geschichte, die dahintersteckt.
@@ -234,7 +233,7 @@ export default function TinyHouseAirbnbPage() {
             </p>
           </div>
 
-          <h2 className="text-2xl font-black text-gray-900 mb-4 tracking-tight">Tiny House Airbnb: Ausblick für Vermieter</h2>
+          <h2 className="text-2xl font-black text-gray-900 mb-4 tracking-tight">Ein Blick in die Zukunft</h2>
           <div className="max-w-3xl mb-10">
             <p className="text-gray-700 text-base leading-relaxed">
               Das Tiny House als Airbnb-Investment ist weit mehr als ein kurzfristiger Hype. Es bedient die wachsende Sehnsucht nach Entschleunigung und ökologischem Bewusstsein. Wer erstklassiges Design mit professionellem Gastgebertum verbindet, schafft nicht nur eine Einnahmequelle, sondern einen Ort, der Menschen begeistert und nachhaltig in Erinnerung bleibt. In einem Markt, der nach Individualität verlangt, ist das Tiny House die konsequente Antwort auf die touristischen Fragen unserer Zeit – und für Investoren mit dem richtigen Betreiber im Rücken eines der effizientesten Modelle, die der alternative Investmentmarkt aktuell bietet.

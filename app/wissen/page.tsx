@@ -3,12 +3,11 @@ import Navbar from "../components/Navbar";
 import Footer from "../components/Footer";
 import Link from "next/link";
 import Script from "next/script";
-import { SEO_JAHR } from "@/app/lib/iab-facts";
 
 export const metadata = {
-  title: `Tiny House Investment Ratgeber ${SEO_JAHR}: Steuern & Rendite`,
+  title: "Wissen & Glossar: Tiny House Investment erklärt | TinyInvest",
   description:
-    "Tiny House Investment verständlich erklärt: Kapitalanlage, §7g IAB, Abschreibung, Rendite & Finanzierung – plus Glossar mit 25+ Fachbegriffen.",
+    "Alles über Tiny House Investments: Kapitalanlage, §7g AfA, Abschreibung, IRR und mehr. Glossar mit 25+ Fachbegriffen für Investoren.",
   keywords:
     "tiny house wissen, tiny house glossar, §7g erklärt, afa abschreibung, irr rendite, tiny house investment begriffe",
   authors: [{ name: "Noah Stein", url: "https://www.linkedin.com/in/noah-stein-a5b486182/" }],
@@ -18,7 +17,7 @@ export const metadata = {
   openGraph: {
     ...BASE_OG,
     type: "website",
-    title: `Tiny House Investment Ratgeber ${SEO_JAHR}: Steuern & Rendite`,
+    title: "Wissen & Glossar – Tiny House Investment erklärt",
     description: "Investor-Guides, Steuer-Deep-Dives und ein vollständiges Glossar für Tiny House Investments.",
     url: "https://tinyhouse.investments/wissen",
   },
@@ -35,87 +34,6 @@ const featured = {
 };
 
 const articles = [
-  {
-    href: "/wissen/tiny-house-investment-einsteiger",
-    badge: "Neu · Einstieg",
-    badgeColor: "bg-green-100 text-green-700",
-    title: "Tiny House Investment für Einsteiger: Was du brauchst",
-    desc: "Kapital, Modell, Stellplatz, Genehmigung, Betrieb und Steuern – der einfache Einstieg mit 5 Schritten, Rechenbeispiel und ehrlichen Antworten.",
-    tags: ["Einstieg", "Checkliste", "Rendite", "FAQ"],
-    img: "/images/outside/tiny-house-escape-hero.webp",
-  },
-  {
-    href: "/wissen/tiny-house-vs-eigentumswohnung",
-    badge: "Vergleich",
-    badgeColor: "bg-blue-100 text-blue-700",
-    title: "Tiny House vs. Eigentumswohnung als Kapitalanlage",
-    desc: "Kaufpreis, Nebenkosten, Rendite, Abschreibung, Aufwand und Risiken im ehrlichen Vergleich – mit Rechenbeispiel 2026.",
-    tags: ["ETW-Vergleich", "Rendite", "AfA", "Risiken"],
-    img: "/images/outside/Tiny House vs. Eigentumswohnung als Kapitalanlage Rendite, Steuer & Aufwand im Vergleich 2026.webp",
-  },
-  {
-    href: "/wissen/tiny-house-vs-festgeld",
-    badge: "Neu · Vergleich",
-    badgeColor: "bg-blue-100 text-blue-700",
-    title: "Tiny House vs. Festgeld: Die Alternative im Vergleich",
-    desc: "Sicherheit, Ertrag, Inflation, Steuern und Risiken – was ein Tiny House gegenüber Festgeld bringt und was nicht.",
-    tags: ["Festgeld", "Sachwert", "Inflation", "Risiken"],
-    img: "/images/outside/tiny-house-escape-sachwert.webp",
-  },
-  {
-    href: "/wissen/tiny-house-vs-ferienwohnung",
-    badge: "Neu · Vergleich",
-    badgeColor: "bg-blue-100 text-blue-700",
-    title: "Tiny House vs. Ferienwohnung als Kapitalanlage",
-    desc: "Kapitalbedarf, Nebenkosten, Rendite, Genehmigung und Steuern beider Ferienimmobilien im ehrlichen Vergleich.",
-    tags: ["Ferienwohnung", "Rendite", "Genehmigung", "AfA"],
-    img: "/images/outside/tiny-house-ferienimmobilie-aussen.webp",
-  },
-  {
-    href: "/wissen/container-direktinvestment-alternative",
-    badge: "Neu · Vergleich",
-    badgeColor: "bg-blue-100 text-blue-700",
-    title: "Container-Direktinvestment oder Tiny House?",
-    desc: "Zwei bewegliche Sachwerte: feste Rückmiete vs. sichtbare Ferienvermietung – Ertrag, Kontrolle, Risiken und Steuern.",
-    tags: ["Container", "Direktinvestment", "Sachwert", "§7g"],
-    img: "/images/outside/tiny-house-investor-aussen.webp",
-  },
-  {
-    href: "/wissen/wohnmobil-vermieten-kapitalanlage",
-    badge: "Neu · Vergleich",
-    badgeColor: "bg-blue-100 text-blue-700",
-    title: "Wohnmobil vermieten als Kapitalanlage?",
-    desc: "Saison, Verschleiß, Aufwand und §7g: Wohnmobil-Vermietung und Tiny House im Vergleich, mit Rechenbeispiel.",
-    tags: ["Wohnmobil", "Vermietung", "Wertverlust", "§7g"],
-    img: "/images/outside/tiny-house-skandinavien-naturlage.webp",
-  },
-  {
-    href: "/wissen/iab-laeuft-aus",
-    badge: "Neu · Frist",
-    badgeColor: "bg-red-100 text-red-700",
-    title: "IAB läuft aus: Fristen, Folgen und Optionen",
-    desc: "IAB aus 2023 muss bis 31.12.2026 eingelöst sein. Was eine Rückgängigmachung kostet und wie du IABs aus 2024 und 2025 planst.",
-    tags: ["IAB-Frist", "§7g", "Rückgängigmachung"],
-    img: "/images/outside/tiny-house-steuermodell-finanzamt.webp",
-  },
-  {
-    href: "/wissen/iab-2026-jahresende",
-    badge: "Neu · Jahresende",
-    badgeColor: "bg-red-100 text-red-700",
-    title: "IAB 2026 noch nutzen: Was bis zum Jahresende zählt",
-    desc: "Warum der IAB erst in der Steuererklärung gebildet wird, wann ein Tiny House als angeschafft gilt und was bis 31.12. wichtig ist – mit Checkliste.",
-    tags: ["IAB 2026", "§7g", "Fristen", "Checkliste"],
-    img: "/images/outside/tiny-house-winter-ganzjahresbetrieb.webp",
-  },
-  {
-    href: "/wissen/investitionsabzugsbetrag-immobilien",
-    badge: "Neu · Steuer",
-    badgeColor: "bg-green-100 text-green-700",
-    title: "Investitionsabzugsbetrag für Immobilien: Geht das?",
-    desc: "Warum Gebäude und Eigentumswohnungen nicht IAB-fähig sind, welche AfA stattdessen gilt und welche Sachwerte unter §7g fallen.",
-    tags: ["IAB", "Immobilien", "§7g", "AfA"],
-    img: "/images/outside/tiny-house-stellplatz-standort.webp",
-  },
   {
     href: "/wissen/afa-abschreibung",
     badge: "Steuer-Deep-Dive",
@@ -237,7 +155,7 @@ const articles = [
     href: "/wissen/iab-tiny-house",
     badge: "Steuer-Deep-Dive",
     badgeColor: "bg-amber-100 text-amber-700",
-    title: "IAB Tiny House: Investitionsabzugsbetrag erklärt",
+    title: "Investitionsabzugsbetrag (IAB) für Tiny Houses",
     desc: "Voraussetzungen, Schritt-für-Schritt-Anleitung, Rechenbeispiel und häufige Fehler beim IAB für Tiny House Investoren.",
     tags: ["IAB", "§7g", "Betriebsausgaben", "Vorjahr"],
     img: "/images/outside/tiny-house-steuermodell-finanzamt.webp",
@@ -405,7 +323,7 @@ export default function WissenPage() {
           </div>
           <span className="text-green-700 font-semibold text-xs uppercase tracking-widest">Investor-Wissen · Glossar · Guides</span>
           <h1 className="text-3xl sm:text-4xl font-black text-gray-900 mt-3 mb-4 tracking-tight">
-            Tiny House Investment Ratgeber: Wissen & Glossar
+            Wissen & Glossar: Tiny House Investment erklärt
           </h1>
           <p className="text-gray-500 text-base leading-relaxed max-w-2xl">
             Von §7g AfA bis Vlemmix Trailer: Alles, was du als Investor über Tiny Houses wissen musst –

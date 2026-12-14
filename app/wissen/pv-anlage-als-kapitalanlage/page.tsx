@@ -60,7 +60,7 @@ const faqItems = [
 ];
 
 const vergleichRows = [
-  ["Typische Investitionssumme", "15.000–30.000 €", "65.000–95.000 €"],
+  ["Typische Investitionssumme", "15.000–30.000 €", "74.700–83.400 € netto"],
   ["Jährliche Rendite (netto)", "3–5 % (Einspeisevergütung)", "11–14 % Cash-on-Cash"],
   ["IAB (§7g EStG) nutzbar", "Eingeschränkt / meist nein", "Ja – vollständig"],
   ["Sonder-AfA (40 %) nutzbar", "Eingeschränkt", "Ja"],

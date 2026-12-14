@@ -5,19 +5,18 @@ import ModalButton from "../../components/ModalButton";
 import Link from "next/link";
 import Image from "next/image";
 import Script from "next/script";
-import { SEO_JAHR, STEUEREFFEKT_RUND } from "@/app/lib/iab-facts";
 
 export const metadata = {
-  title: `Abschreibung Tiny House ${SEO_JAHR}: 70 % AfA im ersten Jahr?`,
-  description: `Tiny House abschreiben in 8 statt 50 Jahren: bis zu 70 % im Kaufjahr. Rechenbeispiel 74.700 € → rund ${STEUEREFFEKT_RUND} Steuereffekt. Jetzt durchrechnen.`,
+  title: "Abschreibung Tiny House 2026: AfA, IAB & Sonder-AfA mit Rechenbeispiel | TinyInvest",
+  description: "Tiny House abschreiben: 8 statt 50 Jahre, bis zu 70 % im Kaufjahr. Beispiel 74.700 € → rund 26.700 € Steuereffekt. IAB, Sonder-AfA & degressive AfA erklärt.",
   keywords: "abschreibung tiny house, tiny house abschreibung, tiny house abschreiben, tiny house steuern sparen, tiny house steuervorteile 2026, investitionsabzugsbetrag tiny house, tiny house kapitalanlage steuer",
   authors: [{ name: "Noah Stein", url: "https://www.linkedin.com/in/noah-stein-a5b486182/" }],
   alternates: { canonical: "https://tinyhouse.investments/wissen/afa-abschreibung" },
   openGraph: {
     ...BASE_OG,
     type: "article",
-    title: `Abschreibung Tiny House ${SEO_JAHR}: 70 % AfA im ersten Jahr?`,
-    description: `Tiny House abschreiben in 8 statt 50 Jahren: bis zu 70 % im Kaufjahr. Rechenbeispiel 74.700 € → rund ${STEUEREFFEKT_RUND} Steuereffekt. Jetzt durchrechnen.`,
+    title: "Abschreibung Tiny House 2026: 70 % im Kaufjahr statt 2 % pro Jahr",
+    description: "Tiny House abschreiben: 8 statt 50 Jahre, bis zu 70 % im Kaufjahr. Beispiel 74.700 € → rund 26.700 € Steuereffekt. IAB, Sonder-AfA & degressive AfA erklärt.",
     url: "https://tinyhouse.investments/wissen/afa-abschreibung",
   },
 };
@@ -39,11 +38,11 @@ export default function AfaAbschreibungPage() {
   const articleSchema = {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": `Tiny House Abschreibung ${SEO_JAHR}: 70 % im Kaufjahr statt 2 % pro Jahr`,
-    "description": `IAB (50 %), Sonder-AfA (40 %), degressive AfA (30 %) für Tiny Houses erklärt. Rechenbeispiele für 42 % Steuersatz. §7g EStG Guide ${SEO_JAHR}.`,
+    "headline": "Abschreibung Tiny House 2026: 70 % im Kaufjahr statt 2 % pro Jahr",
+    "description": "IAB (50 %), Sonder-AfA (40 %), degressive AfA (30 %) für Tiny Houses erklärt. Rechenbeispiele für 42 % Steuersatz. §7g EStG Guide 2026.",
     "url": "https://tinyhouse.investments/wissen/afa-abschreibung",
     "datePublished": "2026-04-14",
-    "dateModified": "2026-12-06",
+    "dateModified": "2026-12-14",
     "author": { "@type": "Person", "name": "Noah Stein", "url": "https://www.linkedin.com/in/noah-stein-a5b486182/" },
     "publisher": { "@type": "Organization", "name": "TinyInvest", "logo": { "@type": "ImageObject", "url": "https://tinyhouse.investments/logo1.png" } },
     "image": { "@type": "ImageObject", "url": "https://tinyhouse.investments/images/articles/7g%20AfA%20%26%20Sonder-Abschreibung%20Tiny%20House%20Steuer-Guide%202026.png" },
@@ -86,9 +85,9 @@ export default function AfaAbschreibungPage() {
             <span className="text-gray-300">/</span>
             <span className="text-green-700 font-semibold">AfA & Abschreibung</span>
           </div>
-          <span className="text-green-700 font-semibold text-xs uppercase tracking-widest">Steuer-Guide · §7g EStG · {SEO_JAHR}</span>
+          <span className="text-green-700 font-semibold text-xs uppercase tracking-widest">Steuer-Guide · §7g EStG · 2026</span>
           <h1 className="text-3xl sm:text-4xl font-black text-gray-900 mt-3 mb-4 tracking-tight leading-tight">
-            Tiny House Abschreibung {SEO_JAHR}: 70 % im Kaufjahr statt 2 % pro Jahr
+            Abschreibung Tiny House 2026: 70 % im Kaufjahr statt 2 % pro Jahr
           </h1>
           <div className="flex items-center gap-3 mt-3 mb-6">
             <div className="w-8 h-8 rounded-full bg-green-700 flex items-center justify-center text-white font-black text-xs shrink-0">NS</div>
@@ -97,7 +96,7 @@ export default function AfaAbschreibungPage() {
               <span>·</span>
               <span>TinyInvest Redaktion</span>
               <span>·</span>
-              <time dateTime="2026-12-06">Aktualisiert am 6. Dezember 2026</time>
+              <time dateTime="2026-12-14">Aktualisiert am 14. Dezember 2026</time>
             </div>
           </div>
           <p className="text-gray-500 text-base leading-relaxed max-w-2xl mb-8">
@@ -162,7 +161,7 @@ export default function AfaAbschreibungPage() {
 
           {/* Vergleich Gebäude vs. Tiny House */}
           <div className="mb-12">
-            <h2 className="text-2xl font-black text-gray-900 mb-6 tracking-tight">Tiny House als bewegliches Wirtschaftsgut: Warum kein Gebäude?</h2>
+            <h2 className="text-2xl font-black text-gray-900 mb-6 tracking-tight">Warum ist das Tiny House kein Gebäude?</h2>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
               <div className="bg-red-50 border border-red-100 rounded-2xl p-6">
                 <h3 className="font-black text-gray-900 mb-3 text-base">Klassisches Gebäude (ETW)</h3>
@@ -302,7 +301,7 @@ export default function AfaAbschreibungPage() {
             </div>
             <p className="mt-4 text-sm">
               <Link href="/wissen/iab-tiny-house" className="text-green-700 font-semibold hover:underline">
-                → IAB Tiny House: Schritt-für-Schritt-Anleitung
+                → Schritt-für-Schritt-Anleitung: IAB für Tiny Houses beantragen
               </Link>
             </p>
           </div>
@@ -393,7 +392,7 @@ export default function AfaAbschreibungPage() {
           {/* Nav */}
           <div className="flex flex-wrap gap-3 pt-4 border-t border-gray-100">
             <Link href="/steuervorteil" className="border border-green-200 text-green-700 hover:bg-green-50 font-semibold px-5 py-2.5 rounded-full text-[13px] transition-all">Interaktiver §7g-Rechner →</Link>
-            <Link href="/wissen/iab-tiny-house" className="border border-green-200 text-green-700 hover:bg-green-50 font-semibold px-5 py-2.5 rounded-full text-[13px] transition-all">IAB Tiny House →</Link>
+            <Link href="/wissen/iab-tiny-house" className="border border-green-200 text-green-700 hover:bg-green-50 font-semibold px-5 py-2.5 rounded-full text-[13px] transition-all">Investitionsabzugsbetrag Guide →</Link>
             <Link href="/wissen/steuerberater-finden" className="border border-gray-200 text-gray-600 hover:border-green-300 hover:text-green-700 font-semibold px-5 py-2.5 rounded-full text-[13px] transition-all">§7g Steuerberater finden →</Link>
             <Link href="/wissen/7g-tiny-house-investment" className="border border-green-200 text-green-700 hover:bg-green-50 font-semibold px-5 py-2.5 rounded-full text-[13px] transition-all">§7g Leitfaden →</Link>
             <Link href="/tiny-house-als-kapitalanlage" className="border border-gray-200 text-gray-600 hover:border-green-300 hover:text-green-700 font-semibold px-5 py-2.5 rounded-full text-[13px] transition-all">Tiny House als Kapitalanlage →</Link>

@@ -39,7 +39,7 @@ const faqItems = [
   },
   {
     question: "Brauche ich für das Tiny House Steuermodell zwingend ein Gewerbe?",
-    answer: "Für den IAB nach §7g EStG ja – er setzt betriebliche Einkünfte voraus (Gewerbe oder Freiberufler). Ohne eigenes Gewerbe ist der IAB nicht nutzbar. Die Sonder-AfA ist auch im Rahmen von Einkünften aus Vermietung und Verpachtung möglich, der Steuereffekt ist dann aber deutlich geringer.",
+    answer: "Für den IAB nach §7g EStG ja – er setzt betriebliche Einkünfte voraus (Gewerbe oder Freiberufler). Ohne eigenes Gewerbe ist der IAB nicht nutzbar. Das Gleiche gilt für die Sonder-AfA nach §7g Abs. 5 EStG: Bei reinen Einkünften aus Vermietung und Verpachtung bleibt nur die reguläre Abschreibung.",
   },
   {
     question: "Wie hoch sind die Nachzahlungszinsen wenn das Modell rückwirkend versagt?",
