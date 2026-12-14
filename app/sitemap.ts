@@ -25,7 +25,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   return [
     {
       url: BASE_URL,
-      lastModified: "2026-11-03",
+      lastModified: "2026-12-14",
       changeFrequency: "weekly",
       priority: 1.0,
     },
@@ -241,7 +241,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     },
     {
       url: `${BASE_URL}/wissen/iab-tiny-house`,
-      lastModified: "2026-11-14",
+      lastModified: "2026-12-14",
       changeFrequency: "monthly",
       priority: 0.9,
     },

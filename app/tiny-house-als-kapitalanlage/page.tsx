@@ -679,7 +679,7 @@ export default function TinyHouseKapitalanlagePage() {
             </p>
             <p>
               <Link href="/wissen/iab-tiny-house" className="text-green-700 font-semibold hover:underline">
-                → Schritt-für-Schritt-Anleitung: IAB für Tiny Houses beantragen
+                → IAB Tiny House: Schritt-für-Schritt-Anleitung
               </Link>
             </p>
           </div>

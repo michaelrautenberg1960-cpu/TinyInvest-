@@ -234,7 +234,7 @@ export default function IabImmobilienPage() {
               Die Grenze verläuft also nicht beim Wort „Haus“, sondern bei der Frage, ob ein Gebäude vorliegt. Ein Tiny
               House fest auf einem Fundament ist in der Regel ein Gebäude und damit genauso wenig IAB-fähig wie eine
               Eigentumswohnung. Alle Voraussetzungen, Fristen und Rechenwege stehen in unserem Ratgeber{" "}
-              <Link href="/wissen/iab-tiny-house" className="text-green-700 font-semibold underline underline-offset-2">IAB für Tiny Houses</Link>.
+              <Link href="/wissen/iab-tiny-house" className="text-green-700 font-semibold underline underline-offset-2">IAB Tiny House</Link>.
             </p>
           </div>
 

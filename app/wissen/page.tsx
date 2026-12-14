@@ -237,7 +237,7 @@ const articles = [
     href: "/wissen/iab-tiny-house",
     badge: "Steuer-Deep-Dive",
     badgeColor: "bg-amber-100 text-amber-700",
-    title: "Investitionsabzugsbetrag (IAB) für Tiny Houses",
+    title: "IAB Tiny House: Investitionsabzugsbetrag erklärt",
     desc: "Voraussetzungen, Schritt-für-Schritt-Anleitung, Rechenbeispiel und häufige Fehler beim IAB für Tiny House Investoren.",
     tags: ["IAB", "§7g", "Betriebsausgaben", "Vorjahr"],
     img: "/images/outside/tiny-house-steuermodell-finanzamt.webp",

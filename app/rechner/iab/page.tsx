@@ -163,6 +163,9 @@ export default function IABRechnerPage() {
           </div>
 
           <div className="flex flex-wrap gap-3">
+            <Link href="/wissen/iab-tiny-house" className="border border-green-200 text-green-700 hover:bg-green-50 font-semibold px-5 py-2.5 rounded-full text-[13px] transition-all">
+              IAB Tiny House →
+            </Link>
             <Link href="/wissen/afa-abschreibung" className="border border-green-200 text-green-700 hover:bg-green-50 font-semibold px-5 py-2.5 rounded-full text-[13px] transition-all">
               §7g AfA-Guide lesen →
             </Link>

@@ -203,8 +203,8 @@ export default function ZielgruppenPage() {
           <p className="text-gray-500 text-sm leading-relaxed mt-6 max-w-2xl">
             Wichtig: IAB und Abschreibungen sind überwiegend eine Steuerstundung. Insgesamt lässt sich nie mehr als der
             Kaufpreis abschreiben; der Vorteil liegt in Liquidität, Zinseffekt und ggf. einem niedrigeren Steuersatz in
-            späteren Jahren. Wie das beim Tiny House konkret aussieht, zeigt der{" "}
-            <Link href="/wissen/iab-tiny-house" className="text-green-700 font-semibold underline underline-offset-2">IAB-Ratgeber für Tiny Houses</Link>.
+            späteren Jahren. Wie das beim Tiny House konkret aussieht, zeigt der Ratgeber{" "}
+            <Link href="/wissen/iab-tiny-house" className="text-green-700 font-semibold underline underline-offset-2">IAB Tiny House</Link>.
           </p>
         </div>
       </section>
@@ -309,7 +309,7 @@ export default function ZielgruppenPage() {
 
           {/* Internal links */}
           <div className="flex flex-wrap gap-3 pt-4 border-t border-gray-100">
-            <Link href="/wissen/iab-tiny-house" className="border border-green-200 text-green-700 hover:bg-green-50 font-semibold px-5 py-2.5 rounded-full text-[13px] transition-all">IAB Guide →</Link>
+            <Link href="/wissen/iab-tiny-house" className="border border-green-200 text-green-700 hover:bg-green-50 font-semibold px-5 py-2.5 rounded-full text-[13px] transition-all">IAB Tiny House →</Link>
             <Link href="/wissen/7g-tiny-house-investment" className="border border-gray-200 text-gray-600 hover:border-green-300 hover:text-green-700 font-semibold px-5 py-2.5 rounded-full text-[13px] transition-all">§7g Leitfaden →</Link>
             <Link href="/wissen/afa-abschreibung" className="border border-gray-200 text-gray-600 hover:border-green-300 hover:text-green-700 font-semibold px-5 py-2.5 rounded-full text-[13px] transition-all">Abschreibung erklärt →</Link>
             <Link href="/rechner/iab" className="border border-gray-200 text-gray-600 hover:border-green-300 hover:text-green-700 font-semibold px-5 py-2.5 rounded-full text-[13px] transition-all">IAB Rechner →</Link>

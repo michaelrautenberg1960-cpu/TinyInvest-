@@ -13,15 +13,17 @@ import {
   IAB_BEISPIEL as B,
   IAB_FACTS_STAND,
   IAB_FACTS_STAND_DE,
+  STEUEREFFEKT_RUND,
   eur,
   pct,
 } from "@/app/lib/iab-facts";
 
-// Gerundeter Steuereffekt des IAB im Rechenbeispiel – für Snippet und H1 (Klick-Hook)
+// Gerundeter Steuereffekt des IAB im Rechenbeispiel – für die Meta-Description und die Kurz-Box
 const IAB_EFFEKT_RUND = eur(Math.round(B.steuereffektIab / 100) * 100);
 
 export const metadata = {
-  title: `IAB Tiny House: ${IAB_EFFEKT_RUND} Steuererstattung vor dem Kauf (§7g) | TinyInvest`,
+  // Title vom 13.06.–13.10.2026 (Position 1–2 für „iab tiny house“) – nicht ohne GSC-Daten ändern
+  title: "IAB Tiny House: Investitionsabzugsbetrag §7g EStG – Voraussetzungen & Beispiel | TinyInvest",
   description: `IAB Tiny House: Mit §7g EStG rund ${IAB_EFFEKT_RUND} Steuererstattung erhalten – bevor du auch nur einen Euro ausgibst. Voraussetzungen, Fristen & Rechenbeispiel 2026.`,
   keywords:
     "IAB tiny house, iab tiny house 2026, investitionsabzugsbetrag tiny house, IAB beantragen anleitung, IAB erfahrungen, tiny house steuer vorziehen",
@@ -146,7 +148,7 @@ export default function IabTinyHousePage() {
           </div>
           <span className="text-green-700 font-semibold text-xs uppercase tracking-widest">Steuer-Guide · IAB · §7g EStG</span>
           <h1 className="text-3xl sm:text-4xl font-black text-gray-900 mt-3 mb-4 tracking-tight leading-tight">
-            IAB Tiny House: rund {IAB_EFFEKT_RUND} Steuererstattung – bevor du auch nur einen Euro ausgibst
+            IAB Tiny House: rund {STEUEREFFEKT_RUND} Steuern sparen – IAB, Sonder-AfA & degressive AfA
           </h1>
           <div className="flex items-center gap-3 mt-3 mb-6">
             <div className="w-8 h-8 rounded-full bg-green-700 flex items-center justify-center text-white font-black text-xs shrink-0">NS</div>
@@ -159,6 +161,15 @@ export default function IabTinyHousePage() {
               <span>·</span>
               <span>Stand: <time dateTime={IAB_FACTS_STAND}>{IAB_FACTS_STAND_DE}</time></span>
             </div>
+          </div>
+
+          <div className="bg-green-50 border border-green-200 rounded-2xl p-5 mb-6">
+            <p className="text-green-700 font-bold text-xs uppercase tracking-widest mb-2">IAB Tiny House – kurz erklärt</p>
+            <p className="text-gray-700 text-[14px] leading-relaxed">
+              Mit dem <strong>IAB Tiny House</strong>-Modell (§7g EStG) kann ein Betrieb bis zu 50 % des geplanten Kaufpreises schon vor dem Kauf vom Gewinn abziehen.
+              Bei {eur(B.kaufpreis)} Kaufpreis sind das {eur(B.iab)} und bei {pct(B.steuersatz)} Steuersatz rund <strong>{IAB_EFFEKT_RUND} weniger Einkommensteuer</strong>.
+              Im Kaufjahr folgen Sonder-AfA (40 %) und degressive AfA (30 %) auf den restlichen Kaufpreis – zusammen rund {STEUEREFFEKT_RUND} Steuereffekt bis Ende des Kaufjahres.
+            </p>
           </div>
 
           {/* Definition – bewusst eigenständig formuliert, damit sie ohne Kontext zitierbar ist */}
