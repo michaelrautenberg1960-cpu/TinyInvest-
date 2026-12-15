@@ -2,6 +2,7 @@
 import Navbar from "../../components/Navbar";
 import Footer from "../../components/Footer";
 import ModalButton from "../../components/ModalButton";
+import Herstellung from "../../components/Herstellung";
 import Link from "next/link";
 import Script from "next/script";
 
@@ -211,6 +212,8 @@ export default function TinyHouseKaufenPage() {
               Zur Ausstattung des Escape 660 gehören eine komplette Küche, ein Bad mit Dusche und Kassettentoilette sowie Bett, Schlafsofa, Tisch und Stühle. Die Innenausstattung ist auf die Erwartungen von Feriengästen ausgerichtet.
             </p>
           </div>
+
+          <Herstellung />
 
           <h2 className="text-2xl font-black text-gray-900 mb-6 tracking-tight">Tiny House kaufen: neu oder gebraucht?</h2>
           <div className="max-w-3xl mb-12">

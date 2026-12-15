@@ -2,6 +2,7 @@
 import Navbar from "../../components/Navbar";
 import Footer from "../../components/Footer";
 import ModalButton from "../../components/ModalButton";
+import Praxisbeispiel from "../../components/Praxisbeispiel";
 import Link from "next/link";
 import Image from "next/image";
 import { IAB_BEISPIEL as B, STEUEREFFEKT_RUND, eur, pct } from "@/app/lib/iab-facts";
@@ -283,6 +284,8 @@ export default function IabTinyHousePage() {
                 Aus wirtschaftlicher Sicht wirkt der IAB wie ein zinsloses Darlehen vom Finanzamt oder eine direkte staatliche Co-Finanzierung. Die Steuerentlastung aus dem Abzug (beim Escape 660 On-Grid {eur(B.iab)} IAB, bei {pct(B.steuersatz)} Grenzsteuersatz rund {eur(B.steuereffektIab)}) fließt dem Investor als liquide Mittel zu. Dieses Geld steht sofort zur Verfügung und kann direkt als Eigenkapital für den Kauf des Tiny Houses genutzt oder anderweitig wertsteigernd angelegt werden. Weil in den Folgejahren entsprechend weniger Abschreibung übrig bleibt, wird die Steuer überwiegend verschoben, nicht erlassen – der Vorteil liegt in der früheren Liquidität und gegebenenfalls in einem niedrigeren Steuersatz in späteren Jahren.
               </p>
             </div>
+
+            <Praxisbeispiel />
 
             <div>
               <h2 className="text-2xl font-black text-gray-900 mb-4 tracking-tight">Voraussetzungen und Kombination mit der Sonder-AfA</h2>
